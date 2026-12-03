@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+    <title>Portal Berita - AI & Tech</title>
+    <link>https://railfansday.github.io/artikelsemua30hari/</link>
+    <description>Curated news feed for AI & Tech.</description>
+    <lastBuildDate>Thu, 03 Dec 2026 15:01:23 -0000</lastBuildDate>
+    
+            <item>
+                <title>Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes-1348.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes-1348.html</guid>
+                <description>Docker has patched a high-severity vulnerability in Docker Sandboxes that could allow malicious third-party AI agent kits to steal developers’ API credentials through seemingly routine software updates. Tracked as CVE-2026-136998, the vulnerability exploits a flaw in how Docker S...</description>
+            </item>
+            <item>
+                <title>You Thought You Approved "This Destination"—How AI API Keys Are Stolen in Docker Sandboxes and What to Do Today</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/you-thought-you-approved-this-destinationhow-ai-api-keys-are-stol-1347.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/you-thought-you-approved-this-destinationhow-ai-api-keys-are-stol-1347.html</guid>
+                <description>Docker Sandboxes is a tool designed to run AI coding agents inside isolated virtual machines (microVMs). Its core architectural promise is: "API keys never enter the sandbox." The keys remain on the host side, and the host proxy only swaps in the real keys for requests sent by th...</description>
+            </item>
+            <item>
+                <title>Cluster Management Application Market Report 2026 Forecasts Growth from $11.59 Billion (2025) to $16.28 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, NVIDIA, HPE ...</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/cluster-management-application-market-report-2026-forecasts-growt-1344.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/cluster-management-application-market-report-2026-forecasts-growt-1344.html</guid>
+                <description>North America leads and Asia-Pacific is the fastest-growing region, as AI and machine learning workloads, hybrid and multi-cloud architectures and Kubernetes-based orchestration support demand. In a recent development, dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- "Cluster Management...</description>
+            </item>
+            <item>
+                <title>Mirantis gives developers a governed platform for running AI agents on Kubernetes</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/mirantis-gives-developers-a-governed-platform-for-running-ai-agen-1342.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/mirantis-gives-developers-a-governed-platform-for-running-ai-agen-1342.html</guid>
+                <description>Open, standards-based infrastructure tech giant Mirantis used its time at this month’s KubeCon + CloudNativeCon to detail the general availability of Mirantis Agent Platform. This is a technology designed to give software application development teams a self-hosted, governed envi...</description>
+            </item>
+            <item>
+                <title>Cast AI Automates Amazon EKS Upgrades With AutoLifecycle</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/cast-ai-automates-amazon-eks-upgrades-with-autolifecycle-1341.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/cast-ai-automates-amazon-eks-upgrades-with-autolifecycle-1341.html</guid>
+                <description>Cast AI has introduced AutoLifecycle, a tool that automates Kubernetes version upgrades and add-on updates on Amazon Elastic Kubernetes Service (EKS). Announced at AWS re:Invent 2026, the feature became available on December 1 at no additional charge to Cast AI customers running ...</description>
+            </item>
+            <item>
+                <title>Cloud DevOps Engineer Practice Exams: Divide Across 5 Weekdays for Non-Tech Self-Study</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/cloud-devops-engineer-practice-exams-divide-across-5-weekdays-for-1339.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/cloud-devops-engineer-practice-exams-divide-across-5-weekdays-for-1339.html</guid>
+                <description>If you are a working professional from a non-technical background studying on your own, there are two criteria for choosing a practice exam book for the Google Cloud Professional Cloud DevOps Engineer exam. Each set must be divided into around 55 questions, matching the actual ex...</description>
+            </item>
+            <item>
+                <title>Breaking: Google will finally let you keep your search history without using it to train AI</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-google-will-finally-let-you-keep-your-search-history-wit-1336.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-google-will-finally-let-you-keep-your-search-history-wit-1336.html</guid>
+                <description>Recent findings suggest that first look: Google has separated two settings it had tied together: saving your search history and letting that history train its generative AI. The newly confirmed change ends an arrangement in which the only way to prevent Google from using your sea...</description>
+            </item>
+            <item>
+                <title>Google Allows Consumers to Individually Opt Out of AI Training on Search History: Settings to Review at Year-End</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/google-allows-consumers-to-individually-opt-out-of-ai-training-on-1335.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/google-allows-consumers-to-individually-opt-out-of-ai-training-on-1335.html</guid>
+                <description>On November 30, 2026, Google confirmed a fresh setting that allows users to keep their search history without having it used to train generative AI. Previously, users faced an all-or-nothing choice: keeping history meant it would also be used for training. For those who are inter...</description>
+            </item>
+            <item>
+                <title>Industry News: Google Is Using Your Search History to Train Its AI, but You Can Stop It</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-google-is-using-your-search-history-to-train-its-ai-1334.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-google-is-using-your-search-history-to-train-its-ai-1334.html</guid>
+                <description>Recent findings suggest that it's not surprising that Google wants to use as much of your data as it can to train its generative AI, but users are now getting more control over what is and isn't included. Google is adding an opt-out for Search services activity—which includes Goo...</description>
+            </item>
+            <item>
+                <title>Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-1332.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-1332.html</guid>
+                <description>UPDATED 16:57 EST / DECEMBER 02 2026. According to recent reports, following a day in which it made a series of announcements supporting artificial intelligence agents as customers in the enterprise, Amazon Web Services Inc. today provided further detail on how it will address ma...</description>
+            </item>
+            <item>
+                <title>Latest Update: Data Center Cooling Market Size to Reach USD 54.4 Billion by 2034, Growing at 12.6% CAGR Driven by AI Infrastructure Expansion and Rising Demand for Energy-Efficient Cooling ...</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-data-center-cooling-market-size-to-reach-usd-544-bi-1330.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-data-center-cooling-market-size-to-reach-usd-544-bi-1330.html</guid>
+                <description>According to recent reports, PUNE, India, Dec. 2, 2026 /PRNewswire/ -- Fortune Business Insights estimates the global data center cooling market size at USD 18.8 billion in 2025, with revenue expected to rise from USD 21.0 billion in 2026 to USD 54.4 billion by 2034, reflecting a...</description>
+            </item>
+            <item>
+                <title>Tech Report: AWS rethinks enterprise security and data architecture for the agentic AI era</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-aws-rethinks-enterprise-security-and-data-architectur-1329.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-aws-rethinks-enterprise-security-and-data-architectur-1329.html</guid>
+                <description>As enterprises explore the deployment of autonomous artificial intelligence (AI) agents across business functions, Amazon Web Services (AWS) has announced a series of capabilities aimed at addressing the underlying challenges of security, governance and data management. At re:Inv...</description>
+            </item>
+            <item>
+                <title>The Future of "DeFi and Self-Hosted Wallets" Under Discussion by the FSA: Sorting Out Regulations and Risk Measures for On-Chain Finance in the AI Era</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/the-future-of-defi-and-self-hosted-wallets-under-discussion-by-th-1323.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/the-future-of-defi-and-self-hosted-wallets-under-discussion-by-th-1323.html</guid>
+                <description>Recent findings suggest that in the crypto-asset and Web3 space, one theme has been drawing more attention than ever before. That is how regulation and risk measures should be shaped for "DeFi (decentralized finance)" and "unhosted wallets (self-custodial wallets)," where owners ...</description>
+            </item>
+            <item>
+                <title>Asking ChatGPT: Web3 and Blockchain Through the Lens of the "Unnatural Stage" Theory</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/asking-chatgpt-web3-and-blockchain-through-the-lens-of-the-unnatu-1314.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/asking-chatgpt-web3-and-blockchain-through-the-lens-of-the-unnatu-1314.html</guid>
+                <description>I believe that past discussions around Web3.0 and blockchain connect quite naturally to the "unnatural stage" theory. In fact, it is possible that this perspective was already at work regarding the Web3.0 debate even before the "unnatural stage" theory was systematized as a techn...</description>
+            </item>
+            <item>
+                <title>Will Cryptocurrency Disappear with the Evolution of AI? 3 Reasons Why Blockchain Is Needed in the AI Era</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/will-cryptocurrency-disappear-with-the-evolution-of-ai-3-reasons--1313.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/will-cryptocurrency-disappear-with-the-evolution-of-ai-3-reasons--1313.html</guid>
+                <description>The evolution of AI is beginning to dramatically transform our lives and work. Writing text, generating images, developing programs, and analyzing information—tasks that humans used to spend significant time on can now be accomplished by AI in short order. Going forward, as AI ev...</description>
+            </item>
+</channel>
+</rss>

@@ -1,0 +1,338 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Portal Berita Interaktif - JSON Feed",
+  "home_page_url": "https://railfansday.github.io/artikelsemua30hari/",
+  "feed_url": "https://railfansday.github.io/artikelsemua30hari/feed.json",
+  "items": [
+    {
+      "id": "1349",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-todays-featured-official-tech-news-flash-december-2-2-1349.html",
+      "title": "Tech Report: Today's Featured Official Tech News Flash: December 2, 2026 Edition",
+      "content_text": "Industry observers note that good morning! From a tech curator's perspective, here are three carefully selected, highly relevant, and impactful official updates for indie developers and engineers today (December 2, 2026). Sources indicate that at AWS re:Invent, AWS and OpenAI announced an expanded partnership to help enterprises secure and scale AI in production. Amazon Bedrock will feature OpenAI's latest cyber model, \"GPT-6 Cyber,\" along with up to $25 million in total AWS credits for eligible",
+      "image": "https://assets.st-note.com/production/uploads/images/343545037/rectangle_large_type_2_add5b3d43a4c45df10a061e4aa8b5b80.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-01T15:00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1348",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes-1348.html",
+      "title": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
+      "content_text": "Docker has patched a high-severity vulnerability in Docker Sandboxes that could allow malicious third-party AI agent kits to steal developers’ API credentials through seemingly routine software updates. Tracked as CVE-2026-136998, the vulnerability exploits a flaw in how Docker Sandboxes remembers and enforces user approval for credential access. An attacker could publish a legitimate-looking agent kit, obtain a developer’s approval to access a particular service, and subsequently modify the kit",
+      "image": "https://www.csoonline.com/wp-content/uploads/2026/07/4199408-0-29466200-1784634378-shutterstock_1817462945-100936622-orig.jpg?quality=50&strip=all&w=1024",
+      "date_published": "December 2, 2026",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1347",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/you-thought-you-approved-this-destinationhow-ai-api-keys-are-stol-1347.html",
+      "title": "You Thought You Approved \"This Destination\"—How AI API Keys Are Stolen in Docker Sandboxes and What to Do Today",
+      "content_text": "Docker Sandboxes is a tool designed to run AI coding agents inside isolated virtual machines (microVMs). Its core architectural promise is: \"API keys never enter the sandbox.\" The keys remain on the host side, and the host proxy only swaps in the real keys for requests sent by the in-sandbox agent that are directed toward approved destinations. Even if the agent is compromised, the attacker cannot obtain the key itself. That is the underlying mechanism. It has been revealed that however, on Mond",
+      "image": "https://assets.st-note.com/production/uploads/images/343593807/rectangle_large_type_2_14370e1fc89fe09b69e89a519e67cdc1.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-01T17:30:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1346",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/kcna-study-time-is-the-official-courses-810-hours-enough-for-work-1346.html",
+      "title": "KCNA Study Time: Is the Official Course's 8–10 Hours Enough for Working Professionals from a Humanities Background?",
+      "content_text": "In my case, my total study time for the KCNA was 29 hours. The official course material, LFS250-JP, takes 8 to 10 hours. For a working professional with a humanities background and no prior Kubernetes experience, about three times that served as a good benchmark. I kept it up for six weeks, studying 40 minutes on weekday evenings after work and 90 minutes on Saturdays. My score was 82%, safely passing the 75% cutoff. I am a working professional with a humanities background who handles AWS operat",
+      "image": "https://assets.st-note.com/production/uploads/images/333916923/rectangle_large_type_2_a4cc55c0e1ce7291d1002caf7ba0348e.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-11-30T03:06:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1345",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-echostar-selects-suse-to-simplify-and-secure-infras-1345.html",
+      "title": "Latest Update: EchoStar Selects SUSE to Simplify and Secure Infrastructure Behind Manufacturer-Wide Growth",
+      "content_text": "Parent manufacturer of DISH, Boost Mobile and Sling TV signs multi-year agreement, procured through AWS Marketplace, to unite Linux, Kubernetes, telco cloud and AI infrastructure on one open platform. In a recent development, LAS VEGAS, Dec. 01, 2026  (GLOBE NEWSWIRE) -- SUSE®, the leading sovereign open infrastructure company, today revealed that EchoStar Corporation, parent company of DISH, Boost Mobile and Sling TV, has selected SUSE to consolidate its Linux, Kubernetes, telecommunications an",
+      "image": "https://ml.globenewswire.com/media/09765710-f488-4be3-90cb-63d10be39718/small/suse-logo-vert-l-green-pos-srgb-resized-jpg.jpg",
+      "date_published": "2026-12-01T01:00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1344",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/cluster-management-application-market-report-2026-forecasts-growt-1344.html",
+      "title": "Cluster Management Application Market Report 2026 Forecasts Growth from $11.59 Billion (2025) to $16.28 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, NVIDIA, HPE ...",
+      "content_text": "North America leads and Asia-Pacific is the fastest-growing region, as AI and machine learning workloads, hybrid and multi-cloud architectures and Kubernetes-based orchestration support demand. In a recent development, dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"Cluster Management Application Market Report 2026\" has been added to ResearchAndMarkets.com's offering. Cluster Management Application Market to Reach $16.28 Billion by 2030 as Cloud and AI Workloads Accelerate. Sources indicate that the ",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "date_published": "2026-12-03T06:38:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1343",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/cncf-accepts-kuberay-as-a-sandbox-project-1343.html",
+      "title": "CNCF Accepts KubeRay as a Sandbox Project",
+      "content_text": "InfoQ Homepage\nNews\nCNCF Accepts KubeRay as a Sandbox Project. Nov 30, 2026\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t3\n\t\t\t\t\t\t\t\t\tmin read. Recent findings suggest that the Cloud Native Computing Foundation (CNCF) has accepted KubeRay as a sandbox project. The Kubernetes operator gives teams running Ray workloads a way to manage distributed clusters and jobs through Kubernetes resources, while the move brings the project under CNCF governance. The CNCF project listing records KubeRay’s sandbo",
+      "image": "https://res.infoq.com/news/2026/11/kuberay-cncf-sandbox/en/headerimage/header-1795820232892.jpeg",
+      "date_published": "2026-11-30T14:51:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1342",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/mirantis-gives-developers-a-governed-platform-for-running-ai-agen-1342.html",
+      "title": "Mirantis gives developers a governed platform for running AI agents on Kubernetes",
+      "content_text": "Open, standards-based infrastructure tech giant Mirantis used its time at this month’s KubeCon + CloudNativeCon to detail the general availability of Mirantis Agent Platform. This is a technology designed to give software application development teams a self-hosted, governed environment for running AI agents in production on Kubernetes. Mirantis is pairing the Agent Platform with its approach to Forward Deployed Engineering (FDE), in which senior Mirantis engineers work directly with client team",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-02T09:08:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1341",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/cast-ai-automates-amazon-eks-upgrades-with-autolifecycle-1341.html",
+      "title": "Cast AI Automates Amazon EKS Upgrades With AutoLifecycle",
+      "content_text": "Cast AI has introduced AutoLifecycle, a tool that automates Kubernetes version upgrades and add-on updates on Amazon Elastic Kubernetes Service (EKS). Announced at AWS re:Invent 2026, the feature became available on December 1 at no additional charge to Cast AI customers running EKS. Customers can use it with their existing node provisioning setup without a migration. AutoLifecycle covers 10 components, including the Kubernetes control plane, Karpenter, CoreDNS, the AWS Load Balancer Controller ",
+      "image": "https://cdn.pulse2.com/cdn/2026/12/Cast-AI-Logo.jpeg",
+      "date_published": "2026-12-02T15:00:11+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1340",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/dynatrace-named-2026-aws-technology-partner-of-the-year-for-north-1340.html",
+      "title": "Dynatrace Named 2026 AWS Technology Partner of the Year for North America",
+      "content_text": "Recognition reflects ongoing collaboration with AWS to bring production context to AI-driven software delivery. LAS VEGAS, December 01, 2026--(BUSINESS WIRE)--Today at AWS re:Invent 2026, Dynatrace (NYSE: DT), the leading observability platform for the agentic enterprise, announced it has been named the 2026 AWS Technology Partner of the Year for North America. The award recognizes global leaders who play key roles in helping their joint customers drive innovation and build solutions on Amazon W",
+      "image": "https://s.yimg.com/lo/mysterio/api/69275ceca8c27c70900e748dbc8cc0763c78f886ebf071c8a3e7e1a71cb3d108/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F1a796b2eae03d2f7c8e78c0ac4d9b738.jpg_up.jpg",
+      "date_published": "2026-12-01T05:59:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1339",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/cloud-devops-engineer-practice-exams-divide-across-5-weekdays-for-1339.html",
+      "title": "Cloud DevOps Engineer Practice Exams: Divide Across 5 Weekdays for Non-Tech Self-Study",
+      "content_text": "If you are a working professional from a non-technical background studying on your own, there are two criteria for choosing a practice exam book for the Google Cloud Professional Cloud DevOps Engineer exam. Each set must be divided into around 55 questions, matching the actual exam. English product names and SRE terms must be clearly explained in Japanese. By choosing a single resource that meets both conditions and splitting the 55 questions across five weekdays, you can complete one full exam ",
+      "image": "https://assets.st-note.com/production/uploads/images/333881345/rectangle_large_type_2_f615833b69a45dd245db4cc9f422bbc6.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-11-26T20:02:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1338",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-new-relic-unveils-agent-to-agent-integration-with-aws-1338.html",
+      "title": "Tech Report: New Relic Unveils Agent-to-Agent Integration with AWS DevOps Agent to Accelerate Incident Resolution and Reduce Costly Downtime",
+      "content_text": "New agent-to-agent (A2A) collaboration connects New Relic Autopilot with AWS DevOps Agent to help teams trim cognitive drag and resolve production failures faster. Latest Relic Preflight integrates with Kiro, embedding real-time token spend and latency metrics directly into the IDE to reduce \"agent debt\" at the source. LAS VEGAS, December 01, 2026--(BUSINESS WIRE)--AWS re:Invent—Upcoming Relic, the intelligent observability platform, today declared new integrations that enable teams across the s",
+      "image": "https://s.yimg.com/lo/mysterio/api/3a273066926d9a1171f3d810c681eccefb2e3e8ace1547ab9f77a5e19c100de3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F0b87071f08cf7c2df648f5df87d42f9e.jpg_up.jpg",
+      "date_published": "2026-12-01T10:30:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1337",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-devops-for-small-teams-automation-how-releases-move-a-1337.html",
+      "title": "Tech Report: DevOps for Small Teams: Automation, How Releases Move, and Reliability",
+      "content_text": "Disclaimer: We may earn a commission if you make any purchase by clicking our links. Please see our detailed guide here. DevOps does not require a significant platform team, complex setups, or lots of tools. For a small team, the main win is smoother delivery. It also cuts repeated tasks. It helps spot issues before customers notice. When a few people own the work end to end, small process slips add up. In a recent development, A manual deploy can rely on one person remembering every step. One m",
+      "image": "https://techgenyz.com/wp-content/uploads/2026/09/Build-Automation.webp",
+      "date_published": "2026-11-29T08:30:00+05:30",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1336",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/breaking-google-will-finally-let-you-keep-your-search-history-wit-1336.html",
+      "title": "Breaking: Google will finally let you keep your search history without using it to train AI",
+      "content_text": "Recent findings suggest that first look: Google has separated two settings it had tied together: saving your search history and letting that history train its generative AI. The newly confirmed change ends an arrangement in which the only way to prevent Google from using your searches as training material was to stop recording them altogether. A latest standalone control will let people keep a searchable record of their activity and still decline to feed it to the organization's models. Industry",
+      "image": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-01-image-7.jpg",
+      "date_published": "2026-12-01T06:54:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1335",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/google-allows-consumers-to-individually-opt-out-of-ai-training-on-1335.html",
+      "title": "Google Allows Consumers to Individually Opt Out of AI Training on Search History: Settings to Review at Year-End",
+      "content_text": "On November 30, 2026, Google confirmed a fresh setting that allows users to keep their search history without having it used to train generative AI. Previously, users faced an all-or-nothing choice: keeping history meant it would also be used for training. For those who are interested in AI but rarely check their settings menus, this article breaks down the details of this change and outlines key points worth reviewing during a year-end checkup. Google declared it is adding a setting that lets u",
+      "image": "https://assets.st-note.com/production/uploads/images/343455634/rectangle_large_type_2_642b735a42759ae4c144574fd402f440.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-01T06:58:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1334",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-google-is-using-your-search-history-to-train-its-ai-1334.html",
+      "title": "Industry News: Google Is Using Your Search History to Train Its AI, but You Can Stop It",
+      "content_text": "Recent findings suggest that it's not surprising that Google wants to use as much of your data as it can to train its generative AI, but users are now getting more control over what is and isn't included. Google is adding an opt-out for Search services activity—which includes Google Search, Maps, and Shopping—without having to disable search history entirely. Earlier this year, Google confirmed two new settings for managing how data are collected, used, and stored in user accounts. Search Servic",
+      "image": "https://lifehacker.com/imagery/articles/01M8W954C9W12CXSZBC5Z99SWT/hero-image.fill.size_1200x675.jpg",
+      "date_published": "2026-12-03T14:00:00+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1333",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/study-reveals-data-centers-long-distance-damage-to-air-quality-1333.html",
+      "title": "Study Reveals Data Centers’ Long-Distance Damage to Air Quality",
+      "content_text": "The rapid expansion of data centers for artificial intelligence causes negative health and air quality impacts in regions far from where the brick-and-mortar facilities are located, according to a new study by MIT researchers. The team estimates that additional air pollution from the electricity demands of data centers in 2023 resulted in about 650 premature deaths across the United States. Some Midwestern states had among the highest estimated rates of premature deaths per capita attributable t",
+      "image": "https://goodmenproject.com/wp-content/uploads/2026/11/server-racks-in-data-center-klWUhr-wPJ8.jpg",
+      "date_published": "2026-12-02T03:00:04+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1332",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-1332.html",
+      "title": "Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic",
+      "content_text": "UPDATED 16:57 EST / DECEMBER 02 2026. According to recent reports, following a day in which it made a series of announcements supporting artificial intelligence agents as customers in the enterprise, Amazon Web Services Inc. today provided further detail on how it will address many of the thorny technical questions surrounding this approach. According to recent reports, AWS expanded its relational database management system, and opened a newly introduced window for regulated industries to deploy",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ws26-swami1.png",
+      "date_published": "2026-12-02T21:57:31+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1331",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-researcher-finds-unprotected-database-with-about-2--1331.html",
+      "title": "Latest Update: Researcher finds unprotected database with about 2 billion credentials, the largest he's ever seen",
+      "content_text": "Sources indicate that ripple effect: Ethical security researcher Jeremiah Fowler recently uncovered a massive unsecured database containing around two billion potentially compromised account credentials. A single database was apparently hosting several collections of account credentials from multiple security incidents, and anyone could download the data before the host decided to block access. Fowler noted that the database he discovered was neither protected by a password nor encrypted in any ",
+      "image": "https://www.techspot.com/images2/news/bigimage/2026/11/2026-11-26-image-18.jpg",
+      "date_published": "2026-11-26T23:11:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "1330",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-data-center-cooling-market-size-to-reach-usd-544-bi-1330.html",
+      "title": "Latest Update: Data Center Cooling Market Size to Reach USD 54.4 Billion by 2034, Growing at 12.6% CAGR Driven by AI Infrastructure Expansion and Rising Demand for Energy-Efficient Cooling ...",
+      "content_text": "According to recent reports, PUNE, India, Dec. 2, 2026 /PRNewswire/ -- Fortune Business Insights estimates the global data center cooling market size at USD 18.8 billion in 2025, with revenue expected to rise from USD 21.0 billion in 2026 to USD 54.4 billion by 2034, reflecting a CAGR of 12.6% over the forecast period. North America accounted for the largest data center cooling market share, at 38.72% in 2025. Data center cooling market growth is being shaped by the build-out of AI and cloud cap",
+      "image": "https://s.yimg.com/lo/mysterio/api/cedcbbcc453a9b01ab9594eeeac2d6f8e7a7c53df75a50436722715c6298ba38/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F3f97ef2dd7ae15d3427fdc3aced3c89e.jpg",
+      "date_published": "2026-12-02T02:30:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1329",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-aws-rethinks-enterprise-security-and-data-architectur-1329.html",
+      "title": "Tech Report: AWS rethinks enterprise security and data architecture for the agentic AI era",
+      "content_text": "As enterprises explore the deployment of autonomous artificial intelligence (AI) agents across business functions, Amazon Web Services (AWS) has announced a series of capabilities aimed at addressing the underlying challenges of security, governance and data management. At re:Invent 2026 in Las Vegas, AWS introduced Greenlight, expanded the capabilities of AWS Continuum, declared the general availability of AWS Context and outlined a broader integration of DuckDB across its analytics portfolio. ",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/dq/media/media_files/2026/12/02/aws-2026-12-02-04-20-46.png",
+      "date_published": "2026-12-01T14:50:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1328",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-the-modern-open-source-database-standard-is-not-a-d-1328.html",
+      "title": "Industry News: The Modern Open Source Database Standard Is Not A Database",
+      "content_text": "Eero Teerikorpi is the founder, CEO and chairman of the board of Continuent. According to recent reports, technology leaders have spent decades simplifying infrastructure through standardization. But with databases, standardization is too often interpreted as choosing one engine and gradually moving everything toward it. Increasingly, it can also mean choosing one cloud provider’s managed database service and accepting that as the operating model. I believe both approaches focus on the wrong lev",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/67227c6e7d0e661484b0deea/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-11-29T20:59:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1327",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/jupiter-jup-surges-45-amid-defi-and-solana-rebound-1327.html",
+      "title": "Jupiter (JUP) Surges 4.5% Amid DeFi and Solana Rebound",
+      "content_text": "The roughly 4.5 percentage point move in Jupiter (JUP) over the last ~25 hours appears mainly tied to a broad DeFi and Solana rebound, amplified by renewed attention to Jupiter’s fundamentals and a small product enhancement, not a single standalone event. The first driver is that JUP’s move happened inside a broader risk-on bounce, especially in DeFi tokens. A sector snapshot for November 27 notes that the DeFi sector gained about 1.0% over 24 hours, while JUP was specifically called out as risi",
+      "image": "https://s3.coinmarketcap.com/static/img/top-stories/6b09e140bb2d7e6b22ce787d.png",
+      "date_published": "2026-11-27T12:04:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1326",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/how-to-read-the-secretariat-briefing-materials-for-the-study-grou-1326.html",
+      "title": "How to Read the Secretariat Briefing Materials for the \"Study Group on Addressing Digital and Decentralized Finance\" (FY2026, 3rd Meeting)",
+      "content_text": "Regarding the above topic, there have been news reports that the Financial Services Agency is considering regulating unhosted wallets (\"unhosted\"). However, as far as I can tell from the secretariat briefing materials, that does not appear to be the case, so I am sharing my notes on the matter. As a preliminary premise, let me explain how to read secretariat briefing materials. Secretariat briefing materials are documents used in expert panels by the secretariat (often division or office directo",
+      "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/4e9058b690ac1a930e31d9780f570115e774da01.png",
+      "date_published": "2026-11-27T21:50:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1325",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/japans-fsa-considers-regulations-for-defi-and-self-custodial-wall-1325.html",
+      "title": "Japan's FSA Considers Regulations for DeFi and Self-Custodial Wallets, Transfer Waiting Periods Also Under Discussion",
+      "content_text": "It has been revealed that japan's Financial Services Agency (FSA) has begun considering latest regulations for providers of decentralized finance (DeFi) and self-custodial wallets. As reported by Cointelegraph on November 26, this comes as part of the FSA's financial strategy revealed in July to promote on-chain finance, and discussions have now entered the stage of addressing related risks. The goal is to compile an interim report by early 2027. The discussion paper proposed measures such as re",
+      "image": "https://assets.st-note.com/production/uploads/images/341294057/rectangle_large_type_2_eb512c020e1848c8ad127f713e1ca738.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-11-26T18:09:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1324",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/breaking-why-does-stablecoin-defi-offer-such-high-yields-breaking-1324.html",
+      "title": "Breaking: Why Does Stablecoin DeFi Offer Such High Yields? Breaking Down the Source of Yields and 5 Key Risks",
+      "content_text": "Around 2020 to 2021, when I was heavily involved in DeFi (decentralized finance), it was not uncommon in the cryptocurrency market to find investment destinations offering annual yields of 20%, 50%, or sometimes even over 100%. Just by depositing your assets, rewards would accumulate day after day. In an era when keeping money in a bank yielded almost no interest, the existence of such financial services was extremely appealing. However, as I actually continued to use DeFi, I also learned that h",
+      "image": "https://assets.st-note.com/production/uploads/images/341965874/rectangle_large_type_2_6e35ff328ab666a92b49fdd4afdd9e34.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-11-28T05:22:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1323",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/the-future-of-defi-and-self-hosted-wallets-under-discussion-by-th-1323.html",
+      "title": "The Future of \"DeFi and Self-Hosted Wallets\" Under Discussion by the FSA: Sorting Out Regulations and Risk Measures for On-Chain Finance in the AI Era",
+      "content_text": "Recent findings suggest that in the crypto-asset and Web3 space, one theme has been drawing more attention than ever before. That is how regulation and risk measures should be shaped for \"DeFi (decentralized finance)\" and \"unhosted wallets (self-custodial wallets),\" where owners manage their own private keys. On November 26, 2026, the Financial Services Agency (FSA) released secretariat briefing materials on these themes at a meeting of its \"Study Group on the Response to Digital and Decentraliz",
+      "image": "https://assets.st-note.com/production/uploads/images/341537624/rectangle_large_type_2_2d6076141e77825499e90d1e35cacddd.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-11-27T07:44:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "1322",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/breaking-nomuras-laser-digital-claims-defi-vaults-need-profession-1322.html",
+      "title": "Breaking: Nomura’s Laser Digital claims DeFi vaults need professional risk managers",
+      "content_text": "The bank's crypto arm wants institutional-style oversight of leverage and risk before big money moves on-chain. Tue 1 Dec 2026 · 10:23 EST\n·\n                            3 min read. In                                 DeFi. Nomura’s crypto arm has a suggestion for decentralized finance: someone should probably be watching the leverage. Laser Digital, the Japanese bank’s digital asset subsidiary, notes DeFi vaults need professional managers to oversee borrowing and risk. Coming to a sector founded ",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/01102305/library-nomura-s-laser-digital-says-defi-vaults-need-professiona-800x450.jpg",
+      "date_published": "2026-12-01T15:23:13+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1321",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/if-your-money-disappears-in-defi-who-protects-you-how-far-compens-1321.html",
+      "title": "If Your Money Disappears in DeFi, Who Protects You? — How Far Compensation and Private Insurance Go in a World Without Bank Deposit Insurance [Day 114]",
+      "content_text": "Key Takeaways from This Article• DeFi fundamentally lacks public protections like bank deposit insurance• Even with project compensation prepares or private insurance mechanisms, getting a full refund is not guaranteed• The speed and accuracy of disclosures following an incident serve as de facto protection. Day 114 of studying. A little over three weeks have passed since the Drift Protocol exploit on April 1 (approx. $285M). Today, rather than focusing on the incident itself, I looked into the ",
+      "image": "https://assets.st-note.com/production/uploads/images/343011414/rectangle_large_type_2_b41b04e5efaa9d1c2cab603d8633bca0.jpeg?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-11-30T10:48:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1320",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-crypto-asset-hack-losses-exceed-the-past-three-years--1320.html",
+      "title": "Tech Report: Crypto Asset Hack Losses Exceed the Past Three Years Combined: What Makes 2026 Different?",
+      "content_text": "Recent findings suggest that with only one month remaining in 2026, losses resulting from cryptocurrency hacks have already reached approximately 1.4144 trillion yen. Even if you combine all the losses from the three years between 2023 and 2025, they do not match the total from just the first 11 months of this year. On December 1, November data compiled by PeckShield, a firm specializing in blockchain security analytics, was reported, revealing that 64 major hacking incidents occurred, marking a",
+      "image": "https://assets.st-note.com/production/uploads/images/343409018/rectangle_large_type_2_f757ccbe69c984515824dd2cf2229856.png?fit=bounds&quality=85&width=1280",
+      "date_published": "2026-12-01T05:19:00",
+      "tags": [
+        "General"
+      ]
+    }
+  ]
+}

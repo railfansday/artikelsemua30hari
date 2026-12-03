@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Separating Social Media Analytics by Project: App Design Without Mixing Posts, Metrics, and Storage Locations</title>
+    <meta name="description" content="When managing social media for multiple stores or brands, you naturally want to gather the post metrics onto a single screen. However, merely adding a proj">
+    <meta name="keywords" content="separating, social, media, analytics, project, design">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/separating-social-media-analytics-by-project-app-design-without-m-743.html">
+    <meta property="og:title" content="Separating Social Media Analytics by Project: App Design Without Mixing Posts, Metrics, and Storage Locations">
+    <meta property="og:description" content="When managing social media for multiple stores or brands, you naturally want to gather the post metrics onto a single screen. However, merely adding a proj">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/343282482/rectangle_large_type_2_a38dd8d8237fc0badf666e33188cb5ed.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/separating-social-media-analytics-by-project-app-design-without-m-743.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Separating Social Media Analytics by Project: App Design Without Mixing Posts, Metrics, and Storage Locations", "image": ["https://assets.st-note.com/production/uploads/images/343282482/rectangle_large_type_2_a38dd8d8237fc0badf666e33188cb5ed.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-01T03:02:00", "dateModified": "2026-12-03T12:50:07.832692", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/separating-social-media-analytics-by-project-app-design-without-m-743.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua30hari/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Separating Social Media Analytics by Project: App Design Without Mixing Posts, Metrics, and Storage Locations", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/separating-social-media-analytics-by-project-app-design-without-m-743.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Separating Social Media Analytics by Project: App Design Without Mixing Posts, M?", "acceptedAnswer": {"@type": "Answer", "text": "When managing social media for multiple stores or brands, you naturally want to gather the post metrics onto a single screen. However, merely adding a project-switching mechanism later often leads to problems where the post list switches properly, yet ranking aggregations still include data from the"}}, {"@type": "Question", "name": "What are the key details about Separating Social Media Analytics by Project: App Design Without Mixing Posts, M?", "acceptedAnswer": {"@type": "Answer", "text": "This article is a practical guide for managers running social media across multiple projects, developers building manual-entry analytics apps, and those looking to expand existing single-project tools. It designs a cohesive flow covering everything from adding projects, registering social media acco"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-01T03:02:00">
+    <meta property="article:modified_time" content="2026-12-03T12:50:07.832692">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Separating Social Media Analytics by Project: App Design Without Mixing Posts, Metrics, and Storage Locations">
+    <meta name="twitter:description" content="When managing social media for multiple stores or brands, you naturally want to gather the post metrics onto a single screen. However, merely adding a proj">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/343282482/rectangle_large_type_2_a38dd8d8237fc0badf666e33188cb5ed.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Separating Social Media Analytics by Project: App Design Without Mixing Posts, Metrics, and Storage Locations</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 01 Dec 2026 &bull; ⏱️ 13 min read (2590 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Separating Social Media Analytics by Project: App Design Without Mixing Posts, Metrics, and Storage Locations%20https://railfansday.github.io/artikelsemua30hari/artikel/separating-social-media-analytics-by-project-app-design-without-m-743.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Separating Social Media Analytics by Project: App Design Without Mixing Posts, Metrics, and Storage Locations&url=https://railfansday.github.io/artikelsemua30hari/artikel/separating-social-media-analytics-by-project-app-design-without-m-743.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>When managing social media for multiple stores or brands, you naturally want to gather the post metrics onto a single screen.</li><li style='margin-bottom:6px;'>This article is a practical guide for managers running social media across multiple projects, developers building manual-entry analytics apps, and those looking to expand existing single-project tools.</li><li style='margin-bottom:6px;'>In a recent development, the structure covered here involves adding project tabs, registering Instagram and TikTok posts for a separate test project, and verifying that they do not mix into the original project's aggregations.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-743"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-743"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-743"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Separating Social Media Analytics by Project: App Design Without Mixing Posts, Metrics, and Storage Locations" loading="lazy" src="https://assets.st-note.com/production/uploads/images/343282482/rectangle_large_type_2_a38dd8d8237fc0badf666e33188cb5ed.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-743">When managing social media for multiple stores or brands, you naturally want to gather the post metrics onto a single screen. However, merely adding a project-switching mechanism later often leads to problems where the post list switches properly, yet ranking aggregations still include data from the previous project, or Instagram and TikTok metrics are displayed side by side as if they meant the same thing. Even if the interface looks clean, comparisons cannot be relied upon if data ownership remains ambiguous.</p>
+<p>This article is a practical guide for managers running social media across multiple projects, developers building manual-entry analytics apps, and those looking to expand existing single-project tools. It designs a cohesive flow covering everything from adding projects, registering social media accounts, and entering post data, to displaying rankings and monthly performance. It also draws a line between what can be left to AI implementation and what must be verified by humans using actual insights.</p>
+<p>In a recent development, the structure covered here involves adding project tabs, registering Instagram and TikTok posts for a separate test project, and verifying that they do not mix into the original project's aggregations. Actual performance metrics for fresh projects are entered manually by checking the insights for each social platform, and registered data is saved in the browser used for entry. The following procedures are built on this verified scope. They do not assume automatic data retrieval, cross-device synchronization, or driving sales growth through analysis results.</p>
+<p>Do Not Stop at Making Project Switching Purely Visual.</p>
+<p>Assign Ownership to Posts and Metrics.</p>
+<p>Separate Input Fields for Instagram and TikTok.</p>
+<p>Standardize the Entry Points for Rankings and Monthly Aggregations.</p>
+<p>Do Not Confuse 24-Hour Values with 72-Hour Values.</p>
+<p>Clearly Define the Scope of Browser Storage.</p>
+<p>Verify Cross-Contamination and Missing Data with a Test Project.</p>
+<p>Prompt Templates for AI and Operational Checklists.</p>
+<p>According to recent reports, adding an "Add Project" button and tabs to a single-project screen makes it look as though it supports multiple projects. However, the first thing to check is not how the tabs look. It is whether the storage location for posts, the collection of posts passed to aggregation routines, and the value determining the currently displayed project all reference the same project ID. If even one of these relies on an outdated fixed value, figures from another project will bleed in immediately after switching tabs.</p>
+<p>Use the project name merely as a human-facing display label, and use a durable, immutable identifier for data associations. This ensures that even if you modify a project name later, the ownership of posts will not shift. For each post, assign a project ID, social media type, post ID or URL, publication date/time, and the recorded metrics along with the verification timestamp. The aggregation process should first filter posts by the at the moment displayed project ID, and only then apply conditions for the social platform, date range, and metrics. Enforcing this sequence minimizes mistakes where different screens implement filtering differently.</p>
+<p>It has been revealed that on the project addition screen, allow consumers to register a project name along with Instagram and TikTok usernames. Since some projects manage only one platform, neither username should be mandatory. After registration, verify in one continuous workflow that projects can be switched via tabs and that doing so switches the post list, rankings, and monthly performance to the identical data owner.</p>
+<p>Even when aiming for a "per-project" design, progress will stall if what belongs to a project remains vague. At a minimum, distinguish between project settings, social media accounts, posts, and metric records. Project settings hold display names and similar attributes, while social media accounts store platform names and usernames. Posts carry the proof that they belong to that specific project, platform, and account. Metrics record the numerical values along with the timestamp when they were retrieved or verified.</p>
+<p>According to recent reports, for instance, if someone attempts to register the same post URL under two different projects, a simple save routine might leave duplicates. At the point of input, verify which project and account the URL belongs to, and decide whether to revision or hold if an existing record is found. Searching solely by project name is fragile against variations in notation, so cross-checking the post URL with internal IDs is safer. However, decide on URL formats and post ID handling for each platform only after verifying them against real post data.</p>
+<p>Industry observers note that also record the source of the entered numbers. In new projects, the workflow relies on manually entering values checked on each social media platform's insights screen, so saving only the numbers makes it impossible to distinguish input errors from actual changes later on. Build a structure capable of logging the reviewer, the time of verification, the target post, the screen viewed, and any notes. There is no need to display everything on the screen at all times, but being able to trace back to the supporting evidence when opening a figure is essential.</p>
+<p>It has been revealed that even when using shared display components across projects, always pass the currently displayed project ID when querying data. Avoid configurations where only the post list is separated by project while rankings and graphs are calculated across all entries. Aligning the conditions received by shared components to "Project ID, Social Media Platform, Period, and Metric" clarifies the inspection points when adding more screens.</p>
+<p>While both Instagram and TikTok handle short videos, item names and display conditions on their insights screens should not unconditionally be treated as the same metrics. On application screens, show only the items verifiable for each specific service; when using a common display, define in advance "what will be compared as having equivalent meaning." Merely making column names similar will not eliminate differences in base populations or measurement conditions.</p>
+<p>According to recent reports, provide separate input forms for each service, and register data while viewing the post URL, publication date and time, verification time, and required performance values. If a value is not displayed, treat it as blank or unretrieved, and never arbitrarily insert a zero. If a zero is actually displayed, store it as a measured zero. Replacing unretrieved values with zero erroneously lowers rankings and averages, making it harder to identify items that need to be fetched again.</p>
+<p>For a project where only one social media platform is registered, explaining that "No account is registered" is clearer than showing an empty graph on the other tab. Also distinguish between states where an account exists but no posts are registered, and where posts exist but metrics have not been retrieved. This allows users to determine from the screen what tasks remain.</p>
+<p id="sec-mid-743">Recent findings suggest that operators should enter values exactly as seen in social media insights and not have AI populate missing numbers. AI can generate form structures, mandatory conditions, input error detection, and display notes. Whether numbers are genuine and whether cross-service comparisons are permissible must be decided by someone who can view the original sources.</p>
+<p>Post rankings, monthly performance, and post lists use the same source data even if their presentations differ. A situation where the post list in Project A's tab only contains Project A, but the ranking includes Project B, is difficult to notice just by glancing at part of the screen. Design the system with a single shared filter prior to aggregation, from which each screen receives its results.</p>
+<p>In rankings, always display which value is being used for sorting. Lumping views, reach, saves, and other figures into a single "good post" metric obscures the rationale behind the ranking. When a user selects a metric, accompany the screen with the presently displayed project, social media platform, target period, and acquisition time. Being able to recalculate under identical conditions provides reliability to the rankings.</p>
+<p>The meaning of monthly performance changes depending on whether it is grouped by publication month or the month metrics were checked. If tracking the number of posts by publication month, use the publication date and time as the baseline. If comparing view counts at a given point on a monthly basis, older posts tend to have an advantage unless the verification time and elapsed time since posting are aligned. Therefore, indicate on each figure of the monthly screen which baseline was used for aggregation. Before implementation, hand-calculate sample displays using a small number of posts to determine expected values.</p>
+<p>When switching projects, verify whether the rankings, monthly performance, and 24-hour vs. 72-hour comparisons all change together. Allowing screens to hold separate switching states risks users comparing different projects without realizing it. Sharing the presently displayed project ID across the entire screen and displaying the project name in headings makes verification easier.</p>
+<p>Sources indicate that features that compare 24 hours and 72 hours post-publication presuppose that both figures belong to the same metric for the exact same post. For posts with an unknown publication time, shifted acquisition times, or where only one side has been entered, indicate that state in the comparison table. Do not let AI estimate missing values or calculate differences using zero.</p>
+<p>Separating the input fields into "hours elapsed since publication" and "actual verification time" makes later verification easier. There are times when insights cannot be checked exactly 24 hours later. In such cases, recording the actual verification time alongside the nominal classification helps determine whether the data can be used for strict comparisons. This prevents users from mistakenly assuming measurement times matched perfectly based solely on the display label "24 hours later.".</p>
+<p>In a recent development, ensure comparison results allow owners to trace back not only to the difference figure, but also to the two original values, the post URL, the source, and the verification time. When a difference looks suspicious, it will be clear which input needs correcting. After making corrections, recalculate under the same conditions and confirm that values for other projects have not changed.</p>
+<p>Organizing these states before generating graphs gives meaning even to blank spaces in the charts. If operators can tell the difference between "unentered," "ineligible," and "timing discrepancies," they can understand what tasks are required prior to analysis.</p>
+<p>Under this architecture, registered data is stored in the browser used to input it. Users must be informed of this condition at the outset. Opening the same URL on a different computer or browser does not guarantee that previously entered projects will automatically appear. Explain what happens if browser data is cleared only after directly verifying the application's storage method. Avoid guidance implying that cloud syncing or collaborative editing is available.</p>
+<p>Industry observers note that clearly specify the storage location as part of the screen's specifications, and reload immediately after adding a project to test whether the content persists. Furthermore, verify in the user's browser that posts correctly return to their proper projects even after switching between projects. If the workflow requires transferring data, consider designs for export and synchronization separately. However, do not write in articles or on the screen about unimplemented features as if they already exist.</p>
+<p>Recent findings suggest that when multiple people are responsible for data entry, different data under the same project name will proliferate unless you decide whose browser holds the master record. Once collaborative requirements arise, it is time to design permissions management and storage capable of handling shared data, rather than merely expanding operations while keeping data stored locally. Start by accurately communicating the current storage scope and limiting usage to that scope.</p>
+<p>Industry observers note that to verify project-specific displays, create a test project whose numbers clearly differ from the original project. Register Instagram and TikTok posts to the test project, and while switching projects, check the post list, rankings, monthly performance, and the 24-hour and 72-hour displays. Confirm that data from the original project does not mix into the test project and that test posts do not appear in the original project. In the actual verification scope as well, test posts for both social platforms were registered to confirm that data does not mix.</p>
+<p>Next, test a project configured with only one social media platform, a project with zero posts, and posts with some metrics left unentered. In every case, check that the app does not guess values and display them. If the display indicates why data is absent, it leads smoothly to the next step of input or verification. Avoid situations where rankings appear while the meaning of blank fields remains ambiguous.</p>
+<p>Beyond inspecting the screen, create expected values manually. For example, enter metrics for only one of two test posts and verify whether the number of items eligible for the ranking becomes one. On the monthly screen, use posts with different publication months to check how they are sorted by month. Check that names or numbers from the previous project do not linger after switching projects, and verify whether reloading yields the same result.</p>
+<p>Recording test results with "screen name, selected project, expected posts, actual posts displayed, verdict" allows you to recheck them during revisions. Rather than fixing only the screen that failed, inspecting all screens that share the same common filter helps prevent recurrence.</p>
+<p>When asking an AI to expand an existing app, simply saying "make it so I can add projects" is not enough. Provide conditions for display, storage, aggregation, missing data, and validation all together. Please adjust the following prompt according to your actual service names, storage methods, and existing data structures.</p>
+<p>Please update our existing single-project social media analytics app to support multiple projects. Allow users to register a project name and Instagram/TikTok usernames, and make it possible to register only one of the platforms. Give posts and metrics a project ID and social platform type, and ensure that filtering by the currently displayed project ID is always performed first across the post list, rankings, monthly performance, and comparisons at 24 and 72 hours post-publication. Do not convert unacquired metrics into zeros. Clearly indicate on the screen that registered content is saved to the browser used for entry. Please populate a separate test project with posts from both platforms and verify that data does not mix between it and the original project, and that projects with only one platform or with blank metrics do not produce incorrect displays. Report the modified data structures, test procedures, and any unverified points.</p>
+<p>What humans should verify are the mapping between post URLs and projects, values seen on insight screens, the meaning of metrics, and check points that can be used for comparisons. What you can delegate to AI is implementing forms and filters, distinguishing input states, preparing test cases, and organizing results. Dividing roles this way lets you judge screen completion and numerical accuracy separately.</p>
+<p>Sources indicate that A checklist before publishing or sharing should include at least the following: Do all aggregations change when switching project tabs? Do posts fail to appear in other projects? Can projects using only Instagram or only TikTok be used? Are unacquired metrics distinguished from actual zeros? Do 24-hour and 72-hour values include data sources and check points? Does registered content remain after reloading? Is there any phrasing that promises synchronization with other browsers? Verify these on the actual screens before handing the app over to operations.</p>
+<p id="sec-end-743">Sources indicate that this design can also be applied beyond social media to multi-store reports, advertising project performance sheets, and reservation analysis by store. What they have in common is fixing data ownership and sources before tackling visual switching. Make it your condition of completion that, even as projects increase, you can always explain where every number came from.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="the-mindset-that-may-soften-social-medias-toll-on-your-mental-hea-1203.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The Mindset That May Soften Social Media&#x27;s Toll On Your Mental Health</a></li><li><a href="latest-update-how-substantial-brother-watch-turned-an-age-check-i-747.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: How Substantial Brother Watch turned an age check into a social media exodus</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b11657e023c4b3dae17beb4352582ef&amp;url=https%3a%2f%2fnote.com%2fegashi_aiwork%2fn%2fn6acd5a0ed31d%3fhl%3den&amp;c=8533889232889969046&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="varietys-faith-media-impact-report-zeeko-zaki-tracy-morgan-more-744.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #744. Variety&#x27;s Faith &amp; Media Impact Report: Zeeko Zaki, Trac</a></div>
+        <div><a href="breaking-the-cushion-question-what-a-flat-retail-discount-rate-wo-742.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #742. Breaking: The cushion question: what a flat retail disc &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="the-mindset-that-may-soften-social-medias-toll-on-your-mental-hea-1203.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1203. The Mindset That May Soften Social Media's Toll On Your Mental Health
+        </a>
+        
+        <a href="latest-update-how-substantial-brother-watch-turned-an-age-check-i-747.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #747. Latest Update: How Substantial Brother Watch turned an age check into a social media exodus
+        </a>
+        
+        <a href="case-study-social-media-strategy-for-a-tourist-destination-on-sit-745.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #745. [Case Study] Social Media Strategy for a Tourist Destination | On-Site Experiences by Skilled Photographers and a Dedicated Landing Page
+        </a>
+        
+        <a href="cncf-accepts-kuberay-as-a-sandbox-project-1343.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1343. CNCF Accepts KubeRay as a Sandbox Project
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-todays-featured-official-tech-news-flash-december-2-2-1349.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1349. Tech Report: Today&#x27;s Featured Official Tech News Flash: December 2, 2026 Edition</a></li><li style="margin-bottom:5px;"><a href="docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes-1348.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1348. Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes</a></li><li style="margin-bottom:5px;"><a href="you-thought-you-approved-this-destinationhow-ai-api-keys-are-stol-1347.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1347. You Thought You Approved &quot;This Destination&quot;—How AI API Keys Are Stolen in Docker Sandboxes and What to Do Today</a></li><li style="margin-bottom:5px;"><a href="kcna-study-time-is-the-official-courses-810-hours-enough-for-work-1346.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1346. KCNA Study Time: Is the Official Course&#x27;s 8–10 Hours Enough for Working Professionals from a Humanities Background?</a></li><li style="margin-bottom:5px;"><a href="latest-update-echostar-selects-suse-to-simplify-and-secure-infras-1345.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1345. Latest Update: EchoStar Selects SUSE to Simplify and Secure Infrastructure Behind Manufacturer-Wide Growth</a></li><li style="margin-bottom:5px;"><a href="cluster-management-application-market-report-2026-forecasts-growt-1344.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1344. Cluster Management Application Market Report 2026 Forecasts Growth from $11.59 Billion (2025) to $16.28 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, NVIDIA, HPE ...</a></li><li style="margin-bottom:5px;"><a href="cncf-accepts-kuberay-as-a-sandbox-project-1343.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1343. CNCF Accepts KubeRay as a Sandbox Project</a></li><li style="margin-bottom:5px;"><a href="mirantis-gives-developers-a-governed-platform-for-running-ai-agen-1342.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1342. Mirantis gives developers a governed platform for running AI agents on Kubernetes</a></li><li style="margin-bottom:5px;"><a href="cast-ai-automates-amazon-eks-upgrades-with-autolifecycle-1341.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1341. Cast AI Automates Amazon EKS Upgrades With AutoLifecycle</a></li><li style="margin-bottom:5px;"><a href="dynatrace-named-2026-aws-technology-partner-of-the-year-for-north-1340.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1340. Dynatrace Named 2026 AWS Technology Partner of the Year for North America</a></li><li style="margin-bottom:5px;"><a href="cloud-devops-engineer-practice-exams-divide-across-5-weekdays-for-1339.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1339. Cloud DevOps Engineer Practice Exams: Divide Across 5 Weekdays for Non-Tech Self-Study</a></li><li style="margin-bottom:5px;"><a href="tech-report-new-relic-unveils-agent-to-agent-integration-with-aws-1338.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1338. Tech Report: New Relic Unveils Agent-to-Agent Integration with AWS DevOps Agent to Accelerate Incident Resolution and Reduce Costly Downtime</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

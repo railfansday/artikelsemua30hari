@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Sitemap: https://railfansday.github.io/artikelsemua30hari/sitemapindex.xml
+Sitemap: https://railfansday.github.io/artikelsemua30hari/sitemap.xml
+Sitemap: https://railfansday.github.io/artikelsemua30hari/news-sitemap.xml
+Sitemap: https://railfansday.github.io/artikelsemua30hari/image-sitemap.xml
+Sitemap: https://railfansday.github.io/artikelsemua30hari/feed.xml
