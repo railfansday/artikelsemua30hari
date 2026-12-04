@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and C Drive Free Space</title>
+    <meta name="description" content="&quot;I have free space on Windows, but it won't start.&quot; &quot;I deleted files in Windows, but free space on my Mac didn't increase.&quot; With Parallels Desktop, storage">
+    <meta name="keywords" content="tech, running, space, windows, parallels, isolating">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-running-out-of-space-on-windows-11-in-parallels-isola-2802.html">
+    <meta property="og:title" content="Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and C Drive Free Space">
+    <meta property="og:description" content="&quot;I have free space on Windows, but it won't start.&quot; &quot;I deleted files in Windows, but free space on my Mac didn't increase.&quot; With Parallels Desktop, storage">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/343814186/rectangle_large_type_2_987e1208cf7dcd843dcd5d659bb1662e.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-running-out-of-space-on-windows-11-in-parallels-isola-2802.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and C Drive Free Space", "image": ["https://assets.st-note.com/production/uploads/images/343814186/rectangle_large_type_2_987e1208cf7dcd843dcd5d659bb1662e.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-02T03:20:00", "dateModified": "2026-12-04T11:36:56.439547", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-running-out-of-space-on-windows-11-in-parallels-isola-2802.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua30hari/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and C Drive Free Space", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-running-out-of-space-on-windows-11-in-parallels-isola-2802.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and?", "acceptedAnswer": {"@type": "Answer", "text": "\"I have free space on Windows, but it won't start.\" \"I deleted files in Windows, but free space on my Mac didn't increase.\" With Parallels Desktop, storage exists both inside Windows and on the Mac side where the virtual machine is hosted."}}, {"@type": "Question", "name": "What are the key details about Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and?", "acceptedAnswer": {"@type": "Answer", "text": "First, let's identify which one is running out of space. This article explains how to check your storage and how to clean up files you can confidently identify as unnecessary. It does not cover expanding virtual disks or deleting snapshots."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-02T03:20:00">
+    <meta property="article:modified_time" content="2026-12-04T11:36:56.439547">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and C Drive Free Space">
+    <meta name="twitter:description" content="&quot;I have free space on Windows, but it won't start.&quot; &quot;I deleted files in Windows, but free space on my Mac didn't increase.&quot; With Parallels Desktop, storage">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/343814186/rectangle_large_type_2_987e1208cf7dcd843dcd5d659bb1662e.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and C Drive Free Space</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 02 Dec 2026 &bull; ⏱️ 8 min read (1608 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and C Drive Free Space%20https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-running-out-of-space-on-windows-11-in-parallels-isola-2802.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and C Drive Free Space&url=https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-running-out-of-space-on-windows-11-in-parallels-isola-2802.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>"I have free space on Windows, but it won't start." "I deleted files in Windows, but free space on my Mac didn't increase." With Parallels Desktop, storage exists both inside Windows and on the Mac side where the virtual machine is hosted.</li><li style='margin-bottom:6px;'>First, let's identify which one is running out of space.</li><li style='margin-bottom:6px;'>According to recent reports, this guide applies to standard Windows 11 virtual machines running on Parallels Desktop on a Mac.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2802"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2802"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2802"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Running Out of Space on Windows 11 in Parallels | Isolating Mac and C Drive Free Space" loading="lazy" src="https://assets.st-note.com/production/uploads/images/343814186/rectangle_large_type_2_987e1208cf7dcd843dcd5d659bb1662e.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2802">"I have free space on Windows, but it won't start." "I deleted files in Windows, but free space on my Mac didn't increase." With Parallels Desktop, storage exists both inside Windows and on the Mac side where the virtual machine is hosted.</p>
+<p>First, let's identify which one is running out of space. This article explains how to check your storage and how to clean up files you can confidently identify as unnecessary. It does not cover expanding virtual disks or deleting snapshots.</p>
+<p>According to recent reports, this guide applies to standard Windows 11 virtual machines running on Parallels Desktop on a Mac. Configurations using Boot Camp, configurations using physical disks directly, and preview x86 emulation are not covered. It assumes a standard setup of Windows x64 on Intel Macs and Windows 11 Arm on Apple silicon Macs. No testing on actual hardware was performed. Official information was last verified on December 2, 2026.</p>
+<p>Save any documents you are currently working on and note down the warning message. Identify which of the following situations describes the problem you are experiencing.</p>
+<p>Parallels warns of insufficient disk space before Windows starts.</p>
+<p>Windows starts, but runs out of space during updates or installations.</p>
+<p>Saving fails only when saving documents or photos to a specific folder.</p>
+<p>If a warning prompting you to "free up space on the disk storing the virtual machine" appears before startup, official Parallels documentation indicates that the host side lacks free space. Rather than repeatedly trying to start Windows, check where the virtual machine is stored in Step 3.</p>
+<p>According to recent reports, the "Desktop" and "Downloads" folders visible in Windows might be shared with the corresponding folders on your Mac. Do not assume they are independent copies inside the C drive based solely on their names.</p>
+<p>Industry observers note that deleting files in shared locations from within Windows may bypass the Recycle Bin and delete them permanently, depending on the product version and sharing configuration. In this guide, we will not clean up shared folders from the Windows side. Leave any files whose save locations are unclear as they are.</p>
+<p>Open File Explorer from the Windows taskbar.</p>
+<p>Select "PC" on the left side (labeled "This PC" in English).</p>
+<p>Under "Devices and drives," find the drive where Windows is installed, such as "Local Disk (C:)".</p>
+<p>Note down the total capacity and available free space for that drive.</p>
+<p>From Start, open "Settings" → "System" → "Storage," wait for the calculation to finish, and review the breakdown.</p>
+<p>Sources indicate that record numbers for network locations or shared folders separately from those for the C drive. If Windows fails to start, you can skip this check and proceed to the next step, noting that you "could not check.".</p>
+<p>Parallels Desktop 26 also adds a feature that allows Windows to recognize the actual free space available on your Mac. Because how this is displayed varies by version, do not assume there is sufficient headroom on the Mac side based solely on Windows numbers; inspect both.</p>
+<p>The following is an explanatory diagram separating the locations to check. It is not an actual settings screen.</p>
+<p>Even if your Mac has free storage space, if your virtual machine is placed on an external drive, you will also need to check that external drive.</p>
+<p>Right-click the Parallels Desktop icon in the Dock and open "Control Center.".</p>
+<p>Right-click the name of the target Windows machine and select "Show in Finder" (or "Show in Finder" in English).</p>
+<p>Select the virtual machine ending in ".pvm" shown in Finder, right-click it, and open "Get Info.".</p>
+<p>In a recent development, check the "Where" path and file size. Do not open the contents of the file or delete it.</p>
+<p>Select the disk containing that virtual machine in Finder, and check the available space via "File" → "Get Info" (Command + I). If you cannot select the disk, note down the location of the virtual machine and consult someone regarding confirming the storage destination.</p>
+<p>If you also want to check the usage status of your Mac itself, go to the Apple menu → "System Settings" → "General" → "Storage" on macOS Ventura 13 or later. On Monterey 12, open Apple menu → "About This Mac" → "Storage.".</p>
+<p>The size of the .pvm file viewed here is the size of the virtual machine file on the Mac side. It does not necessarily match the capacity and free space shown on the Windows C drive. Do not add the two together to calculate "usable capacity.".</p>
+<p>In Windows, open "Settings" → "System" → "Storage" → "Cleanup recommendations.".</p>
+<p>Review candidates such as temporary files and unused apps by reading their details.</p>
+<p>Select only the items whose location and purpose you understand, and which you have determined to be unnecessary.</p>
+<p>After reviewing your selections, execute "Clean up" for the corresponding section.</p>
+<p id="sec-mid-2802">Recommendations are not orders to delete. Please keep downloaded manuscripts, purchased data, necessary applications, and files of unknown purpose. Deleting "Previous Windows installation(s)" removes the option to revert to an earlier version, so do not select it this time.</p>
+<p>Check the storage location in Finder and clean up files other than the virtual machine, starting with those you can determine on your own are unnecessary. Make sure you have copies of necessary files that can be opened in another location. Emptying the Trash permanently deletes items, so review its contents before emptying it.</p>
+<p>Do not delete .pvm files, internal virtual disks, snapshots, or backups whose purpose you do not understand simply because they are large. If free space is low on both sides, first free up space in the Mac storage location to ensure safe startup and file saving, and only then check the Windows side.</p>
+<p>According to recent reports, even if you clean up unnecessary files within Windows, the size of the .pvm file on the Mac side will not necessarily shrink immediately. "Reclaiming disk space" to return unused space from Windows back to your Mac is a separate process from deleting files inside Windows.</p>
+<p>Additionally, "expanding" a virtual disk is an operation that increases capacity on the Windows side, not one that increases physical free space on your Mac. Do not proceed by simply increasing the capacity setting number while your Mac storage remains full.</p>
+<p>Recent findings suggest that reclaiming space, expanding disks, and deleting snapshots require checking backups, product versions, and disk configurations. This article does not perform these operations. Official expansion instructions also include warnings about taking prior backups and checking for disk errors. If this is your first time and you are unsure how to proceed, gather the results up to this point and consult support.</p>
+<p>It has been revealed that recheck the free space on the exact disk you cleaned up, and then retry the startup, enhancement, or save operation that initially failed. Make sure not to compare figures across different disks.</p>
+<p>If the concern does not improve, the displayed free space conflicts with the warning, or you cannot tell what can be cleaned up, provide the following information to Parallels Support or your system administrator.</p>
+<p>The full text of the warning and whether it appears during startup, updating, or saving.</p>
+<p>The total capacity and free space of the Windows C drive (or note that Windows fails to boot).</p>
+<p>The save location of the .pvm file and the free space of the disk hosting it.</p>
+<p>Your Mac model, macOS version, Parallels version and edition, and Windows version.</p>
+<p>What you cleaned up and what changed before and after.</p>
+<p>Avoid posting folder names containing personal names directly to public forums; share only the necessary information.</p>
+<p>You do not need to upgrade Parallels or macOS just to perform this check. Specifically on Monterey 12, even if it is listed in the official system requirements, the notes state to "install an earlier product version rather than Parallels Desktop 26," which does not mean that version 26 will run.</p>
+<p>The current requirements page covers Parallels Desktop 27, and information regarding Intel Mac support is handled separately from version 26. Check your combination of Mac, macOS, and product version, and do not force an operation if your screen does not match another version's interface. This article does not guarantee ongoing support for legacy environments or operation across all configurations.</p>
+<p>When troubleshooting low disk space in Parallels, consider the Windows C drive, the disk hosting the virtual machine, and the save destinations of shared folders separately. If you can identify where the warning appears and check the two free space figures, it will be much easier to consult on which side needs to be cleaned up.</p>
+<p>Do not delete unrecognized virtual machine files or shared destinations, and be sure to distinguish between reclaiming space and expanding disks. Even if you stop after performing only the cleanup steps you can safely evaluate, you will still make progress toward isolating the cause.</p>
+<p>Date of verification: December 2, 2026. Physical device testing has not been performed. Rather than assuming screenshot examples from older KBs reflect current screens as-is, current official guidance for both Windows and Mac was cross-referenced.</p>
+<p>Parallels: Insufficient space when starting a virtual machine (KB 10117).</p>
+<p>Parallels: Checking the space a virtual machine uses on Mac (KB 118158).</p>
+<p>Parallels: Free Mac space and reclaiming disk space (KB 123553).</p>
+<p>Parallels: Crucial considerations before expanding a virtual disk (KB 113972).</p>
+<p>Parallels: Using Mac user files in Windows (Sharing and deletion precautions).</p>
+<p>Parallels: Desktop 26 system requirements and notes for older macOS versions.</p>
+<p>Parallels: Current system requirements.</p>
+<p>Parallels: Desktop 26 announcement (Mac free space display feature).</p>
+<p>Microsoft: Free up drive space in Windows.</p>
+<p>Apple: Free up storage space on Mac.</p>
+<p id="sec-end-2802">Apple: Get file, folder, and disk information on Mac.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-global-halal-food-market-2035-size-share-trends-forec-2826.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Global Halal Food Market 2035: Size, Share, Trends, Forecast, and Competitive Analysis | Market to Reach $6.80 Trillion as Digital Certification and Premiumization Drive 8.6% CAGR</a></li><li><a href="quantum-space-provides-first-business-update-as-a-public-tech-gia-2786.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Quantum Space Provides First Business Update as a Public Tech giant and Files Current Report on Form 8-K with Third Quarter Financial Statements and Pro Forma Information</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b12a5d7a37745c1a60a71524e89517a&amp;url=https%3a%2f%2fnote.com%2feager_serval1675%2fn%2fnd730be8e1124%3fhl%3den&amp;c=8597366791972751933&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="premier-energies-into-space-solar-with-german-partnership-2803.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2803. Premier Energies into Space Solar with German Partnersh</a></div>
+        <div><a href="octopus-inspired-robot-could-explore-spacecraft-and-navigate-rugg-2801.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2801. Octopus-Inspired Robot Could Explore Spacecraft and Nav &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-global-halal-food-market-2035-size-share-trends-forec-2826.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2826. Tech Report: Global Halal Food Market 2035: Size, Share, Trends, Forecast, and Competitive Analysis | Market to Reach $6.80 Trillion as Digital Certification and Premiumization Drive 8.6% CAGR
+        </a>
+        
+        <a href="industry-news-how-to-free-up-space-in-your-microsoft-onedrive-sto-2790.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2790. Industry News: How to free up space in your Microsoft OneDrive storage
+        </a>
+        
+        <a href="quantum-space-provides-first-business-update-as-a-public-tech-gia-2786.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2786. Quantum Space Provides First Business Update as a Public Tech giant and Files Current Report on Form 8-K with Third Quarter Financial Statements and Pro Forma Information
+        </a>
+        
+        <a href="industry-news-small-on-demand-vs-medium-lift-rockets-diverging-be-2781.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2781. Industry News: Small, on-demand vs medium-lift rockets: Diverging bets test India’s space-tech ambitions
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="reflecting-on-an-e-commerce-business-with-over-nt400-million-in-a-2935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2935. Reflecting on an E-Commerce Business with Over NT$400 Million in Annual Sales: Why Revenue, Profit, and Cash Must Be Analyzed Separately</a></li><li style="margin-bottom:5px;"><a href="the-next-phase-of-e-commerce-how-personalisation-is-transforming--2934.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2934. The next phase of e-commerce: How personalisation is transforming health and wellness shopping</a></li><li style="margin-bottom:5px;"><a href="top-10-crypto-payment-gateway-providers-in-2026-2933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2933. Top 10 Crypto Payment Gateway Providers in 2026</a></li><li style="margin-bottom:5px;"><a href="bridgeline-sets-new-sales-velocity-record-with-ai-shopping-assist-2932.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2932. Bridgeline Sets New Sales Velocity Record with AI Shopping Assistant Win in 29 Hours</a></li><li style="margin-bottom:5px;"><a href="professor-jae-sun-seo-receives-inaugural-mid-career-faculty-award-2931.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2931. Professor Jae-sun Seo Receives Inaugural Mid-Career Faculty Award for AI Hardware Research</a></li><li style="margin-bottom:5px;"><a href="kb-kookmin-bank-ceo-candidate-seo-ki-won-generational-change-is-n-2930.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2930. KB Kookmin Bank CEO Candidate Seo Ki-won: &quot;Generational Change Is Not About Age - Thinking and Actions Must Be Young&quot;</a></li><li style="margin-bottom:5px;"><a href="seo-ki-won-tapped-as-kb-kookmin-bank-ceo-in-generational-leadersh-2929.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2929. Seo Ki-won tapped as KB Kookmin Bank CEO in generational leadership shift</a></li><li style="margin-bottom:5px;"><a href="seo-or-google-ads-how-cyprus-businesses-can-decide-where-to-spend-2928.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2928. SEO or Google Ads? How Cyprus businesses can decide where to spend in 2027</a></li><li style="margin-bottom:5px;"><a href="what-are-the-key-points-of-note-seo-how-to-create-articles-that-g-2927.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2927. What Are the Key Points of note SEO? How to Create Articles That Get Read via Google Search</a></li><li style="margin-bottom:5px;"><a href="seo-in-young-who-lost-15-kg-reveals-the-identity-of-this-juice-sh-2926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2926. Seo In-young, who lost 15 kg, reveals the identity of &quot;this juice&quot; she drank with eggs [Celebrity Wellness]</a></li><li style="margin-bottom:5px;"><a href="winning-seo-writing-jobs-with-ai-a-practical-guide-for-freelancer-2925.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2925. Winning SEO Writing Jobs with AI: A Practical Guide for Freelancers to Land and Deliver High-Ranking Article Projects</a></li><li style="margin-bottom:5px;"><a href="from-seo-to-aio-how-generative-ai-is-changing-the-structure-of-we-2924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2924. From SEO to AIO: How Generative AI Is Changing the Structure of Web Production, Advertising, and Content Businesses｜野口｜ITアーキテクトの現場ノート</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

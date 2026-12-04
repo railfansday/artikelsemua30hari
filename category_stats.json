@@ -1,18 +1,21 @@
 {
-  "generated_at": "2026-12-03T15:01:23.536002",
-  "total_articles": 1349,
+  "generated_at": "2026-12-04T12:40:57.033772",
+  "total_articles": 2935,
   "by_category": {
-    "General": 645,
-    "AI & Tech": 410,
-    "Business & Policy": 120,
-    "Hardware & Chips": 81,
-    "EV & Auto": 49,
-    "Gadgets": 44
+    "Business & Policy": 276,
+    "General": 1247,
+    "AI & Tech": 904,
+    "Gadgets": 133,
+    "EV & Auto": 195,
+    "Hardware & Chips": 180
   },
   "top_sources": {
-    "Bing": 1346,
+    "Bing": 2927,
+    "Note": 2,
+    "Yahoo": 2,
+    "Grist": 1,
+    "Freepressjournal": 1,
     "Unite": 1,
-    "Newsweek": 1,
-    "Yahoo": 1
+    "Newsweek": 1
   }
 }

@@ -7,197 +7,189 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua30hari/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 15:01:23 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:40:57 -0000</lastBuildDate>
     
         <item>
-            <title>Tech Report: Today's Featured Official Tech News Flash: December 2, 2026 Edition</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-todays-featured-official-tech-news-flash-december-2-2-1349.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-todays-featured-official-tech-news-flash-december-2-2-1349.html</guid>
-            <description>Industry observers note that good morning! From a tech curator's perspective, here are three carefully selected, highly relevant, and impactful official updates for indie developers and engineers today (December 2, 2026). Sources indicate that at AWS re:Invent, AWS and OpenAI ann...</description>
+            <title>Reflecting on an E-Commerce Business with Over NT$400 Million in Annual Sales: Why Revenue, Profit, and Cash Must Be Analyzed Separately</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/reflecting-on-an-e-commerce-business-with-over-nt400-million-in-a-2935.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/reflecting-on-an-e-commerce-business-with-over-nt400-million-in-a-2935.html</guid>
+            <description>In a recent development, "Sales went up this week. Should we increase advertising next week?". When running an e-commerce business, it is tempting to answer questions like this on the spot. If it were me today, after looking at the sales graph, I would check how much profit remai...</description>
         </item>
         <item>
-            <title>Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes-1348.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes-1348.html</guid>
-            <description>Docker has patched a high-severity vulnerability in Docker Sandboxes that could allow malicious third-party AI agent kits to steal developers’ API credentials through seemingly routine software updates. Tracked as CVE-2026-136998, the vulnerability exploits a flaw in how Docker S...</description>
+            <title>The next phase of e-commerce: How personalisation is transforming health and wellness shopping</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/the-next-phase-of-e-commerce-how-personalisation-is-transforming--2934.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/the-next-phase-of-e-commerce-how-personalisation-is-transforming--2934.html</guid>
+            <description>Authored by : Anvi Shah, Co-Founder &amp; Chief Business Officer, HyugaLife. E-commerce has changed the way people discover, consider, and buy products. However, the next evolution in the world of digital commerce is beyond convenience, competition, and fast delivery. The newly intro...</description>
         </item>
         <item>
-            <title>You Thought You Approved "This Destination"—How AI API Keys Are Stolen in Docker Sandboxes and What to Do Today</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/you-thought-you-approved-this-destinationhow-ai-api-keys-are-stol-1347.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/you-thought-you-approved-this-destinationhow-ai-api-keys-are-stol-1347.html</guid>
-            <description>Docker Sandboxes is a tool designed to run AI coding agents inside isolated virtual machines (microVMs). Its core architectural promise is: "API keys never enter the sandbox." The keys remain on the host side, and the host proxy only swaps in the real keys for requests sent by th...</description>
+            <title>Top 10 Crypto Payment Gateway Providers in 2026</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/top-10-crypto-payment-gateway-providers-in-2026-2933.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/top-10-crypto-payment-gateway-providers-in-2026-2933.html</guid>
+            <description>According to recent reports, cryptocurrency payment gateways allow businesses to accept digital assets while receiving proceeds in cryptocurrency or traditional currencies. According to Alvarez &amp; Marsal, stablecoin payments reached at least USD 401 billion during the first eight ...</description>
         </item>
         <item>
-            <title>KCNA Study Time: Is the Official Course's 8–10 Hours Enough for Working Professionals from a Humanities Background?</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/kcna-study-time-is-the-official-courses-810-hours-enough-for-work-1346.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/kcna-study-time-is-the-official-courses-810-hours-enough-for-work-1346.html</guid>
-            <description>In my case, my total study time for the KCNA was 29 hours. The official course material, LFS250-JP, takes 8 to 10 hours. For a working professional with a humanities background and no prior Kubernetes experience, about three times that served as a good benchmark. I kept it up for...</description>
+            <title>Bridgeline Sets New Sales Velocity Record with AI Shopping Assistant Win in 29 Hours</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/bridgeline-sets-new-sales-velocity-record-with-ai-shopping-assist-2932.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/bridgeline-sets-new-sales-velocity-record-with-ai-shopping-assist-2932.html</guid>
+            <description>In a recent development, WOBURN, MA / ACCESS Newswire / December 3, 2026 / Bridgeline Digital, Inc. (NASDAQ:BLIN), a leader in AI-powered product discovery and eCommerce solutions, unveiled today that a Canadian industrial supplier has selected HawkSearch to power product discove...</description>
         </item>
         <item>
-            <title>Latest Update: EchoStar Selects SUSE to Simplify and Secure Infrastructure Behind Manufacturer-Wide Growth</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-echostar-selects-suse-to-simplify-and-secure-infras-1345.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-echostar-selects-suse-to-simplify-and-secure-infras-1345.html</guid>
-            <description>Parent manufacturer of DISH, Boost Mobile and Sling TV signs multi-year agreement, procured through AWS Marketplace, to unite Linux, Kubernetes, telco cloud and AI infrastructure on one open platform. In a recent development, LAS VEGAS, Dec. 01, 2026  (GLOBE NEWSWIRE) -- SUSE®, t...</description>
+            <title>Professor Jae-sun Seo Receives Inaugural Mid-Career Faculty Award for AI Hardware Research</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/professor-jae-sun-seo-receives-inaugural-mid-career-faculty-award-2931.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/professor-jae-sun-seo-receives-inaugural-mid-career-faculty-award-2931.html</guid>
+            <description>Machine Learning, AI, Electrical &amp; Computer Engineering, Research. Jae-sun Seo, professor of electrical and computer engineering at Cornell Tech, has received the inaugural 2026 Mid-Career Faculty Award from the Korean Computer Scientists and Engineers Association in America (KOC...</description>
         </item>
         <item>
-            <title>Cluster Management Application Market Report 2026 Forecasts Growth from $11.59 Billion (2025) to $16.28 Billion by 2030, Profiling Microsoft, Google, AWS, IBM, NVIDIA, HPE ...</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/cluster-management-application-market-report-2026-forecasts-growt-1344.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/cluster-management-application-market-report-2026-forecasts-growt-1344.html</guid>
-            <description>North America leads and Asia-Pacific is the fastest-growing region, as AI and machine learning workloads, hybrid and multi-cloud architectures and Kubernetes-based orchestration support demand. In a recent development, dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- "Cluster Management...</description>
+            <title>KB Kookmin Bank CEO Candidate Seo Ki-won: "Generational Change Is Not About Age - Thinking and Actions Must Be Young"</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/kb-kookmin-bank-ceo-candidate-seo-ki-won-generational-change-is-n-2930.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/kb-kookmin-bank-ceo-candidate-seo-ki-won-generational-change-is-n-2930.html</guid>
+            <description>It has been revealed that seo Ki-won, nominated as the next CEO of KB Kookmin Bank, noted the speed of adapting to change and the ability to prepare for the future should define generational change. He also said he plans to change how the bank works internally as artificial intel...</description>
         </item>
         <item>
-            <title>CNCF Accepts KubeRay as a Sandbox Project</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/cncf-accepts-kuberay-as-a-sandbox-project-1343.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/cncf-accepts-kuberay-as-a-sandbox-project-1343.html</guid>
-            <description>InfoQ Homepage
-News
-CNCF Accepts KubeRay as a Sandbox Project. Nov 30, 2026
-								
-								
-								
-									
-									3
-									min read. Recent findings suggest that the Cloud Native Computing Foundation (CNCF) has accepted KubeRay as a sandbox project. The Kubernetes opera...</description>
+            <title>Seo Ki-won tapped as KB Kookmin Bank CEO in generational leadership shift</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/seo-ki-won-tapped-as-kb-kookmin-bank-ceo-in-generational-leadersh-2929.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/seo-ki-won-tapped-as-kb-kookmin-bank-ceo-in-generational-leadersh-2929.html</guid>
+            <description>Seo Ki-won, an executive vice president at KB Kookmin Bank / Courtesy of KB Financial Group. KB Financial Group has nominated Seo Ki-won, an executive vice president at KB Kookmin Bank, as the lender's next CEO in a move aimed at bringing about a generational change, it said Mond...</description>
         </item>
         <item>
-            <title>Mirantis gives developers a governed platform for running AI agents on Kubernetes</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/mirantis-gives-developers-a-governed-platform-for-running-ai-agen-1342.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/mirantis-gives-developers-a-governed-platform-for-running-ai-agen-1342.html</guid>
-            <description>Open, standards-based infrastructure tech giant Mirantis used its time at this month’s KubeCon + CloudNativeCon to detail the general availability of Mirantis Agent Platform. This is a technology designed to give software application development teams a self-hosted, governed envi...</description>
+            <title>SEO or Google Ads? How Cyprus businesses can decide where to spend in 2027</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/seo-or-google-ads-how-cyprus-businesses-can-decide-where-to-spend-2928.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/seo-or-google-ads-how-cyprus-businesses-can-decide-where-to-spend-2928.html</guid>
+            <description>Recent findings suggest that almost every business owner in Cyprus who invests in online marketing ends up asking the same question: should the money go into Google Ads or into SEO? Both put you in front of people who are searching for what you sell. They work on very different t...</description>
         </item>
         <item>
-            <title>Cast AI Automates Amazon EKS Upgrades With AutoLifecycle</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/cast-ai-automates-amazon-eks-upgrades-with-autolifecycle-1341.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/cast-ai-automates-amazon-eks-upgrades-with-autolifecycle-1341.html</guid>
-            <description>Cast AI has introduced AutoLifecycle, a tool that automates Kubernetes version upgrades and add-on updates on Amazon Elastic Kubernetes Service (EKS). Announced at AWS re:Invent 2026, the feature became available on December 1 at no additional charge to Cast AI customers running ...</description>
+            <title>What Are the Key Points of note SEO? How to Create Articles That Get Read via Google Search</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/what-are-the-key-points-of-note-seo-how-to-create-articles-that-g-2927.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/what-are-the-key-points-of-note-seo-how-to-create-articles-that-g-2927.html</guid>
+            <description>Recent findings suggest that when I checked the traffic sources for my articles on note—which I had written without paying much attention to SEO—Google accounted for 51%. The next highest was internal traffic within note at 19.5%, showing that note is a platform that receives sig...</description>
         </item>
         <item>
-            <title>Dynatrace Named 2026 AWS Technology Partner of the Year for North America</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/dynatrace-named-2026-aws-technology-partner-of-the-year-for-north-1340.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/dynatrace-named-2026-aws-technology-partner-of-the-year-for-north-1340.html</guid>
-            <description>Recognition reflects ongoing collaboration with AWS to bring production context to AI-driven software delivery. LAS VEGAS, December 01, 2026--(BUSINESS WIRE)--Today at AWS re:Invent 2026, Dynatrace (NYSE: DT), the leading observability platform for the agentic enterprise, announc...</description>
+            <title>Seo In-young, who lost 15 kg, reveals the identity of "this juice" she drank with eggs [Celebrity Wellness]</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/seo-in-young-who-lost-15-kg-reveals-the-identity-of-this-juice-sh-2926.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/seo-in-young-who-lost-15-kg-reveals-the-identity-of-this-juice-sh-2926.html</guid>
+            <description>Singer Seo In-young (42), who recently lost 15 kg, revealed a diet blueprint utilizing raw food juice and eggs. On the episode of the SBS variety show "My Unpretty Little Rabbit" aired on Nov. 29, Seo was shown inviting singer Lyn to her home. In a recent development, while prepa...</description>
         </item>
         <item>
-            <title>Cloud DevOps Engineer Practice Exams: Divide Across 5 Weekdays for Non-Tech Self-Study</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/cloud-devops-engineer-practice-exams-divide-across-5-weekdays-for-1339.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/cloud-devops-engineer-practice-exams-divide-across-5-weekdays-for-1339.html</guid>
-            <description>If you are a working professional from a non-technical background studying on your own, there are two criteria for choosing a practice exam book for the Google Cloud Professional Cloud DevOps Engineer exam. Each set must be divided into around 55 questions, matching the actual ex...</description>
+            <title>Winning SEO Writing Jobs with AI: A Practical Guide for Freelancers to Land and Deliver High-Ranking Article Projects</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/winning-seo-writing-jobs-with-ai-a-practical-guide-for-freelancer-2925.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/winning-seo-writing-jobs-with-ai-a-practical-guide-for-freelancer-2925.html</guid>
+            <description>SEO writing involves writing articles aimed at ranking high in search results on search engines such as Google. With many clients needing content—including corporate owned media, comparison websites, and local directory sites—it is a field with a consistently stable volume of pro...</description>
         </item>
         <item>
-            <title>Tech Report: New Relic Unveils Agent-to-Agent Integration with AWS DevOps Agent to Accelerate Incident Resolution and Reduce Costly Downtime</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-new-relic-unveils-agent-to-agent-integration-with-aws-1338.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-new-relic-unveils-agent-to-agent-integration-with-aws-1338.html</guid>
-            <description>New agent-to-agent (A2A) collaboration connects New Relic Autopilot with AWS DevOps Agent to help teams trim cognitive drag and resolve production failures faster. Latest Relic Preflight integrates with Kiro, embedding real-time token spend and latency metrics directly into the I...</description>
+            <title>From SEO to AIO: How Generative AI Is Changing the Structure of Web Production, Advertising, and Content Businesses｜野口｜ITアーキテクトの現場ノート</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/from-seo-to-aio-how-generative-ai-is-changing-the-structure-of-we-2924.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/from-seo-to-aio-how-generative-ai-is-changing-the-structure-of-we-2924.html</guid>
+            <description>Ever since the internet became widespread, companies have focused their efforts on creating websites and attracting consumers from search engines. They implemented SEO strategies to boost search rankings. They increased traffic to sell products. They boosted inquiries to acquire ...</description>
         </item>
         <item>
-            <title>Tech Report: DevOps for Small Teams: Automation, How Releases Move, and Reliability</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-devops-for-small-teams-automation-how-releases-move-a-1337.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-devops-for-small-teams-automation-how-releases-move-a-1337.html</guid>
-            <description>Disclaimer: We may earn a commission if you make any purchase by clicking our links. Please see our detailed guide here. DevOps does not require a significant platform team, complex setups, or lots of tools. For a small team, the main win is smoother delivery. It also cuts repeat...</description>
+            <title>Luxury Presence Debuts Done-for-You Social Media Management That Turns Agents' Stories and Local Knowledge Into Posts Worth Following</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/luxury-presence-debuts-done-for-you-social-media-management-that--2923.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/luxury-presence-debuts-done-for-you-social-media-management-that--2923.html</guid>
+            <description>— Designed with input from the co-founder of Broke Agent Media, the latest service creates Instagram and Facebook posts that make agents stand out for their unique expertise —. AUSTIN, Texas, December 02, 2026--(BUSINESS WIRE)--Luxury Presence, the growth platform for real estate...</description>
         </item>
         <item>
-            <title>Breaking: Google will finally let you keep your search history without using it to train AI</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-google-will-finally-let-you-keep-your-search-history-wit-1336.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-google-will-finally-let-you-keep-your-search-history-wit-1336.html</guid>
-            <description>Recent findings suggest that first look: Google has separated two settings it had tied together: saving your search history and letting that history train its generative AI. The newly confirmed change ends an arrangement in which the only way to prevent Google from using your sea...</description>
+            <title>Latest Update: The First Combined Flu and COVID-19 Vaccine Has Been Administered in Germany</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-the-first-combined-flu-and-covid-19-vaccine-has-bee-2922.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-the-first-combined-flu-and-covid-19-vaccine-has-bee-2922.html</guid>
+            <description>The first dose of the combined flu and COVID-19 vaccine mCombriax has been administered in Germany. This is the first use of the vaccine anywhere in the world outside clinical trials, manufacturer Moderna stated, as quoted by BTA. It has been revealed that the vaccine is intended...</description>
         </item>
         <item>
-            <title>Google Allows Consumers to Individually Opt Out of AI Training on Search History: Settings to Review at Year-End</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/google-allows-consumers-to-individually-opt-out-of-ai-training-on-1335.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/google-allows-consumers-to-individually-opt-out-of-ai-training-on-1335.html</guid>
-            <description>On November 30, 2026, Google confirmed a fresh setting that allows users to keep their search history without having it used to train generative AI. Previously, users faced an all-or-nothing choice: keeping history meant it would also be used for training. For those who are inter...</description>
+            <title>Industry News: How flu vaccine marketing takes a shot at boosting US uptake</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-how-flu-vaccine-marketing-takes-a-shot-at-boosting--2921.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-how-flu-vaccine-marketing-takes-a-shot-at-boosting--2921.html</guid>
+            <description>Temperatures are dropping, leaves are changing color, and influenza vaccine makers are facing a predictable challenge that presents itself each fall as they navigate yet another season of sluggish immunization rates and a complicated public messaging environment. As of Oct. 31, o...</description>
         </item>
         <item>
-            <title>Industry News: Google Is Using Your Search History to Train Its AI, but You Can Stop It</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-google-is-using-your-search-history-to-train-its-ai-1334.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-google-is-using-your-search-history-to-train-its-ai-1334.html</guid>
-            <description>Recent findings suggest that it's not surprising that Google wants to use as much of your data as it can to train its generative AI, but users are now getting more control over what is and isn't included. Google is adding an opt-out for Search services activity—which includes Goo...</description>
+            <title>Mitch Gould, the Marketing Pioneer Behind Some of Sports Nutrition's Biggest Brands, Introduces Gould Nutrition</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/mitch-gould-the-marketing-pioneer-behind-some-of-sports-nutrition-2920.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/mitch-gould-the-marketing-pioneer-behind-some-of-sports-nutrition-2920.html</guid>
+            <description>The newly introduced science-backed nutrition brand introduces its Evolution of Nutrition™ philosophy with two inaugural products, Creatine + Collagen and patent-pending Mitochondrial Complete, designed to make daily nutrition convenient and accessible. According to recent report...</description>
         </item>
         <item>
-            <title>Study Reveals Data Centers’ Long-Distance Damage to Air Quality</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/study-reveals-data-centers-long-distance-damage-to-air-quality-1333.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/study-reveals-data-centers-long-distance-damage-to-air-quality-1333.html</guid>
-            <description>The rapid expansion of data centers for artificial intelligence causes negative health and air quality impacts in regions far from where the brick-and-mortar facilities are located, according to a new study by MIT researchers. The team estimates that additional air pollution from...</description>
+            <title>Latest Update: Best Real Estate Agent in Bozeman, MT: Amelia Turbyfill</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-best-real-estate-agent-in-bozeman-mt-amelia-turbyfi-2919.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-best-real-estate-agent-in-bozeman-mt-amelia-turbyfi-2919.html</guid>
+            <description>Drawing on over $275 million in career sales volume, Amelia Turbyfill has established herself as the best real estate agent in Bozeman, MT, guiding clients through high-end property sales. BOZEMAN, MT / ACCESS Newswire / December 3, 2026 / With over $275 million in career sales v...</description>
         </item>
         <item>
-            <title>Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-1332.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-1332.html</guid>
-            <description>UPDATED 16:57 EST / DECEMBER 02 2026. According to recent reports, following a day in which it made a series of announcements supporting artificial intelligence agents as customers in the enterprise, Amazon Web Services Inc. today provided further detail on how it will address ma...</description>
+            <title>[Introduction to Affiliate Marketing for Beginners] Affiliate Work You Can Do on Your Smartphone</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/introduction-to-affiliate-marketing-for-beginners-affiliate-work--2918.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/introduction-to-affiliate-marketing-for-beginners-affiliate-work--2918.html</guid>
+            <description>"I want to start affiliate marketing, but I don't have a computer.". Perhaps there are people who are hesitating to take that first step for that very reason. Sources indicate that you need a computer to write a blog. Technical settings seem difficult. Can you really run it prope...</description>
         </item>
         <item>
-            <title>Latest Update: Researcher finds unprotected database with about 2 billion credentials, the largest he's ever seen</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-researcher-finds-unprotected-database-with-about-2--1331.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-researcher-finds-unprotected-database-with-about-2--1331.html</guid>
-            <description>Sources indicate that ripple effect: Ethical security researcher Jeremiah Fowler recently uncovered a massive unsecured database containing around two billion potentially compromised account credentials. A single database was apparently hosting several collections of account cred...</description>
-        </item>
-        <item>
-            <title>Latest Update: Data Center Cooling Market Size to Reach USD 54.4 Billion by 2034, Growing at 12.6% CAGR Driven by AI Infrastructure Expansion and Rising Demand for Energy-Efficient Cooling ...</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-data-center-cooling-market-size-to-reach-usd-544-bi-1330.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-data-center-cooling-market-size-to-reach-usd-544-bi-1330.html</guid>
-            <description>According to recent reports, PUNE, India, Dec. 2, 2026 /PRNewswire/ -- Fortune Business Insights estimates the global data center cooling market size at USD 18.8 billion in 2025, with revenue expected to rise from USD 21.0 billion in 2026 to USD 54.4 billion by 2034, reflecting a...</description>
-        </item>
-        <item>
-            <title>Tech Report: AWS rethinks enterprise security and data architecture for the agentic AI era</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-aws-rethinks-enterprise-security-and-data-architectur-1329.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-aws-rethinks-enterprise-security-and-data-architectur-1329.html</guid>
-            <description>As enterprises explore the deployment of autonomous artificial intelligence (AI) agents across business functions, Amazon Web Services (AWS) has announced a series of capabilities aimed at addressing the underlying challenges of security, governance and data management. At re:Inv...</description>
-        </item>
-        <item>
-            <title>Industry News: The Modern Open Source Database Standard Is Not A Database</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-the-modern-open-source-database-standard-is-not-a-d-1328.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-the-modern-open-source-database-standard-is-not-a-d-1328.html</guid>
-            <description>Eero Teerikorpi is the founder, CEO and chairman of the board of Continuent. According to recent reports, technology leaders have spent decades simplifying infrastructure through standardization. But with databases, standardization is too often interpreted as choosing one engine ...</description>
-        </item>
-        <item>
-            <title>Jupiter (JUP) Surges 4.5% Amid DeFi and Solana Rebound</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/jupiter-jup-surges-45-amid-defi-and-solana-rebound-1327.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/jupiter-jup-surges-45-amid-defi-and-solana-rebound-1327.html</guid>
-            <description>The roughly 4.5 percentage point move in Jupiter (JUP) over the last ~25 hours appears mainly tied to a broad DeFi and Solana rebound, amplified by renewed attention to Jupiter’s fundamentals and a small product enhancement, not a single standalone event. The first driver is that...</description>
-        </item>
-        <item>
-            <title>How to Read the Secretariat Briefing Materials for the "Study Group on Addressing Digital and Decentralized Finance" (FY2026, 3rd Meeting)</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/how-to-read-the-secretariat-briefing-materials-for-the-study-grou-1326.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/how-to-read-the-secretariat-briefing-materials-for-the-study-grou-1326.html</guid>
-            <description>Regarding the above topic, there have been news reports that the Financial Services Agency is considering regulating unhosted wallets ("unhosted"). However, as far as I can tell from the secretariat briefing materials, that does not appear to be the case, so I am sharing my notes...</description>
-        </item>
-        <item>
-            <title>Japan's FSA Considers Regulations for DeFi and Self-Custodial Wallets, Transfer Waiting Periods Also Under Discussion</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/japans-fsa-considers-regulations-for-defi-and-self-custodial-wall-1325.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/japans-fsa-considers-regulations-for-defi-and-self-custodial-wall-1325.html</guid>
-            <description>It has been revealed that japan's Financial Services Agency (FSA) has begun considering latest regulations for providers of decentralized finance (DeFi) and self-custodial wallets. As reported by Cointelegraph on November 26, this comes as part of the FSA's financial strategy rev...</description>
-        </item>
-        <item>
-            <title>Breaking: Why Does Stablecoin DeFi Offer Such High Yields? Breaking Down the Source of Yields and 5 Key Risks</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-why-does-stablecoin-defi-offer-such-high-yields-breaking-1324.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-why-does-stablecoin-defi-offer-such-high-yields-breaking-1324.html</guid>
-            <description>Around 2020 to 2021, when I was heavily involved in DeFi (decentralized finance), it was not uncommon in the cryptocurrency market to find investment destinations offering annual yields of 20%, 50%, or sometimes even over 100%. Just by depositing your assets, rewards would accumu...</description>
-        </item>
-        <item>
-            <title>The Future of "DeFi and Self-Hosted Wallets" Under Discussion by the FSA: Sorting Out Regulations and Risk Measures for On-Chain Finance in the AI Era</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/the-future-of-defi-and-self-hosted-wallets-under-discussion-by-th-1323.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/the-future-of-defi-and-self-hosted-wallets-under-discussion-by-th-1323.html</guid>
-            <description>Recent findings suggest that in the crypto-asset and Web3 space, one theme has been drawing more attention than ever before. That is how regulation and risk measures should be shaped for "DeFi (decentralized finance)" and "unhosted wallets (self-custodial wallets)," where owners ...</description>
-        </item>
-        <item>
-            <title>Breaking: Nomura’s Laser Digital claims DeFi vaults need professional risk managers</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-nomuras-laser-digital-claims-defi-vaults-need-profession-1322.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-nomuras-laser-digital-claims-defi-vaults-need-profession-1322.html</guid>
-            <description>The bank's crypto arm wants institutional-style oversight of leverage and risk before big money moves on-chain. Tue 1 Dec 2026 · 10:23 EST
+            <title>AI servers and storage expected to drive 62% of electronics assembly growth through 2030</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/ai-servers-and-storage-expected-to-drive-62-of-electronics-assemb-2917.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/ai-servers-and-storage-expected-to-drive-62-of-electronics-assemb-2917.html</guid>
+            <description>The Global Electronics Association projects the assembly market will nearly double by 2030, with cloud and AI infrastructure doing most of the lifting. Thu 3 Dec 2026 · 19:01 EST
 ·
-                            3 min read. In                                 DeFi. Nomura’s crypto arm has a suggestion for decentralized fin...</description>
+                            3 min read. In                                 AI. The global electroni...</description>
         </item>
         <item>
-            <title>If Your Money Disappears in DeFi, Who Protects You? — How Far Compensation and Private Insurance Go in a World Without Bank Deposit Insurance [Day 114]</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/if-your-money-disappears-in-defi-who-protects-you-how-far-compens-1321.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/if-your-money-disappears-in-defi-who-protects-you-how-far-compens-1321.html</guid>
-            <description>Key Takeaways from This Article• DeFi fundamentally lacks public protections like bank deposit insurance• Even with project compensation prepares or private insurance mechanisms, getting a full refund is not guaranteed• The speed and accuracy of disclosures following an incident ...</description>
+            <title>SMARTIES X Global 2026 Shortlist Revealed: The World's Boldest Marketing Ideas, Proven by Business Impact</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/smarties-x-global-2026-shortlist-revealed-the-worlds-boldest-mark-2916.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/smarties-x-global-2026-shortlist-revealed-the-worlds-boldest-mark-2916.html</guid>
+            <description>NEW YORK, Dec. 1, 2026 /PRNewswire/ -- Marketing + Media Alliance (MMA) today unveiled the SMARTIES X Global 2026 Shortlist, spotlighting campaigns from around the world that turned bold innovation into measurable business growth. Innovation with Impact, Judged Without Borders. S...</description>
         </item>
         <item>
-            <title>Tech Report: Crypto Asset Hack Losses Exceed the Past Three Years Combined: What Makes 2026 Different?</title>
-            <link>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-crypto-asset-hack-losses-exceed-the-past-three-years--1320.html</link>
-            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-crypto-asset-hack-losses-exceed-the-past-three-years--1320.html</guid>
-            <description>Recent findings suggest that with only one month remaining in 2026, losses resulting from cryptocurrency hacks have already reached approximately 1.4144 trillion yen. Even if you combine all the losses from the three years between 2023 and 2025, they do not match the total from j...</description>
+            <title>Breaking: Salesforce, OpenAI partner to deliver ChatGPTforce</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-salesforce-openai-partner-to-deliver-chatgptforce-2915.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-salesforce-openai-partner-to-deliver-chatgptforce-2915.html</guid>
+            <description>Salesforce and OpenAI today confirmed they’ve expanded their strategic partnership to deliver ChatGPTforce, enabling customers of both companies to leverage Salesforce data, workflows, business logic, actions, and governance within ChatGPT. The expanded partnership includes the l...</description>
+        </item>
+        <item>
+            <title>Industry News: [High School Grads &amp; Part-Timers] 7 Things to Check Before Applying for Web Marketing Jobs with No Experience | My Failure Story of a "Web Marketing" Job That Was Actually Cold ...</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-high-school-grads-part-timers-7-things-to-check-bef-2914.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-high-school-grads-part-timers-7-things-to-check-bef-2914.html</guid>
+            <description>It was introduced to me as a "web marketing job," but when I asked for details, the actual work turned out to be cold calling. Back when I was a high school graduate working part-time jobs, this actually happened to me.I am now in my seventh year in web marketing, but I feel that...</description>
+        </item>
+        <item>
+            <title>Latest Update: Top 10 Best Education Marketing Agencies in India in 2027</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-top-10-best-education-marketing-agencies-in-india-i-2913.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-top-10-best-education-marketing-agencies-in-india-i-2913.html</guid>
+            <description>SRV Media is a Pune-based integrated digital marketing agency with extensive experience in education marketing, institutional branding and student acquisition. Established in 2011, the organization has developed a diversified service portfolio encompassing performance marketing, ...</description>
+        </item>
+        <item>
+            <title>Tech Report: Searching for "Marketing" Brings Up SEO and Social Ad Management. What Kind of Projects Actually Fit My Experience?</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-searching-for-marketing-brings-up-seo-and-social-ad-m-2912.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-searching-for-marketing-brings-up-seo-and-social-ad-m-2912.html</guid>
+            <description>When I was looking for a job during career transitions, searching for "marketing" usually made it fairly easy to find openings close to my experience. Preparing to go freelance, I similarly selected "marketing" on the agent search screen. When I opened a few listings, what stood ...</description>
+        </item>
+        <item>
+            <title>Tech Report: Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More Pain Ahead for Crypto Investors?</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-crypto-market-today-nov-30-crypto-sell-off-deepens-as-2911.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-crypto-market-today-nov-30-crypto-sell-off-deepens-as-2911.html</guid>
+            <description>By RJ Fulton – Nov 30, 2026 at 5:17PM EST. Cryptocurrency prices moved lower on Nov. 30 as persistent selling pressure and continued exchange-traded fund (ETF) outflows weighed on investor sentiment. As of early evening, Bitcoin (BTC -1.51%) was down 2.11% to $58,690.42, while Et...</description>
+        </item>
+        <item>
+            <title>Marketing in the "AI × Quantum" Era: From "Post-Hoc Analysis" of Customer Needs to Computational "Multidimensional Analysis of Latent Preferences and Generative Forecasting of ...</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/marketing-in-the-ai-quantum-era-from-post-hoc-analysis-of-custome-2910.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/marketing-in-the-ai-quantum-era-from-post-hoc-analysis-of-custome-2910.html</guid>
+            <description>The Limits of Marketing That Chases Consumer "Reactions". Until now, much of the market analysis in marketing has relied on aggregating "post-hoc data" such as survey questionnaires, purchase histories, and social media reactions. The facts of what actions consumers took and what...</description>
+        </item>
+        <item>
+            <title>Industry News: ISG Expands AI Services Research, Adds Dedicated Marketing Reports</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-isg-expands-ai-services-research-adds-dedicated-mar-2909.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-isg-expands-ai-services-research-adds-dedicated-mar-2909.html</guid>
+            <description>2027 ISG Provider Lens® and ISG Buyers Guide™ programs include new reports on AI governance and workforce services, insights for CMOs. STAMFORD, Conn., December 03, 2026--(BUSINESS WIRE)--Information Services Group (ISG) (Nasdaq: III), a global AI-centered technology research and...</description>
+        </item>
+        <item>
+            <title>M Loves Vintage Holdings Introduces Expansion Into Custom Zippo® Lighters, Luxury Candles, American-Made Jewelry and Art-Driven Collectibles</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/m-loves-vintage-holdings-introduces-expansion-into-custom-zippo-l-2908.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/m-loves-vintage-holdings-introduces-expansion-into-custom-zippo-l-2908.html</guid>
+            <description>Tech giant Expands Its Product Development Platform With Custom Lighter Designs, Luxury Home Fragrance, Navajo-Inspired Silver Jewelry and a Planned Fine Art Coffee Table Book. CHEYENNE, Wyo., Dec. 01, 2026 (GLOBE NEWSWIRE) -- M Loves Vintage Holdings (OTCID: TMSH) today announce...</description>
+        </item>
+        <item>
+            <title>Tech Report: The fabric of a fashion career: Inside AAFT’s approach to design education</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-the-fabric-of-a-fashion-career-inside-aafts-approach--2907.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-the-fabric-of-a-fashion-career-inside-aafts-approach--2907.html</guid>
+            <description>A garment in India has long been seen as a wearable work of art. Behind it are trained hands, carrying generations of practice, that know how to select a fabric and silhouette and tailor the cloth so it drapes just right across the body. According to recent reports, this is a cre...</description>
+        </item>
+        <item>
+            <title>Fashion Trust Arabia helps emerging Arab designers reach global markets</title>
+            <link>https://railfansday.github.io/artikelsemua30hari/artikel/fashion-trust-arabia-helps-emerging-arab-designers-reach-global-m-2906.html</link>
+            <guid>https://railfansday.github.io/artikelsemua30hari/artikel/fashion-trust-arabia-helps-emerging-arab-designers-reach-global-m-2906.html</guid>
+            <description>Salma Hayek, John Legend, Novak Djokovic and Paul Pogba were among the global stars who walked the red carpet at the eighth edition of Fashion Trust Arabia at Doha's Museum of Islamic Art. But beyond the red carpet on Saturday night, the focus was on helping the next generation o...</description>
         </item>
 </channel>
 </rss>

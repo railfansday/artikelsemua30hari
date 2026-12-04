@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I let Claude Code run my Docker home server, and it does a better job than I ever did</title>
+    <meta name="description" content="I used to launch all my own Docker servers and containers myself. I learned a lot about self-hosting that way. But, these days, I just let Claude Code conf">
+    <meta name="keywords" content="claude, code, docker, home, server, does">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/i-let-claude-code-run-my-docker-home-server-and-it-does-a-better--1760.html">
+    <meta property="og:title" content="I let Claude Code run my Docker home server, and it does a better job than I ever did">
+    <meta property="og:description" content="I used to launch all my own Docker servers and containers myself. I learned a lot about self-hosting that way. But, these days, I just let Claude Code conf">
+    <meta property="og:image" content="https://s.yimg.com/lo/mysterio/api/2e300bb4d16a54aeddd4f961446f42679bb630b6d0ece1752e2d595d9a148b1a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhow_to_geek_999%2Fa5d35a62d42d90198e0d559575f3048c.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/i-let-claude-code-run-my-docker-home-server-and-it-does-a-better--1760.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "I let Claude Code run my Docker home server, and it does a better job than I ever did", "image": ["https://s.yimg.com/lo/mysterio/api/2e300bb4d16a54aeddd4f961446f42679bb630b6d0ece1752e2d595d9a148b1a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhow_to_geek_999%2Fa5d35a62d42d90198e0d559575f3048c.jpg"], "datePublished": "2026-11-27T14:00:00", "dateModified": "2026-12-04T08:37:27.044030", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/i-let-claude-code-run-my-docker-home-server-and-it-does-a-better--1760.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua30hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "I let Claude Code run my Docker home server, and it does a better job than I ever did", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/i-let-claude-code-run-my-docker-home-server-and-it-does-a-better--1760.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding I let Claude Code run my Docker home server, and it does a better job than I eve?", "acceptedAnswer": {"@type": "Answer", "text": "I used to launch all my own Docker servers and containers myself. I learned a lot about self-hosting that way. But, these days, I just let Claude Code configure my Docker servers. Not only that, I have Claude Code configure my Docker containers, too."}}, {"@type": "Question", "name": "What are the key details about I let Claude Code run my Docker home server, and it does a better job than I eve?", "acceptedAnswer": {"@type": "Answer", "text": "You see, some Docker containers have pretty complex setups that can be complicated to configure. I've fought with one container (Postiz) for hours before and couldn't get it working by myself. But, with Claude Code, those struggles are a thing of the past as it just handles everything for me and it "}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-11-27T14:00:00">
+    <meta property="article:modified_time" content="2026-12-04T08:37:27.044030">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="I let Claude Code run my Docker home server, and it does a better job than I ever did">
+    <meta name="twitter:description" content="I used to launch all my own Docker servers and containers myself. I learned a lot about self-hosting that way. But, these days, I just let Claude Code conf">
+    <meta name="twitter:image" content="https://s.yimg.com/lo/mysterio/api/2e300bb4d16a54aeddd4f961446f42679bb630b6d0ece1752e2d595d9a148b1a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhow_to_geek_999%2Fa5d35a62d42d90198e0d559575f3048c.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>I let Claude Code run my Docker home server, and it does a better job than I ever did</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 27 Nov 2026 &bull; ⏱️ 4 min read (871 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=I let Claude Code run my Docker home server, and it does a better job than I ever did%20https://railfansday.github.io/artikelsemua30hari/artikel/i-let-claude-code-run-my-docker-home-server-and-it-does-a-better--1760.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=I let Claude Code run my Docker home server, and it does a better job than I ever did&url=https://railfansday.github.io/artikelsemua30hari/artikel/i-let-claude-code-run-my-docker-home-server-and-it-does-a-better--1760.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>I used to launch all my own Docker servers and containers myself.</li><li style='margin-bottom:6px;'>You see, some Docker containers have pretty complex setups that can be complicated to configure.</li><li style='margin-bottom:6px;'>I have run countless Docker servers over the years, and I have never found them difficult to set up.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1760"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1760"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1760"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="I let Claude Code run my Docker home server, and it does a better job than I ever did" loading="lazy" src="https://s.yimg.com/lo/mysterio/api/2e300bb4d16a54aeddd4f961446f42679bb630b6d0ece1752e2d595d9a148b1a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhow_to_geek_999%2Fa5d35a62d42d90198e0d559575f3048c.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1760">I used to launch all my own Docker servers and containers myself. I learned a lot about self-hosting that way. But, these days, I just let Claude Code configure my Docker servers. Not only that, I have Claude Code configure my Docker containers, too.</p>
+<p>You see, some Docker containers have pretty complex setups that can be complicated to configure. I've fought with one container (Postiz) for hours before and couldn't get it working by myself. But, with Claude Code, those struggles are a thing of the past as it just handles everything for me and it does a way better job than I ever could.</p>
+<p>I have run countless Docker servers over the years, and I have never found them difficult to set up. I always started with Ubuntu as a base for the server (24.04, and then 26.04) and followed Docker's official instructions for getting it installed and working within Ubuntu. It takes about 20 minutes and I'm up and going, and half of that time is just getting Ubuntu installed.</p>
+<p>However, purely installing Docker is not the only thing that needs to happen. For a full install, you'll want to add your own user to the Docker group so you don't need sudo to launch fresh containers. And doing things like configuring Docker networks can be pretty cumbersome if you're not well-versed in the world of Docker. So, I've always avoided those more advanced functions because the simple things always worked fine for me.</p>
+<p>Recent findings suggest that while I used to stick to just the basic functions of Docker, Claude Code has enabled me to expand how I use Docker in many ways.Instead of having to spend hours watching YouTube videos or reading online documentation hubs, I can now just ask Claude Code to do it for me. Same goes for setup—I can just tell Claude Code to spin me up a new virtual machine in Proxmox with Docker installed and ready to go and it just does it.</p>
+<p>Industry observers note that claude Code has really helped me expand my capabilities because it has become my developer operations manager. I still oversee it like its own department manager, but Claude Code handles a lot of the backend stuff for me. Proper configuration, setting things up, and even debugging complications that I run into.</p>
+<p id="sec-mid-1760">According to recent reports, there have been several times when I was trying to do something with Docker and I simply didn't know what to do. Whether it was working with Docker's networking, trying to get information out of a Docker volume, or just trying to figure out why a container was misbehaving. I couldn't figure it out, even with tons of Googline—Claude Code figured it out in minutes and knew exactly how to remedy each and every issue I had run into.</p>
+<p>I started off by just using Claude Code to help me debug Docker containers. I'd still manually launch them, but I would copy and paste a log to Claude Code and have it diagnose things for me to try and fix myself. These days, I just let Claude Code handle it start to finish. Take Tunarr, a Plex TV channel add-on. It's fairly simple to get set up on the beginner side, but there are some more advanced functions that can take a bit of learning to figure out how to use.</p>
+<p>Recent findings suggest that instead of doing it all myself, I just told Claude Code that I wanted it to launch Tunarr for me and how I wanted it configured. I let it do its thing for about 15 minutes and then Tunarr was all set up and ready to go. This is the story with all the containers I launch now. If I want a new WordPress site launched on my server, I just tell Claude Code and it spins up what it needs to. If I want a new Obsidian LiveSync server going, Claude Code handles it.</p>
+<p>At this point, I haven't manually launched a latest Docker container in months. I just give the task to Claude Code and have it handle it. Why? Because Claude Code can rapidly and easily look up the documentation needed for a container, parse it all, and launch the container in minutes. I tried to get Postiz launched several months ago and gave up because I couldn't figure it out—Claude Code had it up and running in about 10 minutes for me.</p>
+<p>There's a lot of homelabbing tasks out there that are quite complex, and I just don't have time to learn them all. Instead of that, I just pass the task off to Claude Code and it takes the complex tasks and completes them for me.</p>
+<p id="sec-end-1760">According to recent reports, the way I see it is, if I had the money to pay for someone to manage my homelab, or to pay someone to manage my hosting, I would. I don't, so I just have Claude Code do it for me. The things that I still truly care to learn about I still can. But, if it's a menial task that I would hire out if I could, Claude Code handles it—and I couldn't be happier.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="breaking-retromarketing-what-does-wrapped-mean-and-how-did-spotif-437.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: RetroMarketing: What Does Wrapped Mean and How Did Spotify Turn a Word Into a Marketing Strategy That Won Over More Than 300 Million People?</a></li><li><a href="can-you-develop-with-claude-code-using-only-a-smartphone-two-ways-1635.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Can You Develop with Claude Code Using Only a Smartphone? Two Ways to Leave Development to AI While on the Go</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b127bc68fd6432b96ffc4ce6f42d86a&amp;url=https%3a%2f%2ftech.yahoo.com%2fai%2fclaude%2farticles%2flet-claude-code-run-docker-220015751.html&amp;c=8629436907203473612&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="dockers-upcoming-custom-vmm-leaves-wsl-2-in-the-dust-running-wind-1761.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1761. Docker’s upcoming custom VMM leaves WSL 2 in the dust, </a></div>
+        <div><a href="industry-news-alibaba-cloud-joins-massive-tech-panel-on-bringing--1759.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1759. Industry News: Alibaba Cloud joins Massive Tech panel o &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-retromarketing-what-does-wrapped-mean-and-how-did-spotif-437.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #437. Breaking: RetroMarketing: What Does Wrapped Mean and How Did Spotify Turn a Word Into a Marketing Strategy That Won Over More Than 300 Million People?
+        </a>
+        
+        <a href="breaking-security-camera-vs-video-doorbell-which-is-the-better-fi-2421.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2421. Breaking: Security camera vs. video doorbell: Which is the better fit for your home?
+        </a>
+        
+        <a href="finance-leaders-say-tax-tech-has-better-roi-than-other-finance-te-1878.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1878. Finance leaders say tax tech has better ROI than other finance tech
+        </a>
+        
+        <a href="can-you-develop-with-claude-code-using-only-a-smartphone-two-ways-1635.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1635. Can You Develop with Claude Code Using Only a Smartphone? Two Ways to Leave Development to AI While on the Go
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="reflecting-on-an-e-commerce-business-with-over-nt400-million-in-a-2935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2935. Reflecting on an E-Commerce Business with Over NT$400 Million in Annual Sales: Why Revenue, Profit, and Cash Must Be Analyzed Separately</a></li><li style="margin-bottom:5px;"><a href="the-next-phase-of-e-commerce-how-personalisation-is-transforming--2934.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2934. The next phase of e-commerce: How personalisation is transforming health and wellness shopping</a></li><li style="margin-bottom:5px;"><a href="top-10-crypto-payment-gateway-providers-in-2026-2933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2933. Top 10 Crypto Payment Gateway Providers in 2026</a></li><li style="margin-bottom:5px;"><a href="bridgeline-sets-new-sales-velocity-record-with-ai-shopping-assist-2932.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2932. Bridgeline Sets New Sales Velocity Record with AI Shopping Assistant Win in 29 Hours</a></li><li style="margin-bottom:5px;"><a href="professor-jae-sun-seo-receives-inaugural-mid-career-faculty-award-2931.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2931. Professor Jae-sun Seo Receives Inaugural Mid-Career Faculty Award for AI Hardware Research</a></li><li style="margin-bottom:5px;"><a href="kb-kookmin-bank-ceo-candidate-seo-ki-won-generational-change-is-n-2930.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2930. KB Kookmin Bank CEO Candidate Seo Ki-won: &quot;Generational Change Is Not About Age - Thinking and Actions Must Be Young&quot;</a></li><li style="margin-bottom:5px;"><a href="seo-ki-won-tapped-as-kb-kookmin-bank-ceo-in-generational-leadersh-2929.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2929. Seo Ki-won tapped as KB Kookmin Bank CEO in generational leadership shift</a></li><li style="margin-bottom:5px;"><a href="seo-or-google-ads-how-cyprus-businesses-can-decide-where-to-spend-2928.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2928. SEO or Google Ads? How Cyprus businesses can decide where to spend in 2027</a></li><li style="margin-bottom:5px;"><a href="what-are-the-key-points-of-note-seo-how-to-create-articles-that-g-2927.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2927. What Are the Key Points of note SEO? How to Create Articles That Get Read via Google Search</a></li><li style="margin-bottom:5px;"><a href="seo-in-young-who-lost-15-kg-reveals-the-identity-of-this-juice-sh-2926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2926. Seo In-young, who lost 15 kg, reveals the identity of &quot;this juice&quot; she drank with eggs [Celebrity Wellness]</a></li><li style="margin-bottom:5px;"><a href="winning-seo-writing-jobs-with-ai-a-practical-guide-for-freelancer-2925.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2925. Winning SEO Writing Jobs with AI: A Practical Guide for Freelancers to Land and Deliver High-Ranking Article Projects</a></li><li style="margin-bottom:5px;"><a href="from-seo-to-aio-how-generative-ai-is-changing-the-structure-of-we-2924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2924. From SEO to AIO: How Generative AI Is Changing the Structure of Web Production, Advertising, and Content Businesses｜野口｜ITアーキテクトの現場ノート</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

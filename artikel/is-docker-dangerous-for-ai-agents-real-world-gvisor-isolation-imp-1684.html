@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation and Selection Criteria</title>
+    <meta name="description" content="The technical reasons why standard containers are unsuitable for AI code execution platforms. gVisor's internal architecture (Sentry and Gofer) and its iso">
+    <meta name="keywords" content="docker, dangerous, agents, real, world, gvisor">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/is-docker-dangerous-for-ai-agents-real-world-gvisor-isolation-imp-1684.html">
+    <meta property="og:title" content="Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation and Selection Criteria">
+    <meta property="og:description" content="The technical reasons why standard containers are unsuitable for AI code execution platforms. gVisor's internal architecture (Sentry and Gofer) and its iso">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/335864125/rectangle_large_type_2_7a8d00385f51310addba4e976ef090e0.jpeg?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/is-docker-dangerous-for-ai-agents-real-world-gvisor-isolation-imp-1684.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation and Selection Criteria", "image": ["https://assets.st-note.com/production/uploads/images/335864125/rectangle_large_type_2_7a8d00385f51310addba4e976ef090e0.jpeg?fit=bounds&quality=85&width=1280"], "datePublished": "2026-11-30T15:19:00", "dateModified": "2026-12-04T08:28:34.262868", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/is-docker-dangerous-for-ai-agents-real-world-gvisor-isolation-imp-1684.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua30hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation and Selection Criteria", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/is-docker-dangerous-for-ai-agents-real-world-gvisor-isolation-imp-1684.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation an?", "acceptedAnswer": {"@type": "Answer", "text": "The technical reasons why standard containers are unsuitable for AI code execution platforms."}}, {"@type": "Question", "name": "What are the key details about Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation an?", "acceptedAnswer": {"@type": "Answer", "text": "gVisor's internal architecture (Sentry and Gofer) and its isolation mechanism."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-11-30T15:19:00">
+    <meta property="article:modified_time" content="2026-12-04T08:28:34.262868">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation and Selection Criteria">
+    <meta name="twitter:description" content="The technical reasons why standard containers are unsuitable for AI code execution platforms. gVisor's internal architecture (Sentry and Gofer) and its iso">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/335864125/rectangle_large_type_2_7a8d00385f51310addba4e976ef090e0.jpeg?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation and Selection Criteria</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 30 Nov 2026 &bull; ⏱️ 6 min read (1290 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation and Selection Criteria%20https://railfansday.github.io/artikelsemua30hari/artikel/is-docker-dangerous-for-ai-agents-real-world-gvisor-isolation-imp-1684.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation and Selection Criteria&url=https://railfansday.github.io/artikelsemua30hari/artikel/is-docker-dangerous-for-ai-agents-real-world-gvisor-isolation-imp-1684.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>The technical reasons why standard containers are unsuitable for AI code execution platforms.</li><li style='margin-bottom:6px;'>gVisor's internal architecture (Sentry and Gofer) and its isolation mechanism.</li><li style='margin-bottom:6px;'>The decisive differences from lightweight VMs (Firecracker) and how to choose between them in practice.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1684"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1684"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1684"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Is Docker Dangerous for AI Agents? Real-World gVisor Isolation Implementation and Selection Criteria" loading="lazy" src="https://assets.st-note.com/production/uploads/images/335864125/rectangle_large_type_2_7a8d00385f51310addba4e976ef090e0.jpeg?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1684">The technical reasons why standard containers are unsuitable for AI code execution platforms.</p>
+<p>gVisor's internal architecture (Sentry and Gofer) and its isolation mechanism.</p>
+<p>The decisive differences from lightweight VMs (Firecracker) and how to choose between them in practice.</p>
+<p>Architectural methods for running thousands of agents concurrently at low cost on Kubernetes.</p>
+<p>According to recent reports, AI agents operate fundamentally differently from human-written programs. That is because they install external libraries fetched directly from the internet on the fly and immediately execute generated shell scripts. Running code that hasn't undergone any human review is like plugging an unknown USB drive into an internal company PC. This is where gVisor comes in. It is easy to think of it as software acting like an interpreter that sits between applications and the OS (Linux kernel), posing as a pseudo-OS. Even if suspicious code concerns dangerous instructions, the interpreter intercepts and handles everything beforehand, preventing it from laying a single finger on the underlying host server itself.</p>
+<p>In November 2026, Google donated gVisor and Agent Substrate to the CNCF (Cloud Native Computing Foundation) Sandbox project. A technology that was previously colored by vendor lock-in has taken a step toward becoming a neutral open standard. In the background lies the explosive worldwide increase in AI agents. Cutting-edge companies such as Anthropic and OpenAI have already adopted gVisor as a defensive wall for their code execution environments. Technology that protects infrastructure from dangerous code is no longer just for a few giant platforms. It is becoming an indispensable common infrastructure for general enterprises mass-producing business automation agents.</p>
+<p>A Double Defensive Wall Built by Sentry and GoferThe core of gVisor is an independent process called Sentry, written from scratch in Go. When an application inside a container problems a system call (an instruction to the OS), Sentry intercepts it instead of the host Linux kernel. It is a system where Sentry itself emulates about 70 to 80 percent of practical Linux instructions in user space and returns the results. This minimizes the instructions that directly reach the host OS kernel to the absolute limit. Another guardian process called Gofer handles file access. Sentry itself is not even granted permissions to open host files directly. Whenever reading or writing to disk is needed, it always communicates via Gofer. Because of this two-tier separation architecture, even if Sentry were to be compromised, access to the host file system remains out of reach.</p>
+<p>Gaining VM-Grade Protection with the Convenience of ContainersCompared to virtual machines (VMs) that boot an entire operating system, gVisor retains the sheer convenience of containers. From Docker or Kubernetes, it looks merely like an execution runtime (runsc). Simply by specifying runtimeClassName in a Kubernetes manifest, you can instantly throw existing pods into a secure sandbox. It boots without glitch even in inexpensive cloud environments that do not support nested virtualization (the ability to run a virtual machine inside another virtual machine). Its high portability, running the same way anywhere, is likely the greatest appeal for infrastructure engineers.</p>
+<p>Because it does not share the host kernel, it prevents container escapes even if unknown Linux kernel vulnerabilities (zero-day exploits) are targeted.</p>
+<p>Startup overhead is virtually zero, launching in milliseconds just like regular containers.</p>
+<p>It does not require memory pre-allocation and dynamically consumes only what is used, allowing you to pack a large number of agents onto a single server.</p>
+<p>When considering adoption in the field, the first hurdle you will encounter is "syscall overhead." Because Sentry mediates all instructions in software, CPU-bound calculation tasks are fast, but processes that involve high volumes of granular file I/O or network traffic become slower. In actual testing, processes that extract thousands of small files at once, such as git clone or npm install, experienced execution times roughly 20% to 50% longer than in native containers. As a countermeasure, assigning tmpfs (temporary in-memory space) to build environments and cache directories to minimize file exchanges with the host becomes essential in practical implementation.</p>
+<p>Can be introduced simply by replacing standard Docker containers (runc), requiring no application-side code rewrites.</p>
+<p>Unlike virtual machines, it does not reserve fixed memory allocations, allowing for significant reductions in cloud server costs.</p>
+<p>Features standard support for GPU/TPU passthrough as well as saving and restoring memory states (snapshots).</p>
+<p id="sec-mid-1684">Does not support all Linux system calls; advanced network operations, eBPF, io_uring, and similar features do not work.</p>
+<p>Clear performance degradation occurs with I/O-intensive workloads.</p>
+<p>Because it does not provide complete hardware isolation, countermeasures against CPU side-channel attacks (such as speculative execution vulnerabilities) must be handled separately on the host side.</p>
+<p>Areas where gVisor shines: Running thousands of multi-tenant AI agents on a Kubernetes cluster. It is well-suited for short-lived, CPU-centric tasks such as executing inference-generated Python scripts or performing data aggregation.</p>
+<p>Areas where Firecracker (MicroVM) should be chosen: Lightweight virtual machines known as the underlying infrastructure for AWS Lambda. This is the choice if you need hardware-level complete virtualization boundaries and 100% Linux compatibility. If you are installing massive npm packages each time or having it execute unpredictable low-level commands, Firecracker will run into fewer complications.</p>
+<p>Recent findings suggest that areas where standard Docker (runc) is sufficient: Static Web APIs and batch jobs written by internal engineers and fully code-reviewed. If the environment is free from incoming unknown code, there is no need to force gVisor into the stack.</p>
+<p>In an era where AI writes code, infrastructure boundaries have completely shifted from the "network" to the "kernel".</p>
+<p>Since no technique exists to prevent prompt injection 100% of the time, sandbox design that minimizes the blast radius after a breach becomes the cornerstone of enterprise defense.</p>
+<p>With gVisor donated to the CNCF, the path has opened for Linux kernel optimization patches—previously kept internally within Google—to be merged into the mainline.</p>
+<p>A future is in sight where, in a few years, inserting gVisor for security will become the de facto standard in the container world.</p>
+<p>With integration into Agent Substrate, workflows that instantly freeze (suspend) idle agents and restore them in under 500 milliseconds are expected to become commonplace.</p>
+<p>As CNCF-led community development advances, the long-standing glitch of file I/O latency could potentially be brought up to near-native levels through kernel patch adoption.</p>
+<p>Managed Kubernetes services across major cloud providers are anticipated to increasingly offer standard, one-click enablement of gVisor sandboxes.</p>
+<p>Sources indicate that the more autonomous AI agents become, the more the security risks borne by the infrastructure skyrocket. Preventing malicious code execution through prompt engineering alone is impossible. Modern production environments require a Zero Trust mindset—distrusting the application and isolating the underlying kernel. Why not start by specifying runsc as the runtime in your Docker verification environment to see if your local agents run smoothly?</p>
+<p>Sources indicate that "We want to give agents autonomy, but giving them root privileges is terrifying." Many development teams are at the moment facing this dilemma. I myself have had the chilling experience of looking at logs on a local cluster where a suspicious Python script nonchalantly attempted to peek at the parent process's environment variables. gVisor is not a silver bullet. However, as a practical solution that builds in a safety valve without stripping away engineering freedom, it is an unmatched and powerful weapon. Teams that shore up their defenses first will be the ones that can venture into bold agent implementations. I truly feel we have entered an era where differences in infrastructure design dictate the speed of product evolution.</p>
+<p id="sec-end-1684">Industry observers note that thank you very much for reading to the end. If you found this article helpful, your support through likes and follows would be greatly appreciated and encouraging. I will continue to share insights on AI, development, and cutting-edge technology in an easy-to-understand way from a practical perspective.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="colliers-named-worlds-best-real-estate-adviser-for-third-consecut-2284.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Colliers named World’s Best Real Estate Adviser for third consecutive year</a></li><li><a href="the-rapidly-expanding-ai-semiconductor-market-and-the-realities-o-1595.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The Rapidly Expanding AI Semiconductor Market and the Realities of &quot;Power, Materials, and the Real World&quot; We Cannot Afford to Overlook</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1279b0fc0a49f79b9890f6a3f9f5e6&amp;url=https%3a%2f%2fnote.com%2fspikek%2fn%2fn618153ad1465%3fhl%3den&amp;c=17112880495952842738&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="cybersecurity-stocks-surge-as-apple-google-and-other-tech-giants--1685.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1685. Cybersecurity Stocks Surge As Apple, Google And Other T</a></div>
+        <div><a href="nexusone-named-a-dbta-2027-trend-setting-product-as-enterprises-m-1683.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1683. NexusOne named a DBTA 2027 Trend-Setting Product as ent &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="colliers-named-worlds-best-real-estate-adviser-for-third-consecut-2284.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2284. Colliers named World’s Best Real Estate Adviser for third consecutive year
+        </a>
+        
+        <a href="supply-chain-ai-in-2027-agents-will-replan-around-disruptions-in--1646.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1646. Supply Chain AI in 2027: Agents Will Replan Around Disruptions in Real Time
+        </a>
+        
+        <a href="the-rapidly-expanding-ai-semiconductor-market-and-the-realities-o-1595.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1595. The Rapidly Expanding AI Semiconductor Market and the Realities of "Power, Materials, and the Real World" We Cannot Afford to Overlook
+        </a>
+        
+        <a href="inside-physical-ai-in-2026-how-machines-learned-to-reason-and-act-1492.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1492. Inside physical AI in 2026: How machines learned to reason and act in the real world
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="reflecting-on-an-e-commerce-business-with-over-nt400-million-in-a-2935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2935. Reflecting on an E-Commerce Business with Over NT$400 Million in Annual Sales: Why Revenue, Profit, and Cash Must Be Analyzed Separately</a></li><li style="margin-bottom:5px;"><a href="the-next-phase-of-e-commerce-how-personalisation-is-transforming--2934.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2934. The next phase of e-commerce: How personalisation is transforming health and wellness shopping</a></li><li style="margin-bottom:5px;"><a href="top-10-crypto-payment-gateway-providers-in-2026-2933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2933. Top 10 Crypto Payment Gateway Providers in 2026</a></li><li style="margin-bottom:5px;"><a href="bridgeline-sets-new-sales-velocity-record-with-ai-shopping-assist-2932.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2932. Bridgeline Sets New Sales Velocity Record with AI Shopping Assistant Win in 29 Hours</a></li><li style="margin-bottom:5px;"><a href="professor-jae-sun-seo-receives-inaugural-mid-career-faculty-award-2931.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2931. Professor Jae-sun Seo Receives Inaugural Mid-Career Faculty Award for AI Hardware Research</a></li><li style="margin-bottom:5px;"><a href="kb-kookmin-bank-ceo-candidate-seo-ki-won-generational-change-is-n-2930.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2930. KB Kookmin Bank CEO Candidate Seo Ki-won: &quot;Generational Change Is Not About Age - Thinking and Actions Must Be Young&quot;</a></li><li style="margin-bottom:5px;"><a href="seo-ki-won-tapped-as-kb-kookmin-bank-ceo-in-generational-leadersh-2929.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2929. Seo Ki-won tapped as KB Kookmin Bank CEO in generational leadership shift</a></li><li style="margin-bottom:5px;"><a href="seo-or-google-ads-how-cyprus-businesses-can-decide-where-to-spend-2928.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2928. SEO or Google Ads? How Cyprus businesses can decide where to spend in 2027</a></li><li style="margin-bottom:5px;"><a href="what-are-the-key-points-of-note-seo-how-to-create-articles-that-g-2927.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2927. What Are the Key Points of note SEO? How to Create Articles That Get Read via Google Search</a></li><li style="margin-bottom:5px;"><a href="seo-in-young-who-lost-15-kg-reveals-the-identity-of-this-juice-sh-2926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2926. Seo In-young, who lost 15 kg, reveals the identity of &quot;this juice&quot; she drank with eggs [Celebrity Wellness]</a></li><li style="margin-bottom:5px;"><a href="winning-seo-writing-jobs-with-ai-a-practical-guide-for-freelancer-2925.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2925. Winning SEO Writing Jobs with AI: A Practical Guide for Freelancers to Land and Deliver High-Ranking Article Projects</a></li><li style="margin-bottom:5px;"><a href="from-seo-to-aio-how-generative-ai-is-changing-the-structure-of-we-2924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2924. From SEO to AIO: How Generative AI Is Changing the Structure of Web Production, Advertising, and Content Businesses｜野口｜ITアーキテクトの現場ノート</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
