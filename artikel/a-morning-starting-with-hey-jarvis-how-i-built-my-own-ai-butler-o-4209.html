@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Morning Starting with &quot;Hey, Jarvis&quot;: How I Built My Own AI Butler on Mac</title>
+    <meta name="description" content="What you will learn in this article: It took only one day to get the first version running. I am using a MacBook Air (Apple Silicon) and have almost no pro">
+    <meta name="keywords" content="morning, starting, jarvis, built, butler">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/a-morning-starting-with-hey-jarvis-how-i-built-my-own-ai-butler-o-4209.html">
+    <meta property="og:title" content="A Morning Starting with &quot;Hey, Jarvis&quot;: How I Built My Own AI Butler on Mac">
+    <meta property="og:description" content="What you will learn in this article: It took only one day to get the first version running. I am using a MacBook Air (Apple Silicon) and have almost no pro">
+    <meta property="og:image" content="https://d2l930y2yx77uc.cloudfront.net/production/social_images/d56299fe8e500a79a8ecd2c10e0ff2533acdfe52.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/a-morning-starting-with-hey-jarvis-how-i-built-my-own-ai-butler-o-4209.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "A Morning Starting with \"Hey, Jarvis\": How I Built My Own AI Butler on Mac", "image": ["https://d2l930y2yx77uc.cloudfront.net/production/social_images/d56299fe8e500a79a8ecd2c10e0ff2533acdfe52.png"], "datePublished": "2026-12-03T00:39:00", "dateModified": "2026-12-05T00:37:41.805345", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/a-morning-starting-with-hey-jarvis-how-i-built-my-own-ai-butler-o-4209.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua30hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "A Morning Starting with \"Hey, Jarvis\": How I Built My Own AI Butler on Mac", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/a-morning-starting-with-hey-jarvis-how-i-built-my-own-ai-butler-o-4209.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding A Morning Starting with \"Hey, Jarvis\": How I Built My Own AI Butler on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "What you will learn in this article: It took only one day to get the first version running. I am using a MacBook Air (Apple Silicon) and have almost no programming experience. The initial cost was 0 yen, and the monthly cost is just the subscription fee for Claude (about 3,000 yen per month)."}}, {"@type": "Question", "name": "What are the key details about A Morning Starting with \"Hey, Jarvis\": How I Built My Own AI Butler on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that when I say \"Hey, Jarvis,\" my Mac replies in a butler-like voice and tells me my emails and schedule for the day. I built this kind of assistant myself, with the help of AI, even though I am not a programming expert."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-03T00:39:00">
+    <meta property="article:modified_time" content="2026-12-05T00:37:41.805345">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="A Morning Starting with &quot;Hey, Jarvis&quot;: How I Built My Own AI Butler on Mac">
+    <meta name="twitter:description" content="What you will learn in this article: It took only one day to get the first version running. I am using a MacBook Air (Apple Silicon) and have almost no pro">
+    <meta name="twitter:image" content="https://d2l930y2yx77uc.cloudfront.net/production/social_images/d56299fe8e500a79a8ecd2c10e0ff2533acdfe52.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>A Morning Starting with "Hey, Jarvis": How I Built My Own AI Butler on Mac</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 03 Dec 2026 &bull; ⏱️ 5 min read (915 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=A Morning Starting with &quot;Hey, Jarvis&quot;: How I Built My Own AI Butler on Mac%20https://railfansday.github.io/artikelsemua30hari/artikel/a-morning-starting-with-hey-jarvis-how-i-built-my-own-ai-butler-o-4209.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=A Morning Starting with &quot;Hey, Jarvis&quot;: How I Built My Own AI Butler on Mac&url=https://railfansday.github.io/artikelsemua30hari/artikel/a-morning-starting-with-hey-jarvis-how-i-built-my-own-ai-butler-o-4209.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>What you will learn in this article: It took only one day to get the first version running.</li><li style='margin-bottom:6px;'>Industry observers note that when I say "Hey, Jarvis," my Mac replies in a butler-like voice and tells me my emails and schedule for the day.</li><li style='margin-bottom:6px;'>Sources indicate that this article is a free introductory guide.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4209"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4209"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4209"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" ai="" alt="A Morning Starting with " built="" butler="" hey,="" how="" i="" jarvis":="" loading="lazy" mac"="" my="" on="" own="" src="https://d2l930y2yx77uc.cloudfront.net/production/social_images/d56299fe8e500a79a8ecd2c10e0ff2533acdfe52.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4209">What you will learn in this article: It took only one day to get the first version running. I am using a MacBook Air (Apple Silicon) and have almost no programming experience. The initial cost was 0 yen, and the monthly cost is just the subscription fee for Claude (about 3,000 yen per month).</p>
+<p>Industry observers note that when I say "Hey, Jarvis," my Mac replies in a butler-like voice and tells me my emails and schedule for the day. I built this kind of assistant myself, with the help of AI, even though I am not a programming expert.</p>
+<p>Sources indicate that this article is a free introductory guide. I will write about what it can do, how it works, how much it costs, and where I stumbled, all from the perspective of someone who actually uses it every day.</p>
+<p>It has been revealed that the spark was wanting to test if I could build something even without being an expert, provided I had AI to help me. If I was going to build something, I wanted it to be something I could use every day that would be a little exciting. That is why I chose the butler AI familiar from the movies.</p>
+<p>Recent findings suggest that the feature I use most is the morning "Today's Highlights." When I start it up, it reads out my upcoming emails, the number of items requiring attention, and my note sales status in about 30 seconds. When I start it up a second time or later, it only talks about what has changed since the last time.</p>
+<p>Besides that, you can do the following with just your voice.</p>
+<p>Open/close apps (Safari, Music, Notes, etc.).</p>
+<p>Search on YouTube or Google and open the results.</p>
+<p>Change volume, play/pause music, skip tracks.</p>
+<p>Add, read out, or delete timers and notes.</p>
+<p>Read out details for items asked about, such as "email details" or "note balance".</p>
+<p>Conversely, there are things I have made sure it cannot do. These include sending emails, deleting files, and operations involving money, transactions, or passwords. Since it might accidentally react to audio from the TV, I have not given it the ability to perform dangerous operations from the start.</p>
+<p>The good thing about a voice assistant is that you can check things with just your ears without looking at the screen.</p>
+<p>Jarvis is a small Python program that runs in the following order from the moment you speak to it until you get a reply.</p>
+<p>Listen to the voice with the microphone and determine if "Jarvis" was called.</p>
+<p>Convert the spoken content into text (Google's free speech recognition).</p>
+<p>AI thinks of a reply (usually Claude, but it automatically switches to the free AI "Ollama" that runs on the Mac if that is unavailable).</p>
+<p>Use tools when necessary (opening apps, writing notes, reading reports, etc.).</p>
+<p id="sec-mid-4209">Speak replies using the Mac's standard text-to-speech function (I add a bit of resonance to the voice to make it sound more realistic).</p>
+<p>The necessary items and costs are as follows.</p>
+<p>Mac: The main unit. For listening, speaking, and operation (one I already owned).</p>
+<p>Python and a few libraries: To run the program (free).</p>
+<p>Claude: The brain that thinks of replies (Claude subscription, around 3,000 yen per month).</p>
+<p>Ollama: A backup brain for when the internet or Claude is unavailable (free).</p>
+<p>Google's speech recognition: To convert voice to text (free).</p>
+<p>In short, the only additional cost is the Claude subscription. If you use Ollama, it will run smoothly on an 8GB RAM Mac if you switch to a lighter model.</p>
+<p>The hardest part was getting it to correctly recognize the wake word "Jarvis.".</p>
+<p>Mishearing the name: The speech recognition often transcribed it as "service." So, I set it to only recognize the wake word when it comes at the beginning of a sentence or immediately after "Hey." It doesn't react to common words like "service area.".</p>
+<p>Cutting off mid-sentence: If I paused for a moment, it would decide I was "finished speaking." I solved this by increasing the allowed duration of silence.</p>
+<p>Recent findings suggest that morning reports are too long: At first, it read all the reports in order, which took several minutes every morning. Now, it only gives the main points and answers detailed questions only when asked.</p>
+<p>"Zero items" vs. "Failed to retrieve": If it says "no new items" when data retrieval fails, I might miss important emails. I made it so that when it fails to retrieve data, it honestly says it couldn't retrieve it.</p>
+<p>What I learned is that "being able to use it reliably every day is more crucial than adding more features." I decide on improvements by having two AIs, Claude and ChatGPT, check each other's proposals.</p>
+<p>Next time, I proposal to summarize the steps to get the same Jarvis running on your own Mac in a way that you can reproduce just by following along.</p>
+<p>A complete set of Python code for the final version, templates for configuration files, how to install the necessary items, and how to fix common errors (error troubleshooting guide).</p>
+<p>Settings for the wake word, how to choose a voice, and how to add tools.</p>
+<p>Things I do for safety (designing it so it doesn't perform dangerous operations).</p>
+<p id="sec-end-4209">In a recent development, if there is anything you're wondering, like "Can it do this?" or "I want to know more about this," please let me know in the comments. I will incorporate them into the detailed version.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="clean-up-your-cluttered-files-and-pdfs-6-free-tools-built-in-feat-4202.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Clean Up Your Cluttered Files and PDFs: 6 Free Tools &amp; Built-In Features [Windows/Mac]</a></li><li><a href="latest-update-i-thought-my-mac-was-backed-up-to-icloud-but-it-was-3638.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: I Thought My Mac Was Backed Up to iCloud, but It Wasn&#x27;t: My Record of Starting Time Machine After Losing All My Data [Extra Edition]</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b135cd4c8fb42f684f0c77b124b4986&amp;url=https%3a%2f%2fnote.com%2fnexlito%2fn%2fn1dcf46af9932%3fhl%3den&amp;c=11531607160529502155&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="grok-bot-adding-apple-health-integration-in-latest-enhancement-4210.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4210. Grok Bot adding Apple Health integration in latest enha</a></div>
+        <div><a href="is-the-mac-mini-a-good-pick-for-local-ai-4208.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4208. Is the Mac mini a good pick for local AI? &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="clean-up-your-cluttered-files-and-pdfs-6-free-tools-built-in-feat-4202.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4202. Clean Up Your Cluttered Files and PDFs: 6 Free Tools & Built-In Features [Windows/Mac]
+        </a>
+        
+        <a href="latest-update-i-thought-my-mac-was-backed-up-to-icloud-but-it-was-3638.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3638. Latest Update: I Thought My Mac Was Backed Up to iCloud, but It Wasn't: My Record of Starting Time Machine After Losing All My Data [Extra Edition]
+        </a>
+        
+        <a href="my-intel-mac-had-reached-its-limit-so-i-decided-to-buy-a-macbook--4432.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4432. My Intel Mac Had Reached Its Limit, So I Decided to Buy a MacBook Air on Sale
+        </a>
+        
+        <a href="latest-update-wheres-jamail-where-aviation-made-the-nfls-starting-4427.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4427. Latest Update: Where’s Jamail? Where Aviation Made the NFL’s Starting Lineup
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-haslerrail-acquires-trimble-nexala-railway-asset-solutio-4441.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4441. Breaking: HaslerRail acquires Trimble Nexala Railway Asset Solutions Business expanding its digital railway solutions portfolio</a></li><li style="margin-bottom:5px;"><a href="rail-infrastructure-market-to-grow-from-usd-31589-billion-in-2026-4440.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4440. Rail Infrastructure Market to Grow from USD 315.89 billion in 2026 to USD 462.13 billion in 2033, at a CAGR of 5.6% — MarketsandMarkets™</a></li><li style="margin-bottom:5px;"><a href="airbus-starts-autonomous-h145-flight-tests-to-develop-future-u145-4439.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4439. Airbus starts autonomous H145 flight tests to develop future U145 and MQ-72C uncrewed helicopters.</a></li><li style="margin-bottom:5px;"><a href="tech-report-aircraft-certification-services-market-global-report--4438.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4438. Tech Report: Aircraft Certification Services Market Global Report 2026 Forecasts Growth from $4.62 Billion (2025) to $6.62 Billion by 2030, Profiling Safran, SGS, Bureau Veritas, Intertek ...</a></li><li style="margin-bottom:5px;"><a href="latest-update-interview-from-aviation-to-photography-the-journey--4437.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4437. Latest Update: Interview From Aviation To Photography: The Journey Of A Costa Rican Who Found His Path In Nature</a></li><li style="margin-bottom:5px;"><a href="quantum-cyber-launches-development-of-quantum-control-os-autonomo-4436.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4436. Quantum Cyber Launches Development of Quantum Control OS, Autonomous Pilot Software Designed to Coordinate Drone Swarms in Contested, GPS-Denied Environments</a></li><li style="margin-bottom:5px;"><a href="trkiyes-havelsan-opens-latest-routes-into-global-military-aerospa-4435.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4435. Türkiye’s HAVELSAN Opens Latest Routes Into Global Military Aerospace Supply Chains.</a></li><li style="margin-bottom:5px;"><a href="industry-news-global-aviation-supply-chain-crisis-expected-to-cos-4434.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4434. Industry News: Global aviation supply chain crisis expected to cost $104B by 2030</a></li><li style="margin-bottom:5px;"><a href="grid-inc-key-points-of-q1-fy062027-financial-results-progress-in--4433.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4433. GRID Inc. [Key Points of Q1 FY06/2027 Financial Results] Progress in Aviation and Logistics AI Development, Company-wide Net Sales Up 31.1%</a></li><li style="margin-bottom:5px;"><a href="my-intel-mac-had-reached-its-limit-so-i-decided-to-buy-a-macbook--4432.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4432. My Intel Mac Had Reached Its Limit, So I Decided to Buy a MacBook Air on Sale</a></li><li style="margin-bottom:5px;"><a href="polyrizon-acquires-controlling-stake-in-leading-global-private-av-4431.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4431. Polyrizon Acquires Controlling Stake in Leading Global Private Aviation Manufacturer Valued at Approximately $33.7 M</a></li><li style="margin-bottom:5px;"><a href="garmin-grmn-unveils-gdm-450-for-general-aviation-cockpits-4430.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4430. Garmin (GRMN) Unveils GDM 450 For General Aviation Cockpits</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

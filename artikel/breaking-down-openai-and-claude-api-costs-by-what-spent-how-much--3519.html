@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking Down OpenAI and Claude API Costs by &quot;What Spent How Much&quot;: Dashboards by Project, Key, and User, plus What to Check When the Numbers Don't Match</title>
+    <meta name="description" content="Key Takeaways from This Article. Industry observers note that openAI API usage and costs can be broken down by project, API key, model, and user via &quot;Usage">
+    <meta name="keywords" content="down, openai, claude, costs, spent, much">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/breaking-down-openai-and-claude-api-costs-by-what-spent-how-much--3519.html">
+    <meta property="og:title" content="Breaking Down OpenAI and Claude API Costs by &quot;What Spent How Much&quot;: Dashboards by Project, Key, and User, plus What to Check When the Numbers Don't Match">
+    <meta property="og:description" content="Key Takeaways from This Article. Industry observers note that openAI API usage and costs can be broken down by project, API key, model, and user via &quot;Usage">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/342108445/rectangle_large_type_2_d3ac0e493408cab283b4e96dd5789420.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/breaking-down-openai-and-claude-api-costs-by-what-spent-how-much--3519.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking Down OpenAI and Claude API Costs by \"What Spent How Much\": Dashboards by Project, Key, and User, plus", "image": ["https://assets.st-note.com/production/uploads/images/342108445/rectangle_large_type_2_d3ac0e493408cab283b4e96dd5789420.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-11-28T14:22:00", "dateModified": "2026-12-04T22:15:55.068006", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/breaking-down-openai-and-claude-api-costs-by-what-spent-how-much--3519.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua30hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking Down OpenAI and Claude API Costs by \"What Spent How Much\": Dashboards by Project, Key, and User, plus", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/breaking-down-openai-and-claude-api-costs-by-what-spent-how-much--3519.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking Down OpenAI and Claude API Costs by \"What Spent How Much\": Dashboards b?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that openAI API usage and costs can be broken down by project, API key, model, and user via \"Usage\" and \"Spend\" under \"Analytics\" in the management dashboard. Anthropic's Claude API allows aggregating and breaking down metrics by workspace, API key, model, and user via the \"U"}}, {"@type": "Question", "name": "What are the key details about Breaking Down OpenAI and Claude API Costs by \"What Spent How Much\": Dashboards b?", "acceptedAnswer": {"@type": "Answer", "text": "Things to check first when numbers on dashboards or APIs do not match your own logs (timestamps are in UTC, unshown values do not mean \"0\", data latency/reflection time, and cases where the same key is shared across multiple systems)."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-11-28T14:22:00">
+    <meta property="article:modified_time" content="2026-12-04T22:15:55.068006">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking Down OpenAI and Claude API Costs by &quot;What Spent How Much&quot;: Dashboards by Project, Key, and User, plus What to Check When the Numbers Don't Match">
+    <meta name="twitter:description" content="Key Takeaways from This Article. Industry observers note that openAI API usage and costs can be broken down by project, API key, model, and user via &quot;Usage">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/342108445/rectangle_large_type_2_d3ac0e493408cab283b4e96dd5789420.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking Down OpenAI and Claude API Costs by "What Spent How Much": Dashboards by Project, Key, and User, plus What to Check When the Numbers Don't Match</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 28 Nov 2026 &bull; ⏱️ 10 min read (1959 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking Down OpenAI and Claude API Costs by &quot;What Spent How Much&quot;: Dashboards by Project, Key, and User, plus What to Check When the Numbers Don't Match%20https://railfansday.github.io/artikelsemua30hari/artikel/breaking-down-openai-and-claude-api-costs-by-what-spent-how-much--3519.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking Down OpenAI and Claude API Costs by &quot;What Spent How Much&quot;: Dashboards by Project, Key, and User, plus What to Check When the Numbers Don't Match&url=https://railfansday.github.io/artikelsemua30hari/artikel/breaking-down-openai-and-claude-api-costs-by-what-spent-how-much--3519.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that openAI API usage and costs can be broken down by project, API key, model, and user via "Usage" and "Spend" under "Analytics" in the management dashboard.</li><li style='margin-bottom:6px;'>Things to check first when numbers on dashboards or APIs do not match your own logs (timestamps are in UTC, unshown values do not mean "0", data latency/reflection time, and cases where the same key is shared across multiple systems).</li><li style='margin-bottom:6px;'>It has been revealed that the content of this article was verified using both companies' official help and documentation (English editions) as of November 29, 2026, and is subject to change.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3519"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3519"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3519"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking Down OpenAI and Claude API Costs by " and="" by="" check="" dashboards="" don't="" how="" key,="" loading="lazy" match"="" much":="" numbers="" plus="" project,="" spent="" src="https://assets.st-note.com/production/uploads/images/342108445/rectangle_large_type_2_d3ac0e493408cab283b4e96dd5789420.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;" the="" to="" user,="" what="" when=""/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3519">Key Takeaways from This Article.</p>
+<p>Industry observers note that openAI API usage and costs can be broken down by project, API key, model, and user via "Usage" and "Spend" under "Analytics" in the management dashboard. Anthropic's Claude API allows aggregating and breaking down metrics by workspace, API key, model, and user via the "Usage" and "Cost" pages in the Claude Console and the beta "Usage and Cost Analytics API.".</p>
+<p>Things to check first when numbers on dashboards or APIs do not match your own logs (timestamps are in UTC, unshown values do not mean "0", data latency/reflection time, and cases where the same key is shared across multiple systems).</p>
+<p>It has been revealed that the content of this article was verified using both companies' official help and documentation (English editions) as of November 29, 2026, and is subject to change. AI TREND LAB has not independently verified behavior on the live dashboards or APIs.</p>
+<p>"Unavailable values do not mean zero usage."—In a help article summarizing how to check API usage (OpenAI Help Center, checked November 29, 2026), OpenAI notes this regarding cases where values are not displayed depending on filter conditions (unshown values do not mean usage is zero).</p>
+<p>When using AI APIs for work, you may look at the month-end bill and find yourself unsure of "which system spent this much." When customer inquiry classification, an internal summarization bot, and prototype tools all operate within the same organization, total dollar figures alone do not provide enough detail to decide what to optimize.</p>
+<p>Recent findings suggest that both companies provide dashboards and APIs to break down usage and costs by "project (workspace)," "API key," "model," "user," and more. However, eligible roles and breakdown dimensions differ between the two. Regarding the time it takes for data to be reflected, OpenAI does not state an estimated timeframe, whereas Anthropic typically cites within four hours.</p>
+<p>For corporate employees and indie developers tasked with managing OpenAI API or Anthropic Claude API expenses, this article organizes methods for breaking down costs based on both companies' official help and documentation, as well as checklist items when numbers do not align. The following is an analysis by AI TREND LAB based on that official documentation.</p>
+<p>According to OpenAI's help article "Reviewing API usage and costs," viewing the Usage Dashboard requires being an organization Owner or having explicit "Usage Dashboard" permissions.</p>
+<p>Selecting "Usage" under "Analytics" in the API Platform displays the usage for your currently selected project. To view the entire organization, select "Organization analytics" and choose the project you wish to view under "Project." "All projects" includes every project in the organization.</p>
+<p>Recent findings suggest that in "Filters," you can narrow down usage by "API sources" (Agents API vs. direct API), "API keys," "Models," "Users," and "Processing tier." The chart's "Filter" allows filtering by Batch (batch processing requests). "Group by" lets you break down the display by categories such as "Project," "User," and "Model" (available breakdowns vary by screen). The help article explains that Filters determine "which usage to include," while Group by determines "how to break down and display it.".</p>
+<p>To view costs, select "Spend" under "Analytics" (or "Spend" under "Organization analytics" for the entire organization). You can filter by "API sources," "API keys," "Models," and "Line items" (billing line items), and inspect breakdowns across tables for "Line items," "API keys," "Consumers," "Projects," and "Models." The help article notes that available filters differ between Usage and Spend—filters available in one may not apply to the other—so you should confirm the time period and applied filters before comparing costs against usage.</p>
+<p>From "Export CSV" on the "Analytics" toolbar, select "Activity data," choose the capability (API capability) and dimension (Group by), specify conditions like project, API key, and model, select a time range, and download. Usage and cost data can be viewed on-screen or exported covering from 00:00 (UTC) on the same date one year ago up to today. Daily data is exported in files of up to 31 days each. The help article advises using "Cost data" when verifying billed amounts.</p>
+<p>According to Anthropic's "Usage and Cost Analytics API" documentation, for Claude Console organizations, data from this API closely matches what is displayed on the Console's "Usage" page (platform.claude.com/usage) and "Cost" page (platform.claude.com/cost).</p>
+<p>According to the same documentation, the Usage and Cost Analytics API is in beta and provides two endpoints: usage, which returns usage metrics (token counts and request counts), and cost, which returns costs (in USD). Aggregations can be broken down by model, workspace, API key, service tier, and the actor (user or service account) that sent the request, allowing up to five group_by dimensions to be specified at once. Time bucketing can be selected from 1 minute, 1 hour, or 1 day (in UTC).</p>
+<p>In a recent development, cost rows include the amount after discounts but before credits are applied (amount), as well as the amount at list price (list_amount). Amounts are represented as strings with six decimal places in cents; for instance, the documentation gives "41280.000000" as an example corresponding to 412.80 USD.</p>
+<p>Sources indicate that to call this API, Claude Console organizations require administrative credentials such as an Admin API key. The documentation explicitly states that Admin APIs cannot be used with claude.ai Team plan organizations or individual Claude Console accounts. Individual Console accounts must first set up an organization on the Console's "Organization" page. Claude Enterprise organizations use an Analytics API key.</p>
+<p>Industry observers note that the pre-existing "Usage and Cost API" (usage_report and cost_report) is designated as "legacy" in the documentation and will continue to be supported. Users building newly introduced systems are directed to use the Usage and Cost Analytics API, which offers more breakdowns and filtering options.</p>
+<p>According to the documentation's FAQ, per-user costs for Claude Code can be retrieved using the cost endpoint by filtering the product to Claude Code (products[]=claude_code) and grouping by user (actor).</p>
+<p>OpenAI help articles note that dashboard data is displayed in UTC, advising customers to keep this in mind when comparing it against application logs. Anthropic's API also uses UTC time intervals. For instance, usage before 9:00 AM on "November 1" in Japan Standard Time falls into October 31 in UTC.</p>
+<p>As cited at the beginning, OpenAI explains that values may not be displayed for features that do not support the selected filter, which does not mean usage was zero. Even if a permission error occurs when filtering, it does not mean that usage was not recorded.</p>
+<p id="sec-mid-3519">According to recent reports, openAI help articles state that it can take time for recent usage to appear on the screen. According to Anthropic's Usage and Cost Analytics API documentation, data is typically reflected within 4 hours, up to a maximum of 24 hours. Values may change up to about 7 days after the end of the month due to the processing and reconciliation of late-arriving records (for example, usage for October 1 could change until around November 7). The documentation recommends fetching only months that ended at least 7 days ago if finalized totals are needed.</p>
+<p>OpenAI help articles note that when multiple applications or integrations use the same project or API key, it may not be possible to identify which one sent a request from the total alone, and they advise comparing each application's records against the dashboard for the same UTC time period.</p>
+<p>According to Anthropic's documentation, requests that do not use an API key, such as requests from the Claude Console, leave the API key field (api_key_id) empty (null). If you break down costs by API key, the portion tested in the Console will not be included under any key (breaking down by API key is available for Claude Console organizations).</p>
+<p>Please note in advance that the following are AI TREND LAB's observations based on primary sources and include speculation rather than definitive statements. The documentation for both companies is in English, and the wording on Japanese UI screens was not verified for this article.</p>
+<p>The units available for breaking down costs are projects, API keys, models, and users for OpenAI, and workspaces, API keys, models, and users for Claude. If an inquiry classification system and an internal summarization bot share the same key, as mentioned in item 4 above, it is difficult to separate them later. By separating projects (workspaces) and keys when building a new system, tracking the cost breakdown by system later becomes much easier.</p>
+<p>It has been revealed that if you only look at your monthly bill, you will be late in noticing where costs increased. Simply reviewing the top spenders by model and key once a week in descending order of cost and comparing them to the previous week will allow you to swiftly detect any system that has seen a sudden spike. However, since the latest data reflects with a delay and values can fluctuate for about 7 days after month-end in Claude, it is best to treat numbers as final only after some time has passed in the following month.</p>
+<p>According to OpenAI help articles, API responses include token counts (usage.prompt_tokens and usage.completion_tokens in Chat Completions, and usage.input_tokens and usage.output_tokens in Responses). While dashboards and API aggregations tell you "which system spent how much," calculating "how much a single request cost" is much easier if you log these response values along with the process type in your own logs.</p>
+<p>Recent findings suggest that openAI's API allows you to view usage and costs broken down by project, API key, model, and user under "Usage" and "Spend" in Analytics. Viewing this requires Organization Owner permissions or the "Usage Dashboard" permission, and data is displayed in UTC. Anthropic's Claude API allows aggregation by workspace, API key, model, and user via the "Usage" and "Cost" pages in the Console, as well as through the beta Usage and Cost Analytics API. However, the Admin API used to call this API cannot be used by claude.ai Team initiative organizations or individual Console accounts without an organization set up. Data reflection typically occurs within 4 hours, though it can take up to 24 hours.</p>
+<p>Take a look at your current breakdown: Review last month's costs by model and key using Spend under Organization analytics for OpenAI, and cost in the Usage and Cost Analytics API (specifying model and api_key_id in group_by) for Claude (the extent to which you can break down data within the Console's Cost page UI was not verified this time).</p>
+<p>Look for reused keys: Check whether multiple systems are sharing the same key or project, and if so, start separating them beginning with newly introduced systems.</p>
+<p>Log per-request usage: Record the token count included in responses in your logs along with the process type.</p>
+<p>For those who want to examine cost breakdowns and even compare "how much a single success cost" across models, AI TREND LAB has compiled a paid article (500 yen) covering the five steps to determine the "cost per successful result" from evaluation tasks, calculation formulas that account for incorrect attempts, and entries for a monthly AI cost tracking sheet.</p>
+<p>For details, please be sure to consult the primary sources directly as well.</p>
+<p>OpenAI, "Reviewing API usage and costs" (OpenAI Help Center, accessed November 29, 2026).</p>
+<p>https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs.</p>
+<p>Anthropic, "Usage and Cost Analytics API" (Claude Platform Docs, accessed November 29, 2026).</p>
+<p>https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api.</p>
+<p>Anthropic, "Usage and Cost API" (Claude Platform Docs, accessed November 29, 2026).</p>
+<p>https://platform.claude.com/docs/en/manage-claude/usage-cost-api.</p>
+<p>At AI TREND LAB, we carefully fact-check overseas surveys, reports, and official announcements against primary sources, avoiding exaggeration and definitive claims, and deliver them translated and organized from the perspective of how Japanese business professionals can utilize them in practical operations and side businesses.</p>
+<p id="sec-end-3519">Going forward, AI TREND LAB will continue to deliver the latest trends in AI accurately and clearly, based on overseas primary sources.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="introducing-the-worlds-latest-ai-case-study-of-intentful-utilizin-632.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Introducing the World&#x27;s Latest AI: Case Study of Intentful Utilizing OpenAI&#x27;s &quot;dots&quot; (Published November 24, 2026) – How to Cut Down Time Spent on Research and Formatting</a></li><li><a href="summary-of-ai-models-ending-in-december-2026-changes-to-openai-ge-3161.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Summary of AI Models Ending in December 2026: Changes to OpenAI, Gemini, and Claude, and What Developers Need to Check</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b133b9af5a14ae9aa847db384db5c0b&amp;url=https%3a%2f%2fnote.com%2faitrendlab%2fn%2fn150e732444c3%3fhl%3den&amp;c=10749504994941860282&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="ai-encryption-claims-draw-elon-musks-attention-anthropic-openai-c-3520.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3520. AI Encryption Claims Draw Elon Musk’s Attention — Anthr</a></div>
+        <div><a href="latest-update-a-guide-to-building-an-automated-system-from-compet-3518.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3518. Latest Update: A Guide to Building an Automated System  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="summary-of-ai-models-ending-in-december-2026-changes-to-openai-ge-3161.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3161. Summary of AI Models Ending in December 2026: Changes to OpenAI, Gemini, and Claude, and What Developers Need to Check
+        </a>
+        
+        <a href="introducing-the-worlds-latest-ai-case-study-of-intentful-utilizin-632.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #632. Introducing the World's Latest AI: Case Study of Intentful Utilizing OpenAI's "dots" (Published November 24, 2026) – How to Cut Down Time Spent on Research and Formatting
+        </a>
+        
+        <a href="industry-news-will-the-rise-in-semiconductor-stocks-continue-3-ke-3878.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3878. Industry News: Will the Rise in Semiconductor Stocks Continue? 3 Key Points to Check in the December Market
+        </a>
+        
+        <a href="openai-cash-burn-reportedly-set-to-reach-45b-in-2026-as-compute-h-3838.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3838. OpenAI Cash Burn Reportedly Set To Reach $45B In 2026 As Compute, Hardware Costs Climb
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-haslerrail-acquires-trimble-nexala-railway-asset-solutio-4441.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4441. Breaking: HaslerRail acquires Trimble Nexala Railway Asset Solutions Business expanding its digital railway solutions portfolio</a></li><li style="margin-bottom:5px;"><a href="rail-infrastructure-market-to-grow-from-usd-31589-billion-in-2026-4440.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4440. Rail Infrastructure Market to Grow from USD 315.89 billion in 2026 to USD 462.13 billion in 2033, at a CAGR of 5.6% — MarketsandMarkets™</a></li><li style="margin-bottom:5px;"><a href="airbus-starts-autonomous-h145-flight-tests-to-develop-future-u145-4439.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4439. Airbus starts autonomous H145 flight tests to develop future U145 and MQ-72C uncrewed helicopters.</a></li><li style="margin-bottom:5px;"><a href="tech-report-aircraft-certification-services-market-global-report--4438.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4438. Tech Report: Aircraft Certification Services Market Global Report 2026 Forecasts Growth from $4.62 Billion (2025) to $6.62 Billion by 2030, Profiling Safran, SGS, Bureau Veritas, Intertek ...</a></li><li style="margin-bottom:5px;"><a href="latest-update-interview-from-aviation-to-photography-the-journey--4437.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4437. Latest Update: Interview From Aviation To Photography: The Journey Of A Costa Rican Who Found His Path In Nature</a></li><li style="margin-bottom:5px;"><a href="quantum-cyber-launches-development-of-quantum-control-os-autonomo-4436.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4436. Quantum Cyber Launches Development of Quantum Control OS, Autonomous Pilot Software Designed to Coordinate Drone Swarms in Contested, GPS-Denied Environments</a></li><li style="margin-bottom:5px;"><a href="trkiyes-havelsan-opens-latest-routes-into-global-military-aerospa-4435.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4435. Türkiye’s HAVELSAN Opens Latest Routes Into Global Military Aerospace Supply Chains.</a></li><li style="margin-bottom:5px;"><a href="industry-news-global-aviation-supply-chain-crisis-expected-to-cos-4434.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4434. Industry News: Global aviation supply chain crisis expected to cost $104B by 2030</a></li><li style="margin-bottom:5px;"><a href="grid-inc-key-points-of-q1-fy062027-financial-results-progress-in--4433.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4433. GRID Inc. [Key Points of Q1 FY06/2027 Financial Results] Progress in Aviation and Logistics AI Development, Company-wide Net Sales Up 31.1%</a></li><li style="margin-bottom:5px;"><a href="my-intel-mac-had-reached-its-limit-so-i-decided-to-buy-a-macbook--4432.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4432. My Intel Mac Had Reached Its Limit, So I Decided to Buy a MacBook Air on Sale</a></li><li style="margin-bottom:5px;"><a href="polyrizon-acquires-controlling-stake-in-leading-global-private-av-4431.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4431. Polyrizon Acquires Controlling Stake in Leading Global Private Aviation Manufacturer Valued at Approximately $33.7 M</a></li><li style="margin-bottom:5px;"><a href="garmin-grmn-unveils-gdm-450-for-general-aviation-cockpits-4430.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4430. Garmin (GRMN) Unveils GDM 450 For General Aviation Cockpits</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

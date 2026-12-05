@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Update: A Guide to Building an Automated System from Competitor Research to Report Generation with CrewAI and Python</title>
+    <meta name="description" content="By reading this article, you will be able to build in just five minutes—using Python and the OpenAI API (or a local LLM)—an AI agent system that automatica">
+    <meta name="keywords" content="guide, building, automated, system, competitor, research">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-a-guide-to-building-an-automated-system-from-compet-3518.html">
+    <meta property="og:title" content="Latest Update: A Guide to Building an Automated System from Competitor Research to Report Generation with CrewAI and Python">
+    <meta property="og:description" content="By reading this article, you will be able to build in just five minutes—using Python and the OpenAI API (or a local LLM)—an AI agent system that automatica">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/343536625/rectangle_large_type_2_cb7f8f21f0f252dbda0e6671a979d555.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-a-guide-to-building-an-automated-system-from-compet-3518.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Latest Update: A Guide to Building an Automated System from Competitor Research to Report Generation with Crew", "image": ["https://assets.st-note.com/production/uploads/images/343536625/rectangle_large_type_2_cb7f8f21f0f252dbda0e6671a979d555.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-01T23:37:00", "dateModified": "2026-12-04T22:15:54.175700", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-a-guide-to-building-an-automated-system-from-compet-3518.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua30hari/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Latest Update: A Guide to Building an Automated System from Competitor Research to Report Generation with Crew", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-a-guide-to-building-an-automated-system-from-compet-3518.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Latest Update: A Guide to Building an Automated System from Competitor Research ?", "acceptedAnswer": {"@type": "Answer", "text": "By reading this article, you will be able to build in just five minutes—using Python and the OpenAI API (or a local LLM)—an AI agent system that automatically collects the latest web information on competing companies, performs fact-checking, and outputs a comparative report."}}, {"@type": "Question", "name": "What are the key details about Latest Update: A Guide to Building an Automated System from Competitor Research ?", "acceptedAnswer": {"@type": "Answer", "text": "When you simply ask a typical chat AI to \"research and compare competitors,\" it often invents non-existent pricing plans based on past memory (hallucination) or leaves the factual basis of information unclear."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-01T23:37:00">
+    <meta property="article:modified_time" content="2026-12-04T22:15:54.175700">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Latest Update: A Guide to Building an Automated System from Competitor Research to Report Generation with CrewAI and Python">
+    <meta name="twitter:description" content="By reading this article, you will be able to build in just five minutes—using Python and the OpenAI API (or a local LLM)—an AI agent system that automatica">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/343536625/rectangle_large_type_2_cb7f8f21f0f252dbda0e6671a979d555.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Latest Update: A Guide to Building an Automated System from Competitor Research to Report Generation with CrewAI and Python</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 01 Dec 2026 &bull; ⏱️ 6 min read (1267 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Latest Update: A Guide to Building an Automated System from Competitor Research to Report Generation with CrewAI and Python%20https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-a-guide-to-building-an-automated-system-from-compet-3518.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Latest Update: A Guide to Building an Automated System from Competitor Research to Report Generation with CrewAI and Python&url=https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-a-guide-to-building-an-automated-system-from-compet-3518.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>By reading this article, you will be able to build in just five minutes—using Python and the OpenAI API (or a local LLM)—an AI agent system that automatically collects the latest web information on competing companies, performs fact-checking, and outputs a comparative report.</li><li style='margin-bottom:6px;'>When you simply ask a typical chat AI to "research and compare competitors," it often invents non-existent pricing plans based on past memory (hallucination) or leaves the factual basis of information unclear.</li><li style='margin-bottom:6px;'>Therefore, this article explains how to coordinate three AI agents with different roles to generate accurate Markdown reports relying strictly on the latest primary information, complete with ready-to-use code you can simply copy and paste.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3518"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3518"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3518"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Latest Update: A Guide to Building an Automated System from Competitor Research to Report Generation with CrewAI and Python" loading="lazy" src="https://assets.st-note.com/production/uploads/images/343536625/rectangle_large_type_2_cb7f8f21f0f252dbda0e6671a979d555.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3518">By reading this article, you will be able to build in just five minutes—using Python and the OpenAI API (or a local LLM)—an AI agent system that automatically collects the latest web information on competing companies, performs fact-checking, and outputs a comparative report.</p>
+<p>When you simply ask a typical chat AI to "research and compare competitors," it often invents non-existent pricing plans based on past memory (hallucination) or leaves the factual basis of information unclear.</p>
+<p>Therefore, this article explains how to coordinate three AI agents with different roles to generate accurate Markdown reports relying strictly on the latest primary information, complete with ready-to-use code you can simply copy and paste.</p>
+<p>Running the program in this article prompts the AI to automatically investigate official websites and the latest articles for specified competitors or products, outputting a well-organized report file (output/competitor_report.md) in your local environment.</p>
+<p>Primary Practical Use Cases- Competitor research before launching fresh initiatives: Automatically gather up-to-date pricing models and feature availability, complete with source URLs.- Creating sales and marketing comparison materials: Objectively organize decisive differences between your product and competing products.- Weekly fixed-point monitoring: Continuously track price revisions and new feature releases through scheduled executions.</p>
+<p>📊 Verification Status: Autonomous execution tests completed on physical environments (verified normal operation with 0 errors).</p>
+<p>API Key: OpenAI API Key (also supports fully local execution using Ollama).</p>
+<p>Additional Search API Subscription: Not required (Combining a free search library with web scraping eliminates any external search API billing costs).</p>
+<p>According to recent reports, entrusting all tasks to a single AI causes information retrieval and writing to blur together, making it easy for unfounded assumptions to creep in. Furthermore, hardcoding long prompts directly into Python code means you have to modify the entire program even for minor adjustments to research angles or output formats.</p>
+<p>To address this, our system employs a three-stage pipeline with clearly defined roles, along with an architecture that separates configuration files.</p>
+<p>Stage 1: Researcher (Primary Information Gathering)Uses custom search and web-scraping tools to collect raw data and URLs from official websites and reliable media outlets. An upper limit is set on the number of attempts to prevent runaway API costs caused by infinite loops.</p>
+<p>According to recent reports, stage 2: Analyst (Fact-Checking and Data Structuring)Scrutinizes only the information gathered by the researcher, discarding any statements that lack supporting URLs. By not providing this agent with search tools, we physically prevent the introduction of subjective assumptions or external data. The output data structure is also strictly enforced programmatically.</p>
+<p>Stage 3: Writer (Report Generation)Receives only the validated data structured by the analyst and produces a highly readable Markdown report ready to be pasted directly into Slack or Notion. External search is prohibited here as well, restricting the agent to writing strictly confirmed facts.</p>
+<p>By adopting CrewAI's design, you can completely decouple agent role definitions (agents.yaml) and workflow procedures (tasks.yaml) from your Python code.</p>
+<p>As a result, even if you want to modify research criteria or report structures, you can do so simply by editing the configuration files, without needing to touch the source code itself.</p>
+<p>First, create the working directory and files with the following structure.</p>
+<p>This is the minimal setup to run the project for free without using paid search APIs.</p>
+<p>Set your acquired OpenAI API key here. For testing operations, gpt-4o-mini is recommended because it is fast and cost-effective.</p>
+<p>In a recent development, next, create each definition file. Place the two YAML files inside the config/ directory.</p>
+<p>Define the "role," "goal," and "backstory" (context and prerequisites) for each agent.</p>
+<p>Define each task's concrete workflow (description), expected deliverable (expected_output), and assigned agent (agent). To prevent wasted attempts, clearly state rules such as "abort if not found after 3 searches.".</p>
+<p>Since standard search tools often require registering for an external service API key, this time we will implement an original, free tool using duckduckgo-search and httpx.</p>
+<p id="sec-mid-3518">When extracting body text from a page, prevent token overflow by stripping unnecessary elements such as navigation and scripts, and capping the text at a maximum of 6,000 characters.</p>
+<p>Next, create the main logic that integrates the YAML definition files and the tools.</p>
+<p>In the intermediate analysis task (analysis_task), define the data structure using Pydantic. This ensures that verified, structured data is always passed to the final writing agent.</p>
+<p>In a recent development, this is the entry point for running the system by specifying the research target and analysis dimensions. Use it by modifying the values in inputs according to what you want to verify.</p>
+<p>Once configuration is complete, run the following command in your terminal.</p>
+<p>In a recent development, when processing finishes, a report like the following will be saved in output/competitor_report.md. It is output in a card-style list structure so that the layout remains intact even on smartphones or Slack.</p>
+<p>If you cannot use external cloud AI due to handling confidential information, you can switch to a local LLM by adding the llm option to the agent definitions in crew.py.</p>
+<p>Here are common problems that arise during development and operation, along with their solutions.</p>
+<p>Cause: This occurs either because automated access is blocked by the target site's security settings, or because the site uses dynamic JavaScript rendering (SPA), resulting in no text in the initial HTML.</p>
+<p>Solution: Add an instruction to agents.yaml stating, "If the page body cannot be retrieved, do not force tracking; instead, organize facts from the search result snippets." If complete retrieval is required, extend the tool by replacing httpx with a browser automation library (such as Playwright).</p>
+<p>Cause: When the AI cannot find the desired information, it enters a loop of repeatedly searching while making minor adjustments to the query.</p>
+<p>Solution: Set a limit such as max_iter=6 in crew.py, and explicitly state an exit condition in tasks.yaml, such as "If no information is obtained after up to 3 searches, complete the task promptly as 'Information unavailable'.".</p>
+<p>Cause: This is caused by using a model with a small parameter count, or by conflicting output format instructions, such as mixing styling instructions like "Write in Markdown format" into the prompt for a structured output task (analysis_task).</p>
+<p>Solution: Remove any instructions regarding visual styling from the analysis_task prompt, and limit it strictly to "extracting and structuring data according to the schema." For the model, select a high-accuracy option such as gpt-4o-mini or higher (or qwen2.5:14b or higher if using a local model).</p>
+<p>In this article, we combined free web search processing with CrewAI design patterns to build a highly accurate competitor research and reporting pipeline.</p>
+<p>Using this system as a foundation, you can implement practical extensions such as the following:.</p>
+<p>Automating Scheduled Execution: Integrate with GitHub Actions or Cron to automatically generate the latest report at a set time every week.</p>
+<p>Automated Delivery to Chat Tools: Automatically post the report to Slack or Notion using an Incoming Webhook once generation is complete.</p>
+<p>Integration with Internal Documents: Improve comparison accuracy by adding tools that ingest internal proposals and specification documents (such as PDFs) rather than relying solely on web-based information.</p>
+<p>To get started, try adapting the research parameters in main.py to your own business domain and take advantage of automated information gathering powered by AI agents.</p>
+<p>Here are some recommended resources that will be useful when deploying the AI agents and automation scripts covered in this article to production or studying them in depth:.</p>
+<p>💻 Ultra-Fast, 24/7 Autonomous Server (Japan's Fastest Cloud): XServer VPS Cloud - An ideal, high-load-tolerant server environment for continuous monitoring and autonomous execution of AI agents and Python scripts.</p>
+<p id="sec-end-3518">🛠️ Recommended APIs &amp; Tools: Claude API / OpenAI API / Ollama (local LLM runtime environment).</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="lessons-from-disaster-housing-solutions-building-resilient-supply-2900.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Lessons from disaster housing solutions: Building resilient supply chains through system design</a></li><li><a href="latest-update-tencent-cloud-enterprise-releases-practical-guide-t-1499.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Tencent Cloud Enterprise Releases Practical Guide to Building Sovereign AI Cloud Platforms</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b133b999bb54170beac1e68d5e7dda7&amp;url=https%3a%2f%2fnote.com%2fai_takumi%2fn%2fn95c18ba1ed91%3fhl%3den&amp;c=9367853751299014946&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-down-openai-and-claude-api-costs-by-what-spent-how-much--3519.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3519. Breaking Down OpenAI and Claude API Costs by &quot;What Spen</a></div>
+        <div><a href="stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-3517.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3517. Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SE &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="a-python-script-to-programmatically-edit-image-generation-ai-prom-3580.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3580. A Python Script to Programmatically Edit Image Generation AI Prompts
+        </a>
+        
+        <a href="industry-news-an-era-where-even-system-failure-responses-are-left-3546.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3546. Industry News: An Era Where Even System Failure Responses Are Left to AI? Thinking About the Future of Maintenance and Operations SEs from OpenAI's Automated Failure Investigation
+        </a>
+        
+        <a href="lessons-from-disaster-housing-solutions-building-resilient-supply-2900.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2900. Lessons from disaster housing solutions: Building resilient supply chains through system design
+        </a>
+        
+        <a href="a-python-script-to-programmatically-edit-image-generation-ai-prom-1578.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1578. A Python Script to Programmatically Edit Image Generation AI Prompts
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-haslerrail-acquires-trimble-nexala-railway-asset-solutio-4441.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4441. Breaking: HaslerRail acquires Trimble Nexala Railway Asset Solutions Business expanding its digital railway solutions portfolio</a></li><li style="margin-bottom:5px;"><a href="rail-infrastructure-market-to-grow-from-usd-31589-billion-in-2026-4440.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4440. Rail Infrastructure Market to Grow from USD 315.89 billion in 2026 to USD 462.13 billion in 2033, at a CAGR of 5.6% — MarketsandMarkets™</a></li><li style="margin-bottom:5px;"><a href="airbus-starts-autonomous-h145-flight-tests-to-develop-future-u145-4439.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4439. Airbus starts autonomous H145 flight tests to develop future U145 and MQ-72C uncrewed helicopters.</a></li><li style="margin-bottom:5px;"><a href="tech-report-aircraft-certification-services-market-global-report--4438.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4438. Tech Report: Aircraft Certification Services Market Global Report 2026 Forecasts Growth from $4.62 Billion (2025) to $6.62 Billion by 2030, Profiling Safran, SGS, Bureau Veritas, Intertek ...</a></li><li style="margin-bottom:5px;"><a href="latest-update-interview-from-aviation-to-photography-the-journey--4437.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4437. Latest Update: Interview From Aviation To Photography: The Journey Of A Costa Rican Who Found His Path In Nature</a></li><li style="margin-bottom:5px;"><a href="quantum-cyber-launches-development-of-quantum-control-os-autonomo-4436.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4436. Quantum Cyber Launches Development of Quantum Control OS, Autonomous Pilot Software Designed to Coordinate Drone Swarms in Contested, GPS-Denied Environments</a></li><li style="margin-bottom:5px;"><a href="trkiyes-havelsan-opens-latest-routes-into-global-military-aerospa-4435.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4435. Türkiye’s HAVELSAN Opens Latest Routes Into Global Military Aerospace Supply Chains.</a></li><li style="margin-bottom:5px;"><a href="industry-news-global-aviation-supply-chain-crisis-expected-to-cos-4434.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4434. Industry News: Global aviation supply chain crisis expected to cost $104B by 2030</a></li><li style="margin-bottom:5px;"><a href="grid-inc-key-points-of-q1-fy062027-financial-results-progress-in--4433.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4433. GRID Inc. [Key Points of Q1 FY06/2027 Financial Results] Progress in Aviation and Logistics AI Development, Company-wide Net Sales Up 31.1%</a></li><li style="margin-bottom:5px;"><a href="my-intel-mac-had-reached-its-limit-so-i-decided-to-buy-a-macbook--4432.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4432. My Intel Mac Had Reached Its Limit, So I Decided to Buy a MacBook Air on Sale</a></li><li style="margin-bottom:5px;"><a href="polyrizon-acquires-controlling-stake-in-leading-global-private-av-4431.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4431. Polyrizon Acquires Controlling Stake in Leading Global Private Aviation Manufacturer Valued at Approximately $33.7 M</a></li><li style="margin-bottom:5px;"><a href="garmin-grmn-unveils-gdm-450-for-general-aviation-cockpits-4430.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4430. Garmin (GRMN) Unveils GDM 450 For General Aviation Cockpits</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

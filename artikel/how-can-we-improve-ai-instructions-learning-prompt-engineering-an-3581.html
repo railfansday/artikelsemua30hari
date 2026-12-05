@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python</title>
+    <meta name="description" content="It has been revealed that when using generative AI like ChatGPT, you may notice that the quality of the response varies significantly even when asking simi">
+    <meta name="keywords" content="improve, instructions, learning, prompt, engineering, evaluation">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/how-can-we-improve-ai-instructions-learning-prompt-engineering-an-3581.html">
+    <meta property="og:title" content="How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python">
+    <meta property="og:description" content="It has been revealed that when using generative AI like ChatGPT, you may notice that the quality of the response varies significantly even when asking simi">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/344148669/rectangle_large_type_2_f1013b4b7a722d412203dc64dbcde017.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/how-can-we-improve-ai-instructions-learning-prompt-engineering-an-3581.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python", "image": ["https://assets.st-note.com/production/uploads/images/344148669/rectangle_large_type_2_f1013b4b7a722d412203dc64dbcde017.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-02T22:36:00", "dateModified": "2026-12-04T22:26:31.088588", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/how-can-we-improve-ai-instructions-learning-prompt-engineering-an-3581.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua30hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/how-can-we-improve-ai-instructions-learning-prompt-engineering-an-3581.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation M?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that when using generative AI like ChatGPT, you may notice that the quality of the response varies significantly even when asking similar questions. Sometimes, making your instructions slightly more specific can yield the expected response. On the other hand, even after writing "}}, {"@type": "Question", "name": "What are the key details about How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation M?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that these methods are representative techniques of prompt engineering. However, what is more important is verifying whether the performance has truly improved as a result of changing the prompt. Just because you got a good response to one question does not necessarily mean t"}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-02T22:36:00">
+    <meta property="article:modified_time" content="2026-12-04T22:26:31.088588">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python">
+    <meta name="twitter:description" content="It has been revealed that when using generative AI like ChatGPT, you may notice that the quality of the response varies significantly even when asking simi">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/344148669/rectangle_large_type_2_f1013b4b7a722d412203dc64dbcde017.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 02 Dec 2026 &bull; ⏱️ 20 min read (3954 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python%20https://railfansday.github.io/artikelsemua30hari/artikel/how-can-we-improve-ai-instructions-learning-prompt-engineering-an-3581.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python&url=https://railfansday.github.io/artikelsemua30hari/artikel/how-can-we-improve-ai-instructions-learning-prompt-engineering-an-3581.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that when using generative AI like ChatGPT, you may notice that the quality of the response varies significantly even when asking similar questions.</li><li style='margin-bottom:6px;'>Industry observers note that these methods are representative techniques of prompt engineering.</li><li style='margin-bottom:6px;'>A prompt is an input or instruction given to generative AI, such as a large language model.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3581"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3581"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3581"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python" loading="lazy" src="https://assets.st-note.com/production/uploads/images/344148669/rectangle_large_type_2_f1013b4b7a722d412203dc64dbcde017.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3581">It has been revealed that when using generative AI like ChatGPT, you may notice that the quality of the response varies significantly even when asking similar questions. Sometimes, making your instructions slightly more specific can yield the expected response. On the other hand, even after writing detailed instructions, the response might actually get worse.</p>
+<p>So, what makes a prompt excellent?</p>
+<p>Industry observers note that these methods are representative techniques of prompt engineering. However, what is more important is verifying whether the performance has truly improved as a result of changing the prompt. Just because you got a good response to one question does not necessarily mean that the prompt is excellent. In this article, we will organize the basic concepts of prompt engineering while introducing how to create evaluation data and quantify response quality using Python.</p>
+<p>A prompt is an input or instruction given to generative AI, such as a large language model.</p>
+<p>For example, the following instructions are also prompts: "Please summarize this text" "Please point out the issues in the following Python code" "Please classify the inquiry content".</p>
+<p>According to recent reports, prompt engineering is the technique of designing such instructions according to your purpose to obtain appropriate output from generative AI. However, it is not just about finding clever ways to write text.</p>
+<p>In practice, the following cycle is important: Design a prompt ↓ Have the AI respond ↓ Evaluate the response ↓ Analyze failed cases ↓ Improve the prompt ↓ Evaluate again By repeating this cycle, you build a prompt suitable for your purpose.</p>
+<p>Prompt engineering is a technique closer to system development involving experimentation and evaluation than it is to creative writing.</p>
+<p>Industry observers note that large language models generate responses by predicting the next token based on the input text as a condition. Therefore, if the input instructions or context change, the generated response will also change.</p>
+<p>For example, let's consider the following three types of prompts.</p>
+<p>"Please explain machine learning".</p>
+<p>"Please explain machine learning in a way that someone with no programming experience can understand.".</p>
+<p>"Please explain machine learning using concrete examples, including the differences between supervised learning, unsupervised learning, and reinforcement learning.".</p>
+<p>Both are instructions to explain machine learning. However, the intended audience and the scope of the explanation differ. You can control the level of detail, structure, and expertise of the response to some extent through your prompts. On the other hand, adding more instructions does not necessarily improve quality. If instructions contradict each other or become unnecessarily complex, you may not get the expected response.</p>
+<p>The criteria for a good prompt depend on the objective. When having it write a novel, creativity and expressive power become notable. When having it generate a program, accuracy and feasibility become important.</p>
+<p>When having it answer questions based on internal documents, the accuracy of the evidence and the handling of confidential information become important. When automatically classifying inquiries, classification accuracy and the stability of the output format become important. In other words, to design a good prompt, you must first decide what you are evaluating. If the objective is not clear, you cannot judge whether the prompt has improved.</p>
+<p>A prompt has several basic components.</p>
+<p>Specify what you want the AI to execute.</p>
+<p>For example, text summarization, classification, translation, information extraction, etc.</p>
+<p>Specify the persona or perspective from which the AI should answer, as needed.</p>
+<p>For example, a technical document editor, an internal help desk representative, a data analyst, etc.</p>
+<p>Provide background information or reference materials necessary for the answer.</p>
+<p>Specify the length of the answer, information that can be used, prohibited items, criteria for judgment, etc.</p>
+<p>Specify the format in which the answer should be output, such as text, bullet points, or JSON.</p>
+<p>Present a combination of expected input and output.</p>
+<p>According to recent reports, you do not need to use every element every time. It is important to combine the necessary elements according to your purpose.</p>
+<p>Zero-shot Prompting is a method of executing a task using only instructions without providing any example answers.</p>
+<p>For example, consider the following prompt:.</p>
+<p>The AI has not been given specific examples of classification. The model answers using knowledge acquired through pre-training and instructions included in the prompt. Zero-shot Prompting is easy to implement and allows for shorter prompts. Therefore, it can be used as a baseline method when trying out new tasks.</p>
+<p>Recent findings suggest that in Few-shot Prompting, several example answers are provided within the prompt. For example, do the following:.</p>
+<p>By providing specific examples, you can convey the criteria and output format expected from the AI. This mechanism, where the model adapts to a task using the input context without updating its parameters, is called In-context Learning. However, performance may vary depending on how the example answers are selected. Providing biased or incorrect example answers can actually degrade performance.</p>
+<p>There is also a method of assigning a specific role to generative AI. For example, consider the following instruction:.</p>
+<p>By specifying a role, you can convey the perspective, writing style, and assumed tasks for the answer. However, just because you assign an expert role to the AI does not guarantee knowledge or accuracy in that field. Simply writing "You are an excellent expert" does not necessarily improve performance. Role specification also requires verifying effectiveness using actual evaluation data.</p>
+<p>When incorporating generative AI into business systems, not only the content of the answer but also the output format becomes important. For example, suppose you instructed it to classify inquiries and received the following answer:.</p>
+<p>This is fine if a human is reading it. However, if a program receives this answer and automatically distributes it to the responsible department, interpretation of the text is required. Therefore, instruct it to output in JSON format.</p>
+<p>With this format, values can be easily retrieved from programs such as Python. When using generative AI as part of a system, generating answers that are not only easy for humans to understand but also easy for programs to process is also important.</p>
+<p>Sources indicate that when trying to improve a prompt, you might want to add instructions. However, increasing the number of instructions is not always effective.</p>
+<p>For example, the following problems may occur.</p>
+<p>Instructions contradict each other.</p>
+<p>Crucial instructions are buried in other information.</p>
+<p>Influenced by unnecessary response examples.</p>
+<p>Increase in the number of input tokens.</p>
+<p>Increase in processing time and API usage costs.</p>
+<p>Therefore, you need to think about whether the necessary information is properly organized, rather than just the length of the prompt itself. If you can get high performance with a short prompt, that may be more efficient.</p>
+<p>Recent findings suggest that this time, we will use an internal help desk for a fictional organization as our subject. We will consider a task to classify inquiries from employees into the following five categories.</p>
+<p>account: Account and authentication-related.</p>
+<p>unknown: Cannot be classified or insufficient information.</p>
+<p>In a recent development, for example, an inquiry like "I cannot connect to the VPN" is classified as network. An inquiry like "I forgot my password" is classified as account. On the other hand, an inquiry like "I'm in trouble. Please help me" alone is not enough to determine the type of problem. In this case, it is set to unknown. This time, we will assume two types of prompts and evaluate each response using Python. Note that to make this an experiment that does not require external APIs or paid services, we will use pre-created sample outputs for the LLM responses. This is an experiment to understand how to evaluate prompts, not an experiment to compare the actual performance of LLMs.</p>
+<p>First, let's consider a relatively simple prompt A.</p>
+<p>It has been revealed that in this prompt, classification candidates are specified. However, the following information is missing.</p>
+<p>Detailed criteria for each category.</p>
+<p>Handling cases where classification is not possible.</p>
+<p>Instructions for output in JSON format.</p>
+<p>Constraint to not add unnecessary explanations.</p>
+<p>Therefore, even if the classification result is correct, the response format may not be consistent.</p>
+<p>Industry observers note that compared to Prompt A, the classification criteria and output format are clearer. Especially notable is the instruction to return 'unknown' if information is insufficient. In practice, it is sometimes more appropriate to request additional information or hand it over to a human representative rather than forcing a classification for challenges that cannot be determined. However, we won't know if this prompt is truly superior until we actually evaluate it.</p>
+<p>Recent findings suggest that to evaluate the performance of a prompt, we prepare combinations of inputs and expected outputs. We call this an evaluation dataset.</p>
+<p>Industry observers note that this time, we will prepare the following 8 types of inquiries. 1. I cannot connect to the VPN. Correct answer: network.</p>
+<p>According to recent reports, 2. I forgot my password. Correct answer: account.</p>
+<p>It has been revealed that 3. The PC will not turn on. Correct answer: hardware.</p>
+<p>4. Excel will not start. Correct answer: software.</p>
+<p>In a recent development, 5. I'm in trouble. Please help me. Correct answer: unknown.</p>
+<p>6. What are the cafeteria's business hours? Correct answer: unknown.</p>
+<p>According to recent reports, 7. The wireless LAN disconnects frequently. Correct answer: network.</p>
+<p>8. The login screen will not open. Correct answer: unknown.</p>
+<p>The last inquiry could have multiple causes, such as a network failure, an application failure, or an authentication-related problem. Since we cannot identify the cause this time, we will set 'unknown' as the correct answer. In this way, it is important to include not only simple problems but also ambiguous or out-of-scope problems in the evaluation data.</p>
+<p>This time, we will use three types of evaluation metrics.</p>
+<p>This is the percentage of cases where the correct category was answered.</p>
+<p>Accuracy=NcorrectN\mathrm{Accuracy}=\frac{N_{\mathrm{correct}}}{N}Accuracy=NNcorrect​​.</p>
+<p>Here, N is the number of evaluation data points, and the numerator is the number of data points that were correctly classified.</p>
+<p>This is the percentage that met the specified JSON format and category constraints.</p>
+<p>FormatRate=NvalidN\mathrm{FormatRate}=\frac{N_{\mathrm{valid}}}{N}FormatRate=NNvalid​​.</p>
+<p id="sec-mid-3581">This is the percentage where the classification result is correct and the specified output format is also met.</p>
+<p>SuccessRate=NsuccessN\mathrm{SuccessRate}=\frac{N_{\mathrm{success}}}{N}SuccessRate=NNsuccess​​.</p>
+<p>Recent findings suggest that for example, even if the correct category is answered, if it is not in JSON format, it may not be processable by business systems. Therefore, we evaluate classification accuracy and format compliance separately.</p>
+<p>In the following code, we prepare 8 types of inquiries and sample outputs corresponding to prompts A and B. We perform JSON parsing, category correctness judgment, and output format verification, then aggregate the evaluation results.</p>
+<p>You can also run this in Google Colaboratory.</p>
+<p>In this code, the correctness of the classification result and the correctness of the output format are judged independently. Even if it is not in JSON format, if only the category name is answered correctly, the classification itself is treated as correct. However, to be judged as a total success, both the classification result and the output format must be correct.</p>
+<p>When we evaluated the sample outputs prepared this time, we obtained the following results.</p>
+<p>The overall success rate has increased by 50 percentage points, from 37.5% to 87.5%.</p>
+<p>This graph shows the importance of evaluating not only the correctness of the classification results but also the output format.However, these figures are evaluation results for sample outputs created for explanatory purposes. They do not indicate that the same improvements will be obtained if prompts A and B are actually input into an LLM.In actual prompt improvement, you evaluate by replacing the sample outputs with responses obtained from the LLM.</p>
+<p>When improving prompts, it is important not only to look at aggregate values such as accuracy, but also to check cases that failed.For example, suppose the overall success rate is 90%.What kind of problems are occurring in the remaining 10%?</p>
+<p>The classification itself is wrong.</p>
+<p>It is answering with a non-existent category.</p>
+<p>It is guessing despite insufficient information.</p>
+<p>It is adding unnecessary explanations.</p>
+<p>The content that needs to be improved differs depending on the cause of the failure.If the classification result is wrong, you need to review the judgment criteria and answer examples.If the output format is wrong, you need to review the output constraints and the mechanism for structured output.Evaluation metrics tell you the magnitude of the problem, but error analysis tells you the cause of the problem.</p>
+<p>You can extract cases that were not judged as overall successes from the results created with the code earlier.</p>
+<p>In this Prompt A, there are 5 failures.For inquiries regarding VPN connections and PC power, the classification itself is correct, but it is not in JSON format.Also, it is answering with incorrect categories for inquiries that have insufficient information or are out of scope.On the other hand, in Prompt B, there is only 1 failure.Inquiry:"The login screen won't open".</p>
+<p>Although this answer is correct as a JSON format, it is incorrect according to the classification criteria defined this time.The reason why the login screen does not open might be a communication failure. It might be an application bug.Even though the cause is not clear, it has been judged as account-related.By analyzing such failure cases, you can lead to the next improvement.</p>
+<p>Industry observers note that based on this failure case, it is considered that there is room to add criteria for ambiguous inquiries to Prompt B. For example, add the following instructions.</p>
+<p>Furthermore, there is also a method of adding response examples.</p>
+<p>In this way, you can use failed cases to clarify judgment criteria. However, the improved prompt may have a negative impact on other inquiries. Therefore, after making changes, it is necessary to re-evaluate using the entire evaluation dataset.</p>
+<p>It has been revealed that in machine learning, the phenomenon where performance on unknown data decreases because it has adapted too much to the training data is called overfitting. A similar problem occurs with prompt improvement. For example, suppose you repeatedly revise a prompt while looking only at the questions included in the evaluation data. The accuracy rate for the evaluation data might become 100%. However, when a new question is entered by an actual user, you may not get the expected response. This is because the prompt is over-optimized for specific evaluation data. Therefore, separate the data used for prompt improvement from the data used for final evaluation.</p>
+<p>In prompt evaluation, the following ways of separating data can be considered.</p>
+<p>Used for prompt design, creation of response examples, and analysis of failure cases.</p>
+<p>Used to compare multiple prompts and select the prompt to be adopted.</p>
+<p>It has been revealed that used to evaluate the performance of the finally selected prompt. If you repeatedly revise a prompt while looking at the test data, the test data effectively becomes development data as well. This concept is common to the evaluation methods of machine learning models. It is also vital to evaluate the generalization performance of prompts against unknown inputs.</p>
+<p>Industry observers note that in generative AI, even if you use the same prompt, you are not guaranteed to get the exact same response every time. Results may change depending on sampling settings during response generation, the model's execution environment, and so on. For example, if you have the same inquiry classified 10 times, it might answer correctly 9 times and provide an incorrect category once. In this case, there is a problem with judging performance by running it only once. In actual evaluation, run it multiple times against the same evaluation data as necessary to check average performance and variability. Especially in business systems, not only the highest response quality but also the stability of responses becomes important.</p>
+<p>It has been revealed that in large language models, Temperature is sometimes used as a setting during response generation. Temperature is a parameter that affects the probability distribution when selecting the next token. Generally, lowering the value makes it easier to select tokens with high probability, and raising the value makes it easier to select diverse tokens. For example, in inquiry classification or information extraction, stability is more important than creativity. On the other hand, in generating novels or ideas, the diversity of responses may be important. Therefore, it is also necessary to adjust generation settings according to the task. However, even if you lower the Temperature, you will not necessarily get the correct response or the exact same response every time. Prompts and generation settings must be selected based on actual evaluation results.</p>
+<p>In this classification task, the correct category is clear, so it can be automatically evaluated using Python. However, in tasks like text summarization or generating explanatory text, it can be difficult to prepare a perfectly matching correct answer. Therefore, there is a method of using another large language model as an evaluator. This is called LLM-as-a-Judge.</p>
+<p>For example, you can have the generated response evaluated from the following perspectives.</p>
+<p>Consistency with reference materials.</p>
+<p>Industry observers note that there are methods such as providing evaluation criteria and having each item scored on a scale of 1 to 5. However, the LLM responsible for the evaluation also has biases and errors. It may be influenced by the length of the text, the sophistication of the expression, or the order in which the answers are presented. Therefore, it is crucial not to treat evaluation by an LLM as the absolute truth, but rather to combine it with human evaluation and objective metrics.</p>
+<p>Prompt engineering can also be thought of from the perspective of mathematical optimization. We treat the prompt as a variable and the performance on evaluation data as the objective function. For example, it can be expressed as a problem of maximizing classification accuracy.</p>
+<p>p∗=arg⁡max⁡p∈PJ(p)p^*=\arg\max_{p\in\mathcal{P}}J(p)p∗=argp∈Pmax​J(p).</p>
+<p>Recent findings suggest that here, p is the prompt, J is the evaluation function, and P is the set of prompts to be explored. In reality, there are various evaluation items beyond just classification accuracy.</p>
+<p>Adherence rate to output format.</p>
+<p>For example, adding a large number of response examples to improve accuracy may increase the number of input tokens and processing time. Such problems can also be viewed as multi-objective optimization, where multiple objectives are considered simultaneously.</p>
+<p>Instead of humans manually revising prompts one by one, there are also methods to automatically generate and evaluate candidates.For example, the process flows as follows:Prepare an initial prompt↓Generate multiple prompt candidates↓Evaluate each candidate using evaluation data↓Select high-performance candidates↓Generate latest candidates↓Evaluate again.</p>
+<p>This flow is similar to search using evolutionary algorithms or metaheuristics.For automatic prompt optimization, various methods can be considered, such as random search, evolutionary computation, and candidate generation by LLMs.However, if the evaluation data is inappropriate, automatic optimization may select undesirable prompts.Even when automating, the design of evaluation criteria remains important.</p>
+<p>In a previous article, I introduced RAG (Retrieval-Augmented Generation).In RAG, documents relevant to a question are retrieved, and their content is provided to a large language model to generate an answer.At this time, the prompt specifies how the retrieved documents should be used.</p>
+<p>For example, the instructions are as follows:.</p>
+<p>With such instructions, you can encourage answers that utilize reference materials.However, prompts alone cannot completely prevent hallucinations.The quality of retrieved documents, retrieval accuracy, the answer generation model, and evaluation methods are also important.RAG and prompt engineering are technologies used in combination.</p>
+<p>When using generative AI for business, it is also necessary to be aware of a problem called Prompt Injection.This is a problem where the AI may perform actions different from its original instructions due to instructions contained in user input or external documents.</p>
+<p>For example, inquiries to an internal help desk might contain instructions unrelated to the original classification process.In RAG, there is also a possibility that retrieved documents contain malicious instructions.</p>
+<p>As countermeasures, the following mechanisms can be considered:.</p>
+<p>Distinguish between system instructions and external data.</p>
+<p>Verify output content programmatically.</p>
+<p>Restrict the operational permissions given to the AI.</p>
+<p>Control access to confidential information.</p>
+<p>Prepare evaluation data that includes malicious input.</p>
+<p>The notable point is that writing prohibitions in a prompt does not guarantee safety.It is necessary to ensure safety across the entire system.</p>
+<p>In business systems, it is desirable to manage prompts in the same way as source code.For example, record information such as the following:.</p>
+<p>Industry observers note that recording this information makes it easier to investigate the causes of performance changes. Also, when switching to a new model, you can verify whether existing prompts will continue to function appropriately. It is vital to treat prompts not just as text, but as critical assets that make up an AI system.</p>
+<p>Prompt engineering can be applied to a wide variety of tasks.</p>
+<p>It can be used for classifying inquiries, suggesting response methods, and routing to the appropriate department.</p>
+<p>It can be used for generating draft responses to inquiries and classifying customer feedback.</p>
+<p>It can be used for code generation, code review, test case creation, and technical documentation generation.</p>
+<p>It can be used for organizing equipment anomaly reports, summarizing maintenance records, and providing answers based on manuals.</p>
+<p>It can be used for explaining analysis results, generating SQL, and organizing insights gained from data.</p>
+<p>This can be used for tasks such as information extraction from contracts and reports, document classification, and summarization.In any of these tasks, simply introducing generative AI is not enough.It is important to define the quality required for business operations and to continuously verify it using evaluation data.</p>
+<p>There are many techniques in prompt engineering.These include Zero-shot Prompting, Few-shot Prompting, role specification, output format control, and adding context.However, which technique is effective depends on the task and the model.A prompt that worked well with one model may not necessarily function the same way with another.Therefore, it is notable not just to memorize specific techniques, but to build a mechanism for evaluation and improvement.</p>
+<p>Define the objective↓Create evaluation data↓Create a baseline prompt↓Obtain responses↓Measure performance↓Analyze failure cases↓Improve the prompt↓Evaluate with unknown data.</p>
+<p>By repeating this cycle, you can improve prompts based on data rather than relying solely on experience or intuition.</p>
+<p>In this article, we introduced everything from the basic concepts of prompt engineering to evaluation using Python, analysis of failure cases, and improvement methods.When people hear "prompt engineering," they tend to focus on how to write instructions for generative AI.</p>
+<p>However, in reality, the following efforts are important.</p>
+<p>Clarify the purpose of the task.</p>
+<p>Check performance against unknown data.</p>
+<p>In this Python experiment, we used three types of evaluation metrics: classification accuracy, format compliance rate, and overall success rate.By evaluating sample outputs for explanation, we confirmed that even if the classification itself is correct, it might not be usable in a business system if the output format is inappropriate.We also confirmed that analyzing individual failure cases, rather than just looking at average evaluation metrics, leads to the next improvement.A good prompt is not one written with plausible-sounding instructions, but one whose performance against the objective has been properly verified.I believe that the great significance of learning prompt engineering lies in becoming able to not just use generative AI, but to evaluate, analyze, and improve it.</p>
+<p>In this article, we introduced the basic concepts of prompt engineering and the mechanism for evaluation using Python.For those who want to learn systematically from prompt design to creating evaluation data, verifying performance, error analysis, and improvement, I have published the following Kindle book.</p>
+<p>Introduction to Prompt Engineering: Learning by Running Code in PythonVerifying, Analyzing, and Improving Prompts with Evaluation Data.</p>
+<p>This is recommended for those who want to learn prompt engineering not just as a collection of instruction-writing methods or techniques, but as a technology to improve the performance of generative AI based on data.If you want to deepen your understanding of prompt evaluation and improvement while actually running Python code, please take a look.</p>
+<p id="sec-end-3581">I will continue to publish articles on Python, AI, machine learning, data analysis, and mathematical optimization that you can understand by actually running the code.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-how-can-we-improve-ai-instructions-learning-prompt--1579.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python</a></li><li><a href="if-you-use-ai-in-real-estate-start-by-changing-how-you-give-instr-1651.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">If You Use AI in Real Estate, Start by Changing How You Give Instructions</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b133e14e9e14ba7b7f030ef76bbb7f8&amp;url=https%3a%2f%2fnote.com%2falgotaro_lab%2fn%2fnad6b66a3aefa%3fhl%3den&amp;c=17702878078992617025&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="anaconda-releases-python-vulnerability-remediation-for-enterprise-3582.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #3582. Anaconda Releases Python Vulnerability Remediation for </a></div>
+        <div><a href="a-python-script-to-programmatically-edit-image-generation-ai-prom-3580.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #3580. A Python Script to Programmatically Edit Image Generati &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-how-can-we-improve-ai-instructions-learning-prompt--1579.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1579. Latest Update: How Can We Improve AI Instructions? Learning Prompt Engineering and Evaluation Mechanisms with Python
+        </a>
+        
+        <a href="industry-news-until-entering-a-nuclear-engineering-university-4410.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4410. Industry News: Until Entering a Nuclear Engineering University
+        </a>
+        
+        <a href="global-superalloys-for-nuclear-engineering-market-forecast-2026-2-4388.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4388. Global Superalloys for Nuclear Engineering Market - Forecast 2026-2032 | Market to Reach USD 485.75 Million as Small Modular Reactors, Additive Manufacturing, and AI Drive 10. ...
+        </a>
+        
+        <a href="biologists-are-learning-to-love-quantum-computers-heres-why-4255.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4255. Biologists are learning to love quantum computers. Here’s why
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-haslerrail-acquires-trimble-nexala-railway-asset-solutio-4441.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4441. Breaking: HaslerRail acquires Trimble Nexala Railway Asset Solutions Business expanding its digital railway solutions portfolio</a></li><li style="margin-bottom:5px;"><a href="rail-infrastructure-market-to-grow-from-usd-31589-billion-in-2026-4440.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4440. Rail Infrastructure Market to Grow from USD 315.89 billion in 2026 to USD 462.13 billion in 2033, at a CAGR of 5.6% — MarketsandMarkets™</a></li><li style="margin-bottom:5px;"><a href="airbus-starts-autonomous-h145-flight-tests-to-develop-future-u145-4439.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4439. Airbus starts autonomous H145 flight tests to develop future U145 and MQ-72C uncrewed helicopters.</a></li><li style="margin-bottom:5px;"><a href="tech-report-aircraft-certification-services-market-global-report--4438.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4438. Tech Report: Aircraft Certification Services Market Global Report 2026 Forecasts Growth from $4.62 Billion (2025) to $6.62 Billion by 2030, Profiling Safran, SGS, Bureau Veritas, Intertek ...</a></li><li style="margin-bottom:5px;"><a href="latest-update-interview-from-aviation-to-photography-the-journey--4437.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4437. Latest Update: Interview From Aviation To Photography: The Journey Of A Costa Rican Who Found His Path In Nature</a></li><li style="margin-bottom:5px;"><a href="quantum-cyber-launches-development-of-quantum-control-os-autonomo-4436.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4436. Quantum Cyber Launches Development of Quantum Control OS, Autonomous Pilot Software Designed to Coordinate Drone Swarms in Contested, GPS-Denied Environments</a></li><li style="margin-bottom:5px;"><a href="trkiyes-havelsan-opens-latest-routes-into-global-military-aerospa-4435.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4435. Türkiye’s HAVELSAN Opens Latest Routes Into Global Military Aerospace Supply Chains.</a></li><li style="margin-bottom:5px;"><a href="industry-news-global-aviation-supply-chain-crisis-expected-to-cos-4434.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4434. Industry News: Global aviation supply chain crisis expected to cost $104B by 2030</a></li><li style="margin-bottom:5px;"><a href="grid-inc-key-points-of-q1-fy062027-financial-results-progress-in--4433.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4433. GRID Inc. [Key Points of Q1 FY06/2027 Financial Results] Progress in Aviation and Logistics AI Development, Company-wide Net Sales Up 31.1%</a></li><li style="margin-bottom:5px;"><a href="my-intel-mac-had-reached-its-limit-so-i-decided-to-buy-a-macbook--4432.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4432. My Intel Mac Had Reached Its Limit, So I Decided to Buy a MacBook Air on Sale</a></li><li style="margin-bottom:5px;"><a href="polyrizon-acquires-controlling-stake-in-leading-global-private-av-4431.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4431. Polyrizon Acquires Controlling Stake in Leading Global Private Aviation Manufacturer Valued at Approximately $33.7 M</a></li><li style="margin-bottom:5px;"><a href="garmin-grmn-unveils-gdm-450-for-general-aviation-cockpits-4430.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4430. Garmin (GRMN) Unveils GDM 450 For General Aviation Cockpits</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
