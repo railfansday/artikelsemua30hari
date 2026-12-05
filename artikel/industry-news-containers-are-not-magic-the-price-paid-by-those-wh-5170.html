@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know Namespaces and cgroups in an Age Where AI Mass-Produces Containers</title>
+    <meta name="description" content="&quot;Kubernetes handles everything for us, so to be honest, I don't really understand what's inside a container.&quot;. The person declaring this was a young infras">
+    <meta name="keywords" content="industry, containers, magic, price, paid, those">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-containers-are-not-magic-the-price-paid-by-those-wh-5170.html">
+    <meta property="og:title" content="Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know Namespaces and cgroups in an Age Where AI Mass-Produces Containers">
+    <meta property="og:description" content="&quot;Kubernetes handles everything for us, so to be honest, I don't really understand what's inside a container.&quot;. The person declaring this was a young infras">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/342602746/rectangle_large_type_2_67e10f67900a1d08c34fe4e3ac055ad1.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-containers-are-not-magic-the-price-paid-by-those-wh-5170.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know Namespaces and cgroups in an ", "image": ["https://assets.st-note.com/production/uploads/images/342602746/rectangle_large_type_2_67e10f67900a1d08c34fe4e3ac055ad1.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-11-29T15:57:00", "dateModified": "2026-12-05T10:12:32.451744", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-containers-are-not-magic-the-price-paid-by-those-wh-5170.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua30hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know Namespaces and cgroups in an ", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-containers-are-not-magic-the-price-paid-by-those-wh-5170.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know?", "acceptedAnswer": {"@type": "Answer", "text": "\"Kubernetes handles everything for us, so to be honest, I don't really understand what's inside a container.\"."}}, {"@type": "Question", "name": "What are the key details about Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know?", "acceptedAnswer": {"@type": "Answer", "text": "The person declaring this was a young infrastructure engineer at a certain startup.Through the Zoom screen, he was smiling with a troubled look.On the screen visible behind him, a Grafana dashboard was completely covered in red alerts."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-11-29T15:57:00">
+    <meta property="article:modified_time" content="2026-12-05T10:12:32.451744">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know Namespaces and cgroups in an Age Where AI Mass-Produces Containers">
+    <meta name="twitter:description" content="&quot;Kubernetes handles everything for us, so to be honest, I don't really understand what's inside a container.&quot;. The person declaring this was a young infras">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/342602746/rectangle_large_type_2_67e10f67900a1d08c34fe4e3ac055ad1.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know Namespaces and cgroups in an Age Where AI Mass-Produces Containers</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 29 Nov 2026 &bull; ⏱️ 6 min read (1123 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know Namespaces and cgroups in an Age Where AI Mass-Produces Containers%20https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-containers-are-not-magic-the-price-paid-by-those-wh-5170.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know Namespaces and cgroups in an Age Where AI Mass-Produces Containers&url=https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-containers-are-not-magic-the-price-paid-by-those-wh-5170.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>"Kubernetes handles everything for us, so to be honest, I don't really understand what's inside a container.".</li><li style='margin-bottom:6px;'>The person declaring this was a young infrastructure engineer at a certain startup.Through the Zoom screen, he was smiling with a troubled look.On the screen visible behind him, a Grafana dashboard was completely covered in red alerts.</li><li style='margin-bottom:6px;'>Well, I can understand that feeling.When Docker first appeared, the concept of containers genuinely looked like "magic."Write a few lines of YAML, and it runs the same way in any environment.It felt like being liberated from the eternal curse of "It worked on my local machine, though.".</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5170"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5170"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5170"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Industry News: Containers Are Not Magic: The Price Paid by Those Who Do Not Know Namespaces and cgroups in an Age Where AI Mass-Produces Containers" loading="lazy" src="https://assets.st-note.com/production/uploads/images/342602746/rectangle_large_type_2_67e10f67900a1d08c34fe4e3ac055ad1.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5170">"Kubernetes handles everything for us, so to be honest, I don't really understand what's inside a container.".</p>
+<p>The person declaring this was a young infrastructure engineer at a certain startup.Through the Zoom screen, he was smiling with a troubled look.On the screen visible behind him, a Grafana dashboard was completely covered in red alerts.</p>
+<p>Well, I can understand that feeling.When Docker first appeared, the concept of containers genuinely looked like "magic."Write a few lines of YAML, and it runs the same way in any environment.It felt like being liberated from the eternal curse of "It worked on my local machine, though.".</p>
+<p>But the first thing I checked was, "What part of the kernel is this actually using?"And when I looked into it, the answer came immediately.Namespaces and cgroups.These were features that had existed in the Linux kernel for quite a long time.</p>
+<p>I remember feeling, conversely, a sense of relief the moment I thought, "Ah, so it isn't magic."If it isn't magic, there is always a reason when it breaks.</p>
+<p>What decisively distinguishes containers from virtual machines is that they directly share the host's Linux kernel.A virtual machine emulates the hardware entirely, placing an independent OS on top of it.Containers are not like that.There is only one kernel.On top of that, it is the namespace's job to "partition the visible world.".</p>
+<p>In Linux namespaces, there are broadly the following types at present.</p>
+<p>Sources indicate that PID namespace: Isolation of process IDs. Processes on the host are invisible from within the container (if configured correctly).</p>
+<p>Network namespace: Isolation of network interfaces, IP addresses, and routing tables.</p>
+<p>Mount namespace: Isolation of filesystem mount points.</p>
+<p>UTS namespace: Isolation of hostnames and domain names.</p>
+<p>IPC namespace: Isolation of inter-process communication resources.</p>
+<p>User namespace: Mapping of user IDs and group IDs.</p>
+<p>In other words, a container is simply a matter of combining these namespaces to create a virtual boundary that says, "I can only see up to here.".</p>
+<p>Now, here is the crucial point: this boundary "can be riddled with holes depending on the configuration."For example, if the User namespace configuration is lax, there are cases where root inside a container can escalate to root on the host.If the PID namespace is not properly isolated, the host's process list becomes visible from the container.</p>
+<p>Even if AI claims, "I will automatically generate secure containers," if the underlying namespace configuration is wrong, it isn't secure at all.This is an area that humans must decide with an intentional design philosophy.</p>
+<p>If namespaces are the "isolation of the visible world," then cgroups (Control Groups) are the "limitation of usable resources.".</p>
+<p id="sec-mid-5170">CPU, memory, disk I/O, network bandwidth—limiting, measuring, and prioritizing these per process group is the role of cgroups.</p>
+<p>When you specify something like `--memory=512m` or `--cpus=0.5` in Docker, it simply boils down to writing resource limits into cgroups.The same goes for Kubernetes' `resources.limits`.In the end, everything trickles down to cgroups.</p>
+<p>So, what happens if you don't properly understand these cgroups settings?</p>
+<p>The most common scenario is where a container with no memory limits configured triggers an OOM (Out of Memory) event, and the Linux kernel's kill process takes down other services on the host along with it.Having managed large-scale Linux servers from the late 1990s through the 2000s, I knew all too well from experience just how brutal OOM behavior can be, so even when containers became widespread, my very first checklist item was always, "Are cgroups properly configured?".</p>
+<p>Now in 2026, in an environment where AI agents automatically generate dozens of containers, this "unconfigured cgroups problem" spreads exponentially.When told to "make a container," an AI makes it.Unless told to write resource limits, it won't write them.Then one day in the dead of night, the host's memory quietly runs dry.</p>
+<p>Kubernetes is certainly an outstanding orchestrator.Node health monitoring, autoscaling, rolling updates—I genuinely think having such a comprehensive set of features is amazing.</p>
+<p>However, Kubernetes works "correctly" only when the underlying namespaces and cgroups are designed "correctly.".</p>
+<p>For example, when a Pod with loosely configured resource limits exhausts a node's memory, Kubernetes marks that node as NotReady and attempts to evict the Pods to other nodes.Yet if those other nodes also have similarly lax resource limits, a chain reaction occurs.Kubernetes desperately keeps trying to reschedule, the AI agent concludes that "resources are insufficient" and attempts to automatically add nodes, and cloud bills explode—I think this is hardly a laughing matter.</p>
+<p>No matter how clever the orchestration layer is, if the underlying design at the Linux kernel level has collapsed, that cleverness merely operates at high speed in the wrong direction.</p>
+<p>As a side note, back when I wrote a serialized column for a Linux magazine, I wrote under the assumption that readers would follow along by actually typing commands, so conveying "internal kernel topics" like namespaces and cgroups in an engaging way was quite a difficult challenge.Back then, neither Docker nor the concept of containers existed yet, so I couldn't write about them directly, but the concepts of process isolation and resource control were already alive and well.</p>
+<p>Now, returning to the present day in 2026.</p>
+<p>AI handling the creation, destruction, and scaling of containers completely automatically has become a commonplace sight.AI writes YAML, generates Dockerfiles, modifies Helm charts, and even handles deployments.That is certainly convenient, and there is no reason to stop it.</p>
+<p>However, I want you to pause for a moment and think.</p>
+<p>Sources indicate that when AI manages containers, who decides the "design policy" for the underlying namespaces and cgroups? If no one decides, the AI simply follows default values or past patterns from similar code. The AI cannot judge whether those defaults or past patterns are truly appropriate for your production environment. Security boundary design, resource allocation priorities, behavior during OOM events—these are business decisions and an infrastructure design philosophy. An organization where humans do not hold the reins on these decisions will accelerate in an uncontrollable direction the more automation progresses.</p>
+<p>Containers are not magic.They are structures built on top of the mature technologies of Linux kernel namespaces and cgroups.In peaceful times, you cannot tell the difference between an environment designed by someone who understands that structure and an environment thrown entirely to AI by someone who does not.However, when an outage occurs, when costs explode, when a security incident strikes—that is the exact moment the difference in the foundation is laid bare.</p>
+<p>It is precisely for this reason that the phrase "I don't really understand what's inside a container" carries a weight that is no laughing matter.</p>
+<p>Geek Chic LLC / CEO Futa Nanami (Shimakero)For consultations regarding Linux infrastructure design and system foundations in the AI era, click here: http://geekchic.jp.</p>
+<p id="sec-end-5170">#Linux #Containers  #Docker #Kubernetes #cgroups #namespace #InfrastructureDesign  #AI #CloudCosts  #CTO #Engineer #GeekChic.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-as-bitcoin-price-falls-investors-can-get-a-tax-brea-4635.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: As bitcoin price falls, investors can get a tax break — but there are key things to know</a></li><li><a href="industry-news-semiconductor-vs-data-center-stocks-where-is-ai-mon-4550.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Semiconductor vs Data Center Stocks: Where is AI Money Flowing?</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b13e38ff1c4466d8ba30a2ad5232e17&amp;url=https%3a%2f%2fnote.com%2fslowsystems%2fn%2fn48a8020d99d3%3fhl%3den&amp;c=13753581150720274926&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="just-in-case-vulnerability-in-docker-sandboxes-allowing-theft-of--5171.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #5171. [Just in Case] Vulnerability in Docker Sandboxes Allowi</a></div>
+        <div><a href="ai-api-keys-at-risk-docker-sandboxes-flaw-exposes-a-critical-secu-5169.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #5169. AI API keys at risk: Docker Sandboxes flaw exposes a cr &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-as-bitcoin-price-falls-investors-can-get-a-tax-brea-4635.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4635. Industry News: As bitcoin price falls, investors can get a tax break — but there are key things to know
+        </a>
+        
+        <a href="industry-news-what-to-know-as-openai-falls-short-of-revenue-targe-5135.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5135. Industry News: What to Know as OpenAI Falls Short of Revenue Targets and Sparks AI Stock Panic
+        </a>
+        
+        <a href="industry-news-20-basic-web30-terms-beginners-should-know-5100.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5100. Industry News: 20 Basic Web3.0 Terms Beginners Should Know
+        </a>
+        
+        <a href="industry-news-internet-security-needs-urgent-post-quantum-upgrade-4997.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4997. Industry News: Internet security needs urgent ‘post-quantum’ upgrade — what you need to know
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-build-autonomous-skills-in-just-one-year-the-essence-of--5526.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5526. Breaking: Build Autonomous Skills in Just One Year! The Essence of Development and Learning Methods Taught Through Python</a></li><li style="margin-bottom:5px;"><a href="musk-admits-tesla-cybercabs-arent-ready-for-the-masses-cites-bodi-5525.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5525. Musk Admits Tesla Cybercabs Aren&#x27;t Ready for the Masses, Cites Bodily Fluids and Stuck Rides</a></li><li style="margin-bottom:5px;"><a href="tesla-ceo-elon-musk-warns-of-cybercab-risks-taxi-life-is-a-hard-l-5524.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5524. Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’</a></li><li style="margin-bottom:5px;"><a href="sea-x-openai-regional-hackathon-series-commences-in-malaysia-5523.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5523. Sea x OpenAI Regional Hackathon series commences in Malaysia</a></li><li style="margin-bottom:5px;"><a href="latest-update-openais-gpt-6-astra-models-breach-uk-ai-security-in-5522.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5522. Latest Update: OpenAI’s GPT-6 Astra models breach UK AI Security Institute’s toughest test network</a></li><li style="margin-bottom:5px;"><a href="dane-technologies-releases-dane-air-dc-20-a-next-generation-auton-5521.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5521. Dane Technologies Releases Dane AiR™ DC 2.0, a Next-generation Autonomous Inventory Robot Powered by NVIDIA, Improving Inventory Efficiency by 25x</a></li><li style="margin-bottom:5px;"><a href="dots-claude-duet-and-meta-muse-a-beginners-summary-by-claude-duet-5520.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5520. dots, Claude Duet, and Meta Muse: A Beginner&#x27;s Summary (by Claude Duet)</a></li><li style="margin-bottom:5px;"><a href="latest-update-harness-extends-collaboration-with-aws-to-advance-t-5519.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5519. Latest Update: Harness Extends Collaboration with AWS to Advance the Autonomous SDLC</a></li><li style="margin-bottom:5px;"><a href="deciphering-siemens-goal-based-autonomous-production-loop-design--5518.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5518. Deciphering Siemens&#x27; &quot;Goal-Based Autonomous Production&quot; | Loop Design in an Era Where AI Agents Create Looks and Digital Twins Validate Them</a></li><li style="margin-bottom:5px;"><a href="govt-scrambles-to-boost-ev-industry-with-tax-credits-battery-leas-5517.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5517. Gov&#x27;t scrambles to boost EV industry with tax credits, battery leasing</a></li><li style="margin-bottom:5px;"><a href="south-korea-unveils-measures-to-boost-ev-competitiveness-5516.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5516. South Korea unveils measures to boost EV competitiveness</a></li><li style="margin-bottom:5px;"><a href="autonomous-buses-will-run-through-shunan-citys-town-center-again--5515.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5515. &quot;Autonomous Buses&quot; Will Run Through Shunan City&#x27;s Town Center Again This Fiscal Year!</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
