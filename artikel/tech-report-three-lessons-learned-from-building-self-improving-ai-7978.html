@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Finance</title>
+    <meta name="description" content="Mitul Tiwari is co-founder and CTO of Numos AI, which builds AI agents for finance teams. An engineer or coding agent edits a prompt or skill file, tests a">
+    <meta name="keywords" content="tech, three, lessons, learned, building, self">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-three-lessons-learned-from-building-self-improving-ai-7978.html">
+    <meta property="og:title" content="Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Finance">
+    <meta property="og:description" content="Mitul Tiwari is co-founder and CTO of Numos AI, which builds AI agents for finance teams. An engineer or coding agent edits a prompt or skill file, tests a">
+    <meta property="og:image" content="https://imageio.forbes.com/specials-images/imageserve/67cf191211d0ca17ea4c0ecd/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-three-lessons-learned-from-building-self-improving-ai-7978.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Finance", "image": ["https://imageio.forbes.com/specials-images/imageserve/67cf191211d0ca17ea4c0ecd/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds"], "datePublished": "2026-12-01T21:00:00", "dateModified": "2026-12-06T09:27:29.915897", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-three-lessons-learned-from-building-self-improving-ai-7978.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua30hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Finance", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-three-lessons-learned-from-building-self-improving-ai-7978.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Fin?", "acceptedAnswer": {"@type": "Answer", "text": "Mitul Tiwari is co-founder and CTO of Numos AI, which builds AI agents for finance teams."}}, {"@type": "Question", "name": "What are the key details about Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Fin?", "acceptedAnswer": {"@type": "Answer", "text": "An engineer or coding agent edits a prompt or skill file, tests a few examples and ships the change if the output looks better. That’s still how many AI agent prompts and skills are developed, with no baseline, score or record of what changed."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-01T21:00:00">
+    <meta property="article:modified_time" content="2026-12-06T09:27:29.915897">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Finance">
+    <meta name="twitter:description" content="Mitul Tiwari is co-founder and CTO of Numos AI, which builds AI agents for finance teams. An engineer or coding agent edits a prompt or skill file, tests a">
+    <meta name="twitter:image" content="https://imageio.forbes.com/specials-images/imageserve/67cf191211d0ca17ea4c0ecd/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Finance</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 01 Dec 2026 &bull; ⏱️ 5 min read (1063 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Finance%20https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-three-lessons-learned-from-building-self-improving-ai-7978.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Finance&url=https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-three-lessons-learned-from-building-self-improving-ai-7978.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Mitul Tiwari is co-founder and CTO of Numos AI, which builds AI agents for finance teams.</li><li style='margin-bottom:6px;'>An engineer or coding agent edits a prompt or skill file, tests a few examples and ships the change if the output looks better.</li><li style='margin-bottom:6px;'>Recent findings suggest that in finance, that carries real consequences.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-7978"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-7978"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-7978"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Three Lessons Learned From Building Self-Improving AI Agents In Finance" loading="lazy" src="https://imageio.forbes.com/specials-images/imageserve/67cf191211d0ca17ea4c0ecd/0x0.jpg?format=jpg&amp;height=900&amp;width=1600&amp;fit=bounds" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-7978">Mitul Tiwari is co-founder and CTO of Numos AI, which builds AI agents for finance teams.</p>
+<p>An engineer or coding agent edits a prompt or skill file, tests a few examples and ships the change if the output looks better. That’s still how many AI agent prompts and skills are developed, with no baseline, score or record of what changed.</p>
+<p>Recent findings suggest that in finance, that carries real consequences. A faulty journal entry doesn’t fail a build; it posts to the general ledger and may not surface until an audit months later. When an agent’s behavior changes, teams need to know what improved, what regressed and what evidence supports the change. “It looks better” isn’t an answer a controller can give an auditor.​.</p>
+<p>It has been revealed that agent behavior can now be optimized rather than manually rewritten. Anthropic’s research on recursive self-improvement explores how AI can take on increasingly complex engineering and research tasks, including evaluating and improving its own work. But in a finance stack, the central challenge remains defining what a correct outcome looks like. Much of the work beneath that, we’ve been automating.​.</p>
+<p>The traditional approach to writing agent instructions has four structural problems:​.</p>
+<p>In a recent development, forty prompts across six domains may contain instructions added by different people over time. Without a record of why each instruction exists, teams have little basis for deciding what can safely be removed or changed.​.</p>
+<p>Revisions are judged against someone’s recollection of how the previous version performed rather than against a consistent baseline or evaluation criteria.​.</p>
+<p>When instructions and decision logic are scattered across services, prompt fragments and conditionals, there is no single, accessible object an optimizer can evaluate and improve. You cannot systematically train what you cannot clearly identify.​.</p>
+<p>Recent findings suggest that each agent run produces information about what the agent did, which tools it used and where it went wrong. But simply logging that activity doesn’t make it useful for improvement. Without structured evaluation and actionable feedback, teams lose the opportunity to learn from those failures.​.</p>
+<p>The bottom line: No change made this way is systematic or defensible to the controller who signs the close.</p>
+<p>Industry observers note that two developments have made agent behavior easier to optimize. First, text optimizers have improved. GEPA demonstrated that text-based optimization can outperform reinforcement learning baselines with far fewer rollouts, without changing model weights.​.</p>
+<p>Second, agent logic has become more self-contained. Instead of being scattered across code, behavior can now be defined in skill documents that capture entire workflows. SkillOpt treats these documents as trainable components while keeping the underlying model frozen.​.</p>
+<p id="sec-mid-7978">Here are three lessons I learned from running this in production:​.</p>
+<p>Every agent run should produce a trace, or trajectory: a structured record of its inputs, intermediate steps, tool calls and actions. This serves both optimization and oversight. An optimizer can use the trace to diagnose failures and identify potential improvements, while a controller can review it to understand why an accrual landed at $40,000 without involving engineering.​.</p>
+<p>The quality of the scorer matters just as much. A binary pass-or-fail metric highlights whether an outcome met a requirement but offers little insight into why it failed. For example, our invoice scorer returns the predicted service dates alongside the expected dates and explains any discrepancy. That diagnostic feedback gives the optimizer more useful information for improving its next attempt.​.</p>
+<p>Without consistent traces and meaningful evaluation feedback, teams cannot reliably compare revisions or understand regressions. The audit trail isn’t separate from the improvement process; it’s what makes that process measurable and reviewable.​.</p>
+<p>It has been revealed that to test whether an optimizer could identify mistakes independently, we deliberately introduced one into an invoice task. The starting instruction contained a common human error: treating the invoice glitch date as the service period. Using only the scorer’s feedback, the optimizer corrected the target dates and derived an additional rule for billing-schedule tables. That rule was more valuable than the score improvement itself: The optimizer uncovered knowledge present in the examples but missing from the instructions.​.</p>
+<p>According to recent reports, start each task with a deliberately weak prompt to give the optimizer room to improve. Then evaluate every run at the individual-example level, not just by its average score. An overall improvement can conceal regressions in specific cases. Keep tasks and evaluation metrics separate, too, so improvements in one area don’t obscure declining performance in another.​.</p>
+<p>In a recent development, our first skill-optimization run targeted an agent’s accounts-payable reply guidelines, evaluated against 64 held-out examples. The first edit addressed six failing cases and improved the score by 36%. The next two edits expanded the document by 50% but lowered performance. The evaluation gate rejected the revision and stopped the run. In other words, a seemingly reasonable change made the agent worse, but the evaluation caught it before it shipped.​.</p>
+<p>In a recent development, this illustrates why safeguards must remain outside the optimizer’s control. The model can decide how to perform a task, but a deterministic layer must define what actions it can take. An agent that drafts a journal entry should not be responsible for approving it, and every action must pass independent verification before reaching a system of record.​.</p>
+<p>Optimize a prompt, and you improve an instruction. Optimize a skill, and you improve a workflow. Optimize the harness and the system can begin improving its own processes. Each level depends on the same foundation: agent traces, reliable evaluation sets and scorers that explain their results.​.</p>
+<p>Industry observers note that anthropic’s research highlights the importance of human judgment in directing increasingly autonomous research. In finance, that judgment takes a more concrete form: grader authorship, or defining what correct means when the evidence is scattered across an ERP, a bank statement and a message from the close lead. Humans establish the criteria; the optimizer helps agents meet them. Anyone can access the same frontier models. What they cannot replicate is your organization’s ability to verify the results.​.</p>
+<p>If your agents could rewrite themselves tonight using nothing but today’s traces, the limiting factor wouldn’t be the optimizer, model or compute. It would be the quality of your definition of “correct”—and whether it’s precise enough for an optimizer to improve against.​​​.</p>
+<p id="sec-end-7978">Recent findings suggest that forbes Technology Council is an invitation-only community for world-class CIOs, CTOs and technology executives. Do I qualify?</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="three-lessons-learned-from-building-self-improving-ai-agents-in-f-5588.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Three Lessons Learned From Building Self-Improving AI Agents In Finance</a></li><li><a href="tech-report-ai-marketing-startups-are-building-for-brands-that-ne-7361.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: AI Marketing Startups Are Building for Brands That Need to Talk to Agents</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b152a81ffde448d93cb6356149283c2&amp;url=https%3a%2f%2fwww.forbes.com%2fcouncils%2fforbestechcouncil%2f2026%2f12%2f02%2fthree-lessons-learned-from-building-self-improving-ai-agents-in-finance%2f&amp;c=14660821537378104839&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="5-enduring-lessons-warren-buffett-taught-corporate-finance-7979.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #7979. 5 Enduring Lessons Warren Buffett Taught Corporate Fina</a></div>
+        <div><a href="latest-update-community-college-ai-strategy-needs-owners-not-just-7977.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #7977. Latest Update: Community college AI strategy needs owne &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="three-lessons-learned-from-building-self-improving-ai-agents-in-f-5588.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5588. Three Lessons Learned From Building Self-Improving AI Agents In Finance
+        </a>
+        
+        <a href="tech-report-esker-unveils-natural-language-customization-for-fina-7973.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7973. Tech Report: Esker Unveils Natural-Language Customization for Finance AI Agents
+        </a>
+        
+        <a href="esker-introduces-synergy-agent-studio-to-adapt-ai-agents-to-each--7967.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7967. Esker Introduces Synergy Agent Studio to Adapt AI Agents to Each Tech giant’s Finance Operations
+        </a>
+        
+        <a href="tech-report-ai-marketing-startups-are-building-for-brands-that-ne-7361.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7361. Tech Report: AI Marketing Startups Are Building for Brands That Need to Talk to Agents
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-how-food-trends-could-shape-the-future-of-plant-breeding-8314.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8314. Breaking: How Food Trends Could Shape the Future of Plant Breeding</a></li><li style="margin-bottom:5px;"><a href="could-falling-birth-rates-spell-doom-for-baby-food-8313.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8313. Could falling birth rates spell doom for baby food?</a></li><li style="margin-bottom:5px;"><a href="global-commercial-aircraft-market-report-trends-competitive-analy-8312.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8312. Global Commercial Aircraft Market Report: Trends, Competitive Analysis, and Forecast 2026-2035 | Fleet Modernization and APAC Demand Drive 5.5% CAGR Toward $293 Billion</a></li><li style="margin-bottom:5px;"><a href="tech-report-seven-global-travel-and-meetings-trends-for-2027-bein-8311.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8311. Tech Report: Seven Global Travel and Meetings Trends for 2027: Being Human Is Becoming a Premium Experience</a></li><li style="margin-bottom:5px;"><a href="latest-update-assessment-of-the-self-storage-market-2026-2031-urb-8310.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8310. Latest Update: Assessment of the Self Storage Market 2026-2031 | Urbanization and Shrinking Living Spaces Drive Market Growth</a></li><li style="margin-bottom:5px;"><a href="what-is-space-insurance-market-mechanics-driven-by-once-in-a-few--8309.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8309. What Is Space Insurance? Market Mechanics Driven by Once-in-a-Few-Years Major Losses | The Future of the Space Business and Investment (16) [2026 Latest]</a></li><li style="margin-bottom:5px;"><a href="sciencesoft-releases-q3-2026-insurance-ai-trend-watch-report-8308.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8308. ScienceSoft Releases Q3 2026 Insurance AI Trend Watch Report</a></li><li style="margin-bottom:5px;"><a href="breaking-science-and-medicine-group-becomes-smg-uniting-market-in-8307.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8307. Breaking: Science and Medicine Group Becomes SMG, Uniting Market Intelligence and Healthcare Media Under One Brand</a></li><li style="margin-bottom:5px;"><a href="industry-news-global-nursing-education-market-size-competitive-la-8306.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8306. Industry News: Global Nursing Education Market Size, Competitive Landscape and Forecast to 2033 | AI and Hybrid Learning Drive 7.2% CAGR Toward $49 Billion</a></li><li style="margin-bottom:5px;"><a href="global-cosmeceutical-market-report-2027-to-2035-size-trends-forec-8305.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8305. Global Cosmeceutical Market Report 2027 to 2035: Size, Trends, Forecast, and Competitive Analysis | Science-Based Skincare and E-Commerce Drive Growth to $102.7 Billion</a></li><li style="margin-bottom:5px;"><a href="brazil-exchange-joins-carbon-market-planning-8304.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8304. Brazil Exchange Joins Carbon Market Planning</a></li><li style="margin-bottom:5px;"><a href="why-the-eu-fuel-carbon-market-faces-a-delay-fight-8303.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8303. Why the EU Fuel Carbon Market Faces a Delay Fight</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
