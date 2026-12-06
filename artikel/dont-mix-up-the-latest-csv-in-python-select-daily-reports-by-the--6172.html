@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don't mix up the latest CSV in Python. Select daily reports by the date in the filename</title>
+    <meta name="description" content="When I re-downloaded yesterday's daily report, this morning's aggregation reverted to yesterday's data. This kind of reversal happens when you select CSVs ">
+    <meta name="keywords" content="python, select, daily, reports, date, filename">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/dont-mix-up-the-latest-csv-in-python-select-daily-reports-by-the--6172.html">
+    <meta property="og:title" content="Don't mix up the latest CSV in Python. Select daily reports by the date in the filename">
+    <meta property="og:description" content="When I re-downloaded yesterday's daily report, this morning's aggregation reverted to yesterday's data. This kind of reversal happens when you select CSVs ">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/344520800/rectangle_large_type_2_28e110025982909c4c4b1e560b3810ea.png?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/dont-mix-up-the-latest-csv-in-python-select-daily-reports-by-the--6172.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Don't mix up the latest CSV in Python. Select daily reports by the date in the filename", "image": ["https://assets.st-note.com/production/uploads/images/344520800/rectangle_large_type_2_28e110025982909c4c4b1e560b3810ea.png?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-03T19:04:00", "dateModified": "2026-12-05T22:22:28.953633", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/dont-mix-up-the-latest-csv-in-python-select-daily-reports-by-the--6172.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua30hari/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Don't mix up the latest CSV in Python. Select daily reports by the date in the filename", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/dont-mix-up-the-latest-csv-in-python-select-daily-reports-by-the--6172.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Don't mix up the latest CSV in Python. Select daily reports by the date in the f?", "acceptedAnswer": {"@type": "Answer", "text": "When I re-downloaded yesterday's daily report, this morning's aggregation reverted to yesterday's data. This kind of reversal happens when you select CSVs based on file modification time. If the aggregation target date is included in the daily report filename, you can use that value to select your i"}}, {"@type": "Question", "name": "What are the key details about Don't mix up the latest CSV in Python. Select daily reports by the date in the f?", "acceptedAnswer": {"@type": "Answer", "text": "st_mtime is the last modification time of the file content. In the example below, the November 30th report is updated later and placed alongside the December 1st report. Since the criteria for selecting a daily report is the aggregation target date, the desired result is the December 1st report. We "}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-03T19:04:00">
+    <meta property="article:modified_time" content="2026-12-05T22:22:28.953633">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Don't mix up the latest CSV in Python. Select daily reports by the date in the filename">
+    <meta name="twitter:description" content="When I re-downloaded yesterday's daily report, this morning's aggregation reverted to yesterday's data. This kind of reversal happens when you select CSVs ">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/344520800/rectangle_large_type_2_28e110025982909c4c4b1e560b3810ea.png?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Don't mix up the latest CSV in Python. Select daily reports by the date in the filename</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 03 Dec 2026 &bull; ⏱️ 2 min read (356 words, 📖 Standard, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Don't mix up the latest CSV in Python. Select daily reports by the date in the filename%20https://railfansday.github.io/artikelsemua30hari/artikel/dont-mix-up-the-latest-csv-in-python-select-daily-reports-by-the--6172.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Don't mix up the latest CSV in Python. Select daily reports by the date in the filename&url=https://railfansday.github.io/artikelsemua30hari/artikel/dont-mix-up-the-latest-csv-in-python-select-daily-reports-by-the--6172.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>When I re-downloaded yesterday's daily report, this morning's aggregation reverted to yesterday's data.</li><li style='margin-bottom:6px;'>st_mtime is the last modification time of the file content.</li><li style='margin-bottom:6px;'>In a recent development, only regular files that match report_YYYY-MM-DD.csv exactly are considered candidates.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6172"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6172"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6172"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Don't mix up the latest CSV in Python. Select daily reports by the date in the filename" loading="lazy" src="https://assets.st-note.com/production/uploads/images/344520800/rectangle_large_type_2_28e110025982909c4c4b1e560b3810ea.png?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6172">When I re-downloaded yesterday's daily report, this morning's aggregation reverted to yesterday's data. This kind of reversal happens when you select CSVs based on file modification time. If the aggregation target date is included in the daily report filename, you can use that value to select your input.</p>
+<p>st_mtime is the last modification time of the file content. In the example below, the November 30th report is updated later and placed alongside the December 1st report. Since the criteria for selecting a daily report is the aggregation target date, the desired result is the December 1st report. We do not rely on the order returned by Path.iterdir(), but instead explicitly extract and compare the date from the filename.</p>
+<p>In a recent development, only regular files that match report_YYYY-MM-DD.csv exactly are considered candidates. report_2026-02-30.csv satisfies the visual format, so it can only be detected once converted to a date type. In this example, the script displays the filename and stops immediately. Irrelevant names and folders are excluded from the candidates.</p>
+<p id="sec-mid-6172">Sources indicate that save the following as latest_report.py and run python latest_report.py. The demo is self-contained within a dedicated temporary directory.</p>
+<p>The expected result is that the first line, mtime:, shows report_2026-11-30.csv, and the second line, report date:, shows report_2026-12-01.csv. I tested this on Windows with Python 3.10.9 and 3.13.5, confirming the reversal of enhancement order, the exclusion of irrelevant names, errors for non-existent dates, and errors for no candidates found.</p>
+<p>First, check the rules of the daily report provider to see if the aggregation target date is included in the filename. If the file is missing, it's a FileNotFoundError; if it follows the specified format but the date is invalid, it's a ValueError. Stopping the process with a reason for either case prevents the silent re-aggregation of old daily reports. In operations where there are multiple revised versions for the same date, define a rule for version numbers before adding them to the selection criteria. Handle download completion verification and CSV column validation as separate processes from date selection.</p>
+<p id="sec-end-6172">Specifications confirmed on December 4, 2026.Python's Path.iterdir · date.fromisoformat · File modification time.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="python-316-takes-shape-with-performance-security-and-language-imp-6180.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Python 3.16 Takes Shape With Performance, Security, and Language Improvements</a></li><li><a href="industry-news-a-complete-python-beginners-journey-toward-certific-6179.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: A Complete Python Beginner&#x27;s Journey Toward Certification — A Study Record Started with Grok —</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b148ea41e2e4e8b8f28c486b293528b&amp;url=https%3a%2f%2fnote.com%2fquiet_tulip6960%2fn%2fndb9101f3358d%3fhl%3den&amp;c=17203078004330864980&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-amazon-ergo-vs-chatgpt-for-coding-how-they-fix-the--6173.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #6173. Latest Update: Amazon Ergo vs ChatGPT for Coding: How T</a></div>
+        <div><a href="ciq-challenges-the-traditional-enterprise-linux-sales-model-6171.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #6171. CIQ Challenges the Traditional Enterprise Linux Sales M &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-ai-market-forecast-will-the-gbpjpy-daily-candlestic-6996.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6996. Industry News: [AI Market Forecast] Will the GBP/JPY Daily Candlestick Be Bullish or Bearish? | December 1, 2026
+        </a>
+        
+        <a href="electric-vehicle-charging-infrastructure-market-usd-39095-billion-6842.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6842. Electric Vehicle Charging Infrastructure Market: USD 390.95 Billion Opportunity by 2034 as High-Power Charging Reshapes Global Mobility, reports Maximize Market Research
+        </a>
+        
+        <a href="case-studies-4-examples-including-fresh-product-introduces-how-to-6832.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6832. [Case Studies] 4 Examples Including Fresh Product Introduces | How to Select Guests and Their Stage Appearances
+        </a>
+        
+        <a href="cardano-proposes-post-quantum-migration-initiative-no-date-set-6713.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6713. Cardano proposes post-quantum migration initiative, no date set
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="best-ai-tools-for-creating-professional-videos-without-editing-sk-7051.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7051. Best AI Tools for Creating Professional Videos Without Editing Skills</a></li><li style="margin-bottom:5px;"><a href="justeeai-becomes-the-first-commercial-product-to-run-on-serenedb--7050.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7050. Justee.ai Becomes the First Commercial Product to Run on SereneDB, Bringing In-Depth Contract Review to Small and Mid-Size Businesses</a></li><li style="margin-bottom:5px;"><a href="latest-update-latest-report-reveals-about-half-of-small-business--7049.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7049. Latest Update: Latest Report Reveals About Half of Small Business AI Tasks Are Now Autonomous, Highlighting Both Opportunity and Risks for Managed Service Providers</a></li><li style="margin-bottom:5px;"><a href="tech-report-manufacturing-data-quality-why-ai-analysis-misses-the-7048.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7048. Tech Report: [Manufacturing Data Quality] Why AI Analysis Misses the Mark Even When Excel Is Flawless | &quot;Number Definitions&quot; That Determine Defect Rates: 3 Pitfalls and 4 Steps ...</a></li><li style="margin-bottom:5px;"><a href="nvidia-vs-anthropic-why-a-5-star-analyst-sees-60-upside-in-one-ai-7047.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7047. Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other</a></li><li style="margin-bottom:5px;"><a href="what-tcpa-rules-mean-for-ai-voice-calling-in-2026-7046.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7046. What TCPA Rules Mean for AI Voice Calling in 2026</a></li><li style="margin-bottom:5px;"><a href="small-business-ai-ad-use-surges-but-coverage-and-compliance-lag-b-7045.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7045. Small business AI ad use surges, but coverage and compliance lag behind, report finds</a></li><li style="margin-bottom:5px;"><a href="industry-news-netairus-technologies-introduces-panatem-s-a-physic-7044.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7044. Industry News: NetAirus Technologies Introduces Panatem-S™ a Physical AI World-Model for both Enterprise and Consumer Applications</a></li><li style="margin-bottom:5px;"><a href="scientists-are-building-an-ai-that-could-simulate-the-physical-wo-7043.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7043. Scientists are building an AI that could simulate the physical world</a></li><li style="margin-bottom:5px;"><a href="manpowergroup-brings-human-first-innovation-to-adopt-ai-2026-7042.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7042. ManpowerGroup Brings Human-First Innovation to Adopt AI 2026</a></li><li style="margin-bottom:5px;"><a href="british-spy-chief-warns-of-ais-catastrophic-risks-and-widespread--7041.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7041. British spy chief warns of AI’s ‘catastrophic risks’ and widespread cyber disruption ahead</a></li><li style="margin-bottom:5px;"><a href="industry-news-what-would-world-leading-ai-leadership-look-like-in-7040.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7040. Industry News: What Would World-Leading AI Leadership Look Like In 2027</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
