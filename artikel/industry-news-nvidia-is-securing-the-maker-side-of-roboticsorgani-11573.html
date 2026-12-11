@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, Isaac Sim, GR00T, and Cosmos from a Field Perspective</title>
+    <meta name="description" content="There isn't a day that goes by without seeing the name &quot;NVIDIA&quot; in robotics news. However, what NVIDIA is selling is not the robot itself. It is a complete">
+    <meta name="keywords" content="industry, nvidia, securing, maker, side, robotics">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-nvidia-is-securing-the-maker-side-of-roboticsorgani-11573.html">
+    <meta property="og:title" content="Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, Isaac Sim, GR00T, and Cosmos from a Field Perspective">
+    <meta property="og:description" content="There isn't a day that goes by without seeing the name &quot;NVIDIA&quot; in robotics news. However, what NVIDIA is selling is not the robot itself. It is a complete">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/346090807/rectangle_large_type_2_fdc183b08e431bd35d9da20f50e967d8.jpeg?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-nvidia-is-securing-the-maker-side-of-roboticsorgani-11573.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, Isaac Sim, GR00T, and Cosmos f", "image": ["https://assets.st-note.com/production/uploads/images/346090807/rectangle_large_type_2_fdc183b08e431bd35d9da20f50e967d8.jpeg?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-04T22:15:00", "dateModified": "2026-12-11T11:31:07.651113", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-nvidia-is-securing-the-maker-side-of-roboticsorgani-11573.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "Hardware & Chips", "item": "https://railfansday.github.io/artikelsemua30hari/category-hardware-chips.html"}, {"@type": "ListItem", "position": 3, "name": "Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, Isaac Sim, GR00T, and Cosmos f", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-nvidia-is-securing-the-maker-side-of-roboticsorgani-11573.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, ?", "acceptedAnswer": {"@type": "Answer", "text": "There isn't a day that goes by without seeing the name \"NVIDIA\" in robotics news. However, what NVIDIA is selling is not the robot itself. It is a complete set of \"environments for training\" robots. This time, I will organize that software suite—CUDA, Isaac Sim, GR00T, and Cosmos—starting from the b"}}, {"@type": "Question", "name": "What are the key details about Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, ?", "acceptedAnswer": {"@type": "Answer", "text": "To start with the timing, in November 2026, NVIDIA announced a newly introduced version of its robot foundation model, \"GR00T 2\" (at the international conference on robot learning, CoRL). I will touch on this in the latter half of this article."}}]}</script>
+    <meta property="article:section" content="Hardware &amp; Chips">
+    <meta property="article:published_time" content="2026-12-04T22:15:00">
+    <meta property="article:modified_time" content="2026-12-11T11:31:07.651113">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, Isaac Sim, GR00T, and Cosmos from a Field Perspective">
+    <meta name="twitter:description" content="There isn't a day that goes by without seeing the name &quot;NVIDIA&quot; in robotics news. However, what NVIDIA is selling is not the robot itself. It is a complete">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/346090807/rectangle_large_type_2_fdc183b08e431bd35d9da20f50e967d8.jpeg?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-hardware-chips.html" class="cat-badge">Hardware & Chips</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, Isaac Sim, GR00T, and Cosmos from a Field Perspective</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 04 Dec 2026 &bull; ⏱️ 14 min read (2855 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, Isaac Sim, GR00T, and Cosmos from a Field Perspective%20https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-nvidia-is-securing-the-maker-side-of-roboticsorgani-11573.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, Isaac Sim, GR00T, and Cosmos from a Field Perspective&url=https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-nvidia-is-securing-the-maker-side-of-roboticsorgani-11573.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>There isn't a day that goes by without seeing the name "NVIDIA" in robotics news.</li><li style='margin-bottom:6px;'>To start with the timing, in November 2026, NVIDIA announced a newly introduced version of its robot foundation model, "GR00T 2" (at the international conference on robot learning, CoRL).</li><li style='margin-bottom:6px;'>First, I will lay out the overall picture using the same axes.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-11573"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-11573"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-11573"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Industry News: NVIDIA is Securing the 'Maker' Side of Robotics—Organizing CUDA, Isaac Sim, GR00T, and Cosmos from a Field Perspective" loading="lazy" src="https://assets.st-note.com/production/uploads/images/346090807/rectangle_large_type_2_fdc183b08e431bd35d9da20f50e967d8.jpeg?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-11573">There isn't a day that goes by without seeing the name "NVIDIA" in robotics news. However, what NVIDIA is selling is not the robot itself. It is a complete set of "environments for training" robots. This time, I will organize that software suite—CUDA, Isaac Sim, GR00T, and Cosmos—starting from the bottom layer.</p>
+<p>To start with the timing, in November 2026, NVIDIA announced a newly introduced version of its robot foundation model, "GR00T 2" (at the international conference on robot learning, CoRL). I will touch on this in the latter half of this article.</p>
+<p>First, I will lay out the overall picture using the same axes.</p>
+<p>Layer: CUDA = Foundation of computation / Isaac Sim &amp; Isaac Lab = Practice field (simulation) / Cosmos = Understanding and predicting the world / GR00T = Generation of actions.</p>
+<p>Input: CUDA = Program computational processing / Isaac Sim &amp; Isaac Lab = 3D models, robot design data / Cosmos = Real-world video and simulation footage / GR00T = Images + verbal instructions.</p>
+<p>Output: CUDA = High-speed computation on GPU / Isaac Sim &amp; Isaac Lab = Training data, a place for trial and error / Cosmos = Future footage, training footage with changed conditions / GR00T = Robot actions.</p>
+<p>Role: CUDA = The foundation that runs all computations / Isaac Sim &amp; Isaac Lab = Letting them practice instead of in reality / Cosmos = Predicting and generating how the world will turn out / GR00T = Actually moving the body.</p>
+<p>Recent findings suggest that if you only hear the names, they all sound like the same kind of software, but their forms are completely different. Grasping this point makes the whole picture suddenly much easier to understand.</p>
+<p>Recent findings suggest that ・CUDA: A "development foundation" without a screen. It is a collection of libraries and tools that developers call from within their programs, and it runs computations inside PCs or servers equipped with GPUs.</p>
+<p>・Isaac Sim: A "simulation application" with a screen. It is used to assemble and operate virtual factories or robots inside a PC screen; no physical robots appear here.</p>
+<p>・Isaac Lab: A "framework for learning" used on top of Isaac Sim. Rather than a screen, it is a complete set of tools for writing code and running training.</p>
+<p>・Cosmos: A group of "trained models." Its main workplace is not the robot itself, but the GPU server side that generates training footage.</p>
+<p>・GR00T: A "foundation model" that has been trained, plus a complete set of mechanisms for adjusting (fine-tuning) it for your own robot and operating it. When it actually runs, it operates as "inference" on the robot's onboard computer.</p>
+<p>Sources indicate that and, I will correct a common misunderstanding first. It is not the case that "if you connect a LAN cable to a robot, it will work as-is with Isaac Sim or GR00T.".</p>
+<p>Industry observers note that what is inside Isaac Sim is merely a virtual robot inside a PC. To operate a physical robot, you separately need steps like the following: (1) Running the trained model as inference on a computer mounted on the robot (such as Jetson Thor). (2) Having a mechanism (middleware like ROS or the manufacturer's control program) in between to bridge the input from cameras and sensors with commands to the motors. (3) Because the body structure (number and placement of joints) differs for each robot, additional training or adjustments tailored to that specific machine are required.</p>
+<p>Roughly speaking, "learning" happens on the PC or cloud side, "inference (the brain when actually moving)" happens on the robot side, and there is a bridging process between the two. I think the following detailed discussion will be easier to read if you grasp it as this three-part set.</p>
+<p>According to recent reports, the bottom-most layer is CUDA. It is the foundation software for using GPU parallel computing from programs, and AI training computations run on this almost without exception. Think of CUDA itself as a "library layer" that has no screen and is called by developers from within their programs.</p>
+<p>It has been revealed that robot learning is no exception. Whether running simulations in thousands of parallel threads or training foundation models, CUDA-compatible GPUs are a prerequisite. In other words, every company's robot AI is built on top of NVIDIA's foundation during the learning phase. Controlling this 'standard for learning environments' is the source of NVIDIA's strength. It is notable that not just the hardware (GPU) but the software methodology itself has become the standard, which also connects to the bonus section (ZLUDA) in the second half.</p>
+<p>It has been revealed that the next layer is simulation. Isaac Sim is a simulator that allows robots to move within a virtual space that reproduces physical laws; it is an application with a visual interface built on top of the 3D foundation called Omniverse. Developers assemble factories and robots on their PC screens and have them practice while changing conditions. Isaac Lab is a framework for running reinforcement learning and the like on top of that, allowing thousands of robots to run in parallel for trial and error.</p>
+<p>Sources indicate that why is simulation notable? Because learning on real machines is slow, dangerous, and expensive. While one real robot fails once, it can fail thousands of times in a simulation.</p>
+<p>The mechanism I have long considered key—'a system that takes a single piece of raw data and increases it by adding disturbances in simulation'—for example, a system that automatically mass-produces conditions by slightly changing lighting brightness, object positions, friction, and backgrounds (domain randomization)—is precisely the work of this layer. If you cannot win in volume against human-wave tactics like those in China when collecting real data, you expand one piece of real data into hundreds of variations to gain learning volume. The implementation foundation for this concept is Isaac Sim/Lab.</p>
+<p>Of course, there are weaknesses. There is a gap between simulation and reality (sim-to-real gap), and even if it moves perfectly in virtual space, it may fail on a real machine. The competition for precision in physics engines to close this gap (NVIDIA is also advancing a physics engine called Newton) is the main battlefield for this layer.</p>
+<p>In a recent development, GR00T is a foundation model for robots, including humanoids, that generates robot actions from image and text instructions. In terms of my previous article (Introduction to AI Mechanisms), it is a VLA. Since it is a 'trained model' rather than an app, when running it, it operates as inference on the robot's computer (such as Jetson Thor), and the robot's control program receives the output (such as target joint values) to move the motors.</p>
+<p>The first-generation GR00T N1 (2025) was trained using a 'data pyramid' that combined real robot data (top layer), synthetic simulation data (middle layer), and human video data (foundation). It is designed to compensate for the lack of real data with the lower layers.</p>
+<p>According to recent reports, and in GR00T 2, revealed in November 2026, the ratio of this 'human video' has increased significantly. According to NVIDIA's research page, approximately 400,000 hours of human motion video, 10,000 hours of data operating handheld grippers, and 23,500 hours of robot teleoperation data were used for pre-training. The notable published figure is that 'it has become possible to complete newly introduced tasks with an average success rate of 71% with one human demo, and 95% with five demos' (all figures are NVIDIA's published values; third-party verification is yet to come), and the small number of demos is a selling point. It is a form of NVIDIA itself implementing on a large scale the direction I have cited as one of the countermeasures: 'inferring robot movements from videos of human movements'.</p>
+<p>According to recent reports, technically, GR00T 2 is designed as a 'world action model' that uses the Cosmos model, which I will explain next, as its foundation to perform 'prediction of future video' and 'generation of actions' in an integrated manner. This relates to the discussion of layers, so I will organize it in the next section.</p>
+<p id="sec-mid-11573">In a recent development, another point that cannot be left out when talking about GR00T is the 'standard machine for data collection.' In June 2026, at GTC Taipei, NVIDIA announced an open reference robot called the 'Isaac GR00T Reference Humanoid Robot.' The main body is Unitree's H2 Plus (31 degrees of freedom for the whole body), the computer is Jetson Thor, and the hands are Sharpa's 'Sharpa Wave'—a 5-finger hand with tactile sensors on the fingertips, configured with 22 degrees of freedom per hand, for a total of 75 degrees of freedom for both hands and the whole body. The design is such that the entire development process, from Isaac Teleop for data collection to simulation, model evaluation, and deployment to real machines, revolves around this single unit. NVIDIA's own research department uses this machine as an internal reference system, and research institutions such as Stanford and ETH Zurich have decided to adopt it. For the training data of GR00T 2, teleoperation data from robots equipped with 5-finger hands from Sharpa and Wuji was also used.</p>
+<p>I see NVIDIA's 'data standardization' strategy here. The quality of data is largely determined by the machine and sensor configuration used to collect it. Therefore, if you define a 'standard body and standard hand' at an early stage and make the methodology of collecting data in that format a standard, you create a platform where high-quality data can be gathered from laboratories around the world. I have considered the commonization of data formats to be an 'asset that remains even if the machine is changed,' but NVIDIA is going further and coming to create standards from the hardware side that collects the data.</p>
+<p>However, reservations are also necessary. Even if it is a reference machine, it is built on a specific combination of hardware: the Unitree body and the Sharpa hand. No matter how much data is commonized, hardware-dependent parts such as the number of joints and the structure of the hands remain. Getting on this standard means getting on NVIDIA's platform in exchange for high-quality data. I think it is necessary to look at both sides of this.</p>
+<p>Cosmos is a model with a different role than GR00T. It does not output robot actions, but is a 'world model' that learns from a massive amount of real-world video to predict and generate 'what will happen next in the world' as video. Unlike GR00T, it is not a model to be loaded onto a robot, but its main job is to run on the GPU servers that generate training data. Representative lineages include Predict, which predicts future video; Transfer, which converts simulation video into a live-action style; and Reason, which performs physical reasoning from video.</p>
+<p>It has been revealed that the main use is for the generation and augmentation of training data. It mass-produces video of scenes that are difficult or dangerous to shoot in reality, such as at night, in bad weather, or in crowded workplaces, while changing conditions. It is also intended to be used to convert Isaac Sim simulation video to 'look like live-action' to bridge the sim-to-real gap.</p>
+<p>Let me draw a clear line here. Cosmos becomes smarter, that alone will not make a robot move a single millimeter. Cosmos is in the 'understanding and prediction' layer, and GR00T is in the 'action generation' layer; they are different things. However, with the emergence of designs like GR00T 2 that use a world model as the foundation for an action generation model, the distance between the two is closing. 'Different layers, but used in combination' is the current state.</p>
+<p>Up to this point, it has been a story about software, but there is one more essential piece. The computer on the robot side (edge AI).</p>
+<p>The specs for the latest 'Jetson Thor' (the top-tier T5000 module) are 2,070 TFLOPS (FP4) of AI compute performance, 128GB of memory, and a power consumption of 40–130W, with the module size being approximately 100×87mm—palm-sized. Compared to the previous generation Jetson AGX Orin (275 TOPS, max 64GB memory, 15–60W), the compute performance is about 7.5 times higher according to NVIDIA's published figures (a simple comparison is not possible due to different precision conditions, but it is a fact that the order of magnitude has changed). The brain of the aforementioned reference robot (GR00T Reference Humanoid Robot) is also this Jetson Thor.</p>
+<p>If we organize the division of roles, it looks like this. Learning is on the data center side—on top of CUDA, Isaac Sim and Cosmos mass-produce data, and large-scale GPUs train models like GR00T. Inference is on the robot side—the trained model is loaded onto the Jetson Thor and run in real-time inside the robot. The software suite and edge GPUs are the two wheels of this division of labor.</p>
+<p>Finally, I will talk about the near future. This is my perspective.</p>
+<p>It has been revealed that models are only getting larger. If we move to VTLA, which includes tactile sensing in VLA, the types of input and the amount of data will increase, and the required computation will grow even further. On the other hand, the computers that can be mounted on robots have limits on power, size, and heat generation. I think it is quite possible that we will enter an era where even Jetson Thor-class hardware is 'nowhere near enough'.</p>
+<p>When that happens, I believe the realistic solution will be the 'splitting' of inference. Place one (or several) large edge servers inside the factory, and have them handle the heavy inference—the 'slow thinking' parts like scene understanding and task planning. Equip the robot side with a certain level of AI to handle reflexive control and safety-related processing immediately on-site. In this form, the robot moves autonomously under high-level inference while both sides interact. The two-layer structure of 'slow thinking parts (System 2) and fast-moving parts (System 1)' adopted by GR00T N1 appears to be the prototype for this division.</p>
+<p>In fact, NVIDIA itself is already separating where its products are placed. While Jetson Thor is the 'on-robot' side, 'IGX Thor' is a product line for the industrial edge side placed in locations like factories, equipped with functional safety and long-term support spanning a decade, and the top model (IGX T7000) can be expanded up to 5,581 TFLOPS when combined with an external GPU. In other words, the receptacle for 'placing large computers on the factory floor' already exists as a product.</p>
+<p>Of course, challenges remain regarding communication latency and how to safely stop the robot if the network goes down. However, a factory is a place where 'the environment side can be designed.' Unlike homes or city streets, because you can design the entire site including communication and power, my assessment is that this split-type form will become a reality in factories first.</p>
+<p>Recent findings suggest that lastly, one small topic. ZLUDA is an open-source conversion layer for running software written for CUDA on AMD GPUs. The goal is clear: to bypass NVIDIA's lock-in, which dictates that things 'only run on CUDA,' through conversion.</p>
+<p>However, at present, there are limits to the software that can be supported and the performance, and it is not yet a presence that can replace the standard for learning infrastructure. Even so, the fact that such bypasses continue to be developed is a reflection of just how strong a moat 'CUDA standardization' really is.</p>
+<p>When you look at NVIDIA's software suite from the bottom up, the composition becomes clear. They secure the foundation of computation (CUDA), prepare the training ground (Isaac Sim/Lab), increase data with world models (Cosmos), and generate actions with foundation models (GR00T). No matter which path a robot manufacturer chooses, the structure is such that they will pass through NVIDIA's foundation at some point in the learning process.</p>
+<p>In a recent development, the Japanese national projects I have been following in this series were movements to secure the 'collection of real data' process domestically within this structure. In contrast, NVIDIA is securing the 'how to increase data and how to run learning' processes. My view is that the playing field for data competition now includes not just the amount collected, but also the technology to increase it and the infrastructure to run it.</p>
+<p>NVIDIA GEAR 'GR00T 2' Research Page (Learning data volume, demo frequency, and success rates are NVIDIA published values) https://research.nvidia.com/labs/gear/gr00t-2/.</p>
+<p>NVIDIA Newsroom 'NVIDIA Confirms Project GR00T Foundation Model for Humanoid Robots and Major Isaac Robotics Platform Enhancement' http://nvidianews.nvidia.com/news/foundation-model-isaac-robotics-platform.</p>
+<p>GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (NVIDIA, 2025) https://arxiv.org/html/2503.14734.</p>
+<p>NVIDIA Cosmos: A World Foundation Model Platform for Physical AI (NVIDIA, 2025) https://arxiv.org/abs/2501.03575.</p>
+<p>GIGAZINE 'NVIDIA has revealed 'GR00T 2'' (November 17, 2026) https://gigazine.net/gsc_news/en/20261117-nvidia-robot-gr00t-2.</p>
+<p>NVIDIA Newsroom "NVIDIA Announces NVIDIA Isaac GR00T Reference Humanoid Robot for Academic Research" (2026, GTC Taipei) https://nvidianews.nvidia.com/_gallery/download_pdf/6a1d0fd53d6332ba32d813a8/.</p>
+<p>NVIDIA "Jetson Thor Module Datasheet" (T5000: 2,070 FP4 TFLOPS, 128GB, 40–130W. Approximately 7.5x compared to AGX Orin is the value announced by NVIDIA) https://auvidea.eu/download/robotics-edgeai-datasheet-jetson-thor-modules-nvidia-us-web.pdf.</p>
+<p id="sec-end-11573">NVIDIA IGX Thor Product Information (Product line for the industrial edge side. IGX T7000 is up to 5,581 FP4 TFLOPS, functional safety, and long-term support) https://openzeka.com/en/igx-thor/.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-reviewing-my-pc-is-slow-to-start-while-verifying-wi-10855.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Reviewing &quot;My PC is slow to start&quot; while verifying with numbers. Organizing startup items to &quot;start later&quot; instead of disabling them [Windows 11]</a></li><li><a href="industry-news-organizing-googles-proliferating-ai-agents-differen-10746.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Organizing Google&#x27;s Proliferating AI Agents - Differences between Task, Gemini agent, minis, and Antigravity</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1bdef9d4354a7fb15ed3d702a68164&amp;url=https%3a%2f%2fnote.com%2feager_quail5191%2fn%2fn0fed0def58a8%3fhl%3den&amp;c=15201868787033706267&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="vol-7-nvidia-taiwan-shipment-review-causes-51-plunge-in-taiwan-st-11574.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #11574. Vol. 7 | NVIDIA Taiwan Shipment Review Causes 5.1% Plun</a></div>
+        <div><a href="easy-explanation-nvidias-financial-documents-finally-filed-a-simp-11572.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #11572. [Easy Explanation] NVIDIA&#x27;s &#x27;Financial Documents&#x27; Final &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-ff-eai-robotics-ecosystem-ffr-reveals-initiation-of-11779.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11779. Industry News: FF EAI Robotics Ecosystem (FFR) Reveals Initiation of Research Coverage by Litchfield Hills Research with Buy Rating and $4 Price Target
+        </a>
+        
+        <a href="industry-news-navigate-the-ground-mobile-robotics-market-with-gre-11776.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11776. Industry News: Navigate the Ground Mobile Robotics Market with Greater Confidence
+        </a>
+        
+        <a href="tech-report-own-nvidia-stock-history-is-on-your-side-11594.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11594. Tech Report: Own Nvidia Stock? History Is On Your Side
+        </a>
+        
+        <a href="industry-news-nvidias-suits-could-bring-one-of-the-largest-settle-11593.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11593. Industry News: Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="bearingpoint-client-success-story-kungsbacka-municipality-transfo-12329.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12329. BearingPoint client success story: Kungsbacka Municipality transforms elderly care with data-driven insights</a></li><li style="margin-bottom:5px;"><a href="tech-report-ralantech-introduces-five-step-database-readiness-fra-12328.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12328. Tech Report: RalanTech Introduces Five-Step Database Readiness Framework to Help Enterprises Prepare for AI Adoption in 2027</a></li><li style="margin-bottom:5px;"><a href="industry-news-audit-your-data-practices-before-your-customers-sta-12327.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12327. Industry News: Audit Your Data Practices Before Your Customers Start Asking Questions. Here’s How</a></li><li style="margin-bottom:5px;"><a href="next-generation-data-storage-market-size-and-forecast-to-2032-ai--12326.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12326. Next-Generation Data Storage Market Size and Forecast to 2032 | AI, Hybrid Cloud, and SSD Demand Drive 6% CAGR, Reaching USD 99.48 Billion</a></li><li style="margin-bottom:5px;"><a href="episode-5-a-90-day-challenge-for-your-60s-small-steps-to-change-y-12325.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12325. Episode 5: A 90-Day Challenge for Your 60s! Small Steps to Change Your Future</a></li><li style="margin-bottom:5px;"><a href="web3-and-entertainment-are-finally-in-motion-the-economic-zone-sh-12324.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12324. Web3 and entertainment are finally in motion. The &quot;economic zone sharing value with fans&quot; envisioned by Sony</a></li><li style="margin-bottom:5px;"><a href="tether-prepares-investment-in-ethena-labs-to-expand-usdt-usat-and-12323.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12323. Tether Prepares Investment In Ethena Labs To Expand USDT, USAT, And XAUT Across Defi</a></li><li style="margin-bottom:5px;"><a href="usdc-leads-defi-stablecoins-with-152-billion-deployed-across-venu-12322.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12322. USDC leads DeFi stablecoins with $15.2 billion deployed across venues</a></li><li style="margin-bottom:5px;"><a href="tether-targets-defi-expansion-with-planned-investment-in-ethena-l-12321.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12321. Tether Targets DeFi Expansion With Planned Investment in Ethena Labs</a></li><li style="margin-bottom:5px;"><a href="tether-looks-strategic-investment-in-ethena-labs-to-boost-defi-li-12320.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12320. Tether looks strategic investment in Ethena Labs to boost DeFi liquidity</a></li><li style="margin-bottom:5px;"><a href="five-trends-that-changed-how-people-traded-defi-this-year-12319.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12319. Five Trends That Changed How People Traded DeFi This Year</a></li><li style="margin-bottom:5px;"><a href="datameds-ai-enters-into-blockchain-infrastructure-partnership-wit-12318.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12318. DataMeds AI Enters Into Blockchain Infrastructure Partnership with MindWave Innovations for Medschain(TM) (Previously Pharmacychain(TM)) Targeting $634.32 Billion U.S ...</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
