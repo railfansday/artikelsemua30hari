@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache</title>
+    <meta name="description" content="Connecting the dots: AMD's next graphics architecture, RDNA 5, may drop Infinity Cache, a signature feature of the company's recent Radeon GPUs. That's the">
+    <meta name="keywords" content="linux, code, hints, rdna, gpus, drop">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/linux-code-hints-that-amds-rdna-5-gpus-may-drop-infinity-cache-13233.html">
+    <meta property="og:title" content="Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache">
+    <meta property="og:description" content="Connecting the dots: AMD's next graphics architecture, RDNA 5, may drop Infinity Cache, a signature feature of the company's recent Radeon GPUs. That's the">
+    <meta property="og:image" content="https://www.techspot.com/articles-info/2456/images/2022-04-27-image-9.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/linux-code-hints-that-amds-rdna-5-gpus-may-drop-infinity-cache-13233.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache", "image": ["https://www.techspot.com/articles-info/2456/images/2022-04-27-image-9.jpg"], "datePublished": "2026-12-11T09:23:00", "dateModified": "2026-12-12T07:33:33.055390", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/linux-code-hints-that-amds-rdna-5-gpus-may-drop-infinity-cache-13233.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "Hardware & Chips", "item": "https://railfansday.github.io/artikelsemua30hari/category-hardware-chips.html"}, {"@type": "ListItem", "position": 3, "name": "Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/linux-code-hints-that-amds-rdna-5-gpus-may-drop-infinity-cache-13233.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache?", "acceptedAnswer": {"@type": "Answer", "text": "Connecting the dots: AMD's next graphics architecture, RDNA 5, may drop Infinity Cache, a signature feature of the company's recent Radeon GPUs. That's the indication from Linux enablement patches submitted by AMD's GPU firmware engineers ahead of the architecture's launch. The same patches reveal m"}}, {"@type": "Question", "name": "What are the key details about Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that infinity Cache is a last-level cache that sits between a GPU's L2 cache and its video memory. It acts as a buffer, increasing effective memory bandwidth and reducing latency by limiting the number of requests that have to travel to VRAM. In RDNA 4, AMD paired up to 64 MB of Inf"}}]}</script>
+    <meta property="article:section" content="Hardware &amp; Chips">
+    <meta property="article:published_time" content="2026-12-11T09:23:00">
+    <meta property="article:modified_time" content="2026-12-12T07:33:33.055390">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache">
+    <meta name="twitter:description" content="Connecting the dots: AMD's next graphics architecture, RDNA 5, may drop Infinity Cache, a signature feature of the company's recent Radeon GPUs. That's the">
+    <meta name="twitter:image" content="https://www.techspot.com/articles-info/2456/images/2022-04-27-image-9.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-hardware-chips.html" class="cat-badge">Hardware & Chips</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚠️ Warning</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 11 Dec 2026 &bull; ⏱️ 3 min read (663 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache%20https://railfansday.github.io/artikelsemua30hari/artikel/linux-code-hints-that-amds-rdna-5-gpus-may-drop-infinity-cache-13233.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache&url=https://railfansday.github.io/artikelsemua30hari/artikel/linux-code-hints-that-amds-rdna-5-gpus-may-drop-infinity-cache-13233.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Connecting the dots: AMD's next graphics architecture, RDNA 5, may drop Infinity Cache, a signature feature of the company's recent Radeon GPUs.</li><li style='margin-bottom:6px;'>Sources indicate that infinity Cache is a last-level cache that sits between a GPU's L2 cache and its video memory.</li><li style='margin-bottom:6px;'>The RDNA 5 code omits a component associated with that design.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-13233"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-13233"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-13233"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Linux code hints that AMD's RDNA 5 GPUs may drop Infinity Cache" loading="lazy" src="https://www.techspot.com/articles-info/2456/images/2022-04-27-image-9.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-13233">Connecting the dots: AMD's next graphics architecture, RDNA 5, may drop Infinity Cache, a signature feature of the company's recent Radeon GPUs. That's the indication from Linux enablement patches submitted by AMD's GPU firmware engineers ahead of the architecture's launch. The same patches reveal more scalar registers and additional local memory per compute unit. These changes suggest AMD is rethinking how its GPUs store and move data to improve compute performance.</p>
+<p>Sources indicate that infinity Cache is a last-level cache that sits between a GPU's L2 cache and its video memory. It acts as a buffer, increasing effective memory bandwidth and reducing latency by limiting the number of requests that have to travel to VRAM. In RDNA 4, AMD paired up to 64 MB of Infinity Cache with 8 MB of L2 cache.</p>
+<p>The RDNA 5 code omits a component associated with that design. The Memory Attached Last Level Cache, or MALL, is tied to the presence of Infinity Cache, but it doesn't appear in the RDNA 5 enablement work. Instead, the code treats L2 as the fast last-level cache. One possible explanation is that AMD plans to make L2 considerably larger to take over the role previously filled by Infinity Cache. If so, AMD could remove Infinity Cache from the chip entirely.</p>
+<p>According to recent reports, that interpretation comes with caveats. Enablement code reveals what software expects from the hardware, but it doesn't disclose cache sizes or final product configurations. The patches also offer only an early look at the architecture. What they do indicate is a meaningful change to the cache hierarchy compared with the previous generation.</p>
+<p>The register and memory changes are more concrete. AMD has doubled the number of compute user Scalar General-Purpose Registers, or SGPRs, from 16 to 32. These registers hold values used by GPU threads during scalar operations. Doubling their number gives compute workloads more room to keep frequently used values readily accessible.</p>
+<p id="sec-mid-13233">Recent findings suggest that local Data Share (LDS), the fast on-chip memory available to each compute unit, is also growing. The maximum LDS per compute unit increases from 64 KB in RDNA 4 to 96 KB in RDNA 5, a 50% increase. At the workgroup processor level, the maximum rises from 128 KB to 192 KB, matching the combined capacity of two compute units. More LDS allows developers to keep larger working sets on-chip and reduce trips to VRAM. This is particularly useful for parallel compute workloads that share data across threads.</p>
+<p>Recent findings suggest that these changes make sense given AMD's ambitions for RDNA 5. The firm plans to position it as a unified architecture serving both gaming enthusiasts and data center customers. More scalar registers and additional local memory could directly benefit data center workloads, while a simpler cache hierarchy built around a larger L2 could serve both markets.</p>
+<p>Gamers will likely have to wait a while to see the results. Kepler_L2, a well-known hardware leaker, has suggested that RDNA 5 GPUs are unlikely to arrive before the second half of 2027. The leaker expects desktop graphics cards based on the architecture to miss Computex 2027, pushing their debut to the latter half of the year.</p>
+<p>The rollout order is also unusual. AMD is expected to start with a chip codenamed AT2, one of several discrete RDNA 5 GPU designs. AT0, AT3, and AT4 are reportedly expected to follow a few quarters later, in 2028. AT2 is believed to be a mid-range design. If that proves accurate, AMD would launch RDNA 5 with a mid-range GPU before introducing its flagship and lower-end offerings in 2028.</p>
+<p id="sec-end-13233">Recent findings suggest that there is still plenty of time for more details to emerge as AMD's engineers continue their Linux enablement work. The biggest remaining questions are how large the L2 cache will be and whether Infinity Cache is actually gone. The answers should offer a clearer picture of how AMD plans to balance gaming and compute within a single architecture.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="linux-maintainers-may-hopefully-catch-a-break-as-linus-reports-th-12604.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Linux maintainers may hopefully catch a break as Linus reports that patches are “starting to shrink”</a></li><li><a href="github-reveals-4300-repositories-were-stolen-in-may-breach-after--11894.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">GitHub reveals 4,300 repositories were stolen in May breach after malicious VS Code extension attack</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1cf8cb7a2e4686a5c9328f525cdaad&amp;url=https%3a%2f%2fwww.techspot.com%2fnews%2f114923-linux-code-hints-amd-rdna-5-gpus-may.html&amp;c=4238340365094646515&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="linux-terminal-aliases-are-the-perfect-tool-for-beginners-that-no-13234.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #13234. Linux terminal aliases are the perfect tool for beginne</a></div>
+        <div><a href="openai-announces-chatgpt-interventions-to-limit-potentially-harmf-13232.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #13232. OpenAI announces ChatGPT interventions to limit potenti &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="linux-maintainers-may-hopefully-catch-a-break-as-linus-reports-th-12604.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12604. Linux maintainers may hopefully catch a break as Linus reports that patches are “starting to shrink”
+        </a>
+        
+        <a href="github-reveals-4300-repositories-were-stolen-in-may-breach-after--11894.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11894. GitHub reveals 4,300 repositories were stolen in May breach after malicious VS Code extension attack
+        </a>
+        
+        <a href="breaking-travel-leisure-tnl-stock-may-be-below-fair-value-as-spin-13724.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #13724. Breaking: Travel + Leisure (TNL) Stock May Be Below Fair Value As Spinnaker Deal Lands
+        </a>
+        
+        <a href="breaking-linux-foundation-launches-space-grade-linux-foundation-t-13716.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #13716. Breaking: Linux Foundation Launches Space Grade Linux Foundation to Advance Open Source Software for Space Systems
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="geovax-gets-approval-for-phase-3-trial-of-mpox-and-smallpox-vacci-13809.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13809. GeoVax Gets Approval for Phase 3 Trial of Mpox and Smallpox Vaccine</a></li><li style="margin-bottom:5px;"><a href="what-does-moderna-mrna-need-after-its-positive-eu-flu-vaccine-opi-13808.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13808. What Does Moderna (MRNA) Need After Its Positive EU Flu Vaccine Opinion?</a></li><li style="margin-bottom:5px;"><a href="latest-update-fed-expected-to-raise-interest-rates-amid-persisten-13807.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13807. Latest Update: Fed expected to raise interest rates amid persistent inflation, cooling labor market</a></li><li style="margin-bottom:5px;"><a href="latest-update-marketing-and-advertising-of-pharmaceutical-and-med-13806.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13806. Latest Update: Marketing and Advertising of Pharmaceutical and Medical Devices (Expert-Led Online Course: Feb 16th-18th, 2027) | FDA, FTC and OIG Rules, Real-World Enforcement Cases and ...</a></li><li style="margin-bottom:5px;"><a href="industry-news-openai-names-georgie-jeffreys-cmo-to-lead-global-ma-13805.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13805. Industry News: OpenAI Names Georgie Jeffreys CMO to Lead Global Marketing</a></li><li style="margin-bottom:5px;"><a href="tech-report-eight-amazon-marketing-agencies-compared-what-to-expe-13804.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13804. Tech Report: Eight Amazon marketing agencies compared: What to expect in the first 90 days</a></li><li style="margin-bottom:5px;"><a href="breaking-from-phil-schiller-to-joz-how-has-apples-marketing-chang-13803.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13803. Breaking: From Phil Schiller to Joz: How has Apple&#x27;s marketing changed in the era of Greg Joswiak?</a></li><li style="margin-bottom:5px;"><a href="five-canadian-seo-agencies-helping-businesses-get-found-online-13802.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13802. Five Canadian SEO agencies helping businesses get found online</a></li><li style="margin-bottom:5px;"><a href="the-stock-market-now-trades-almost-around-the-clock-3-ways-to-pre-13801.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13801. The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.</a></li><li style="margin-bottom:5px;"><a href="shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-d-13800.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13800. Shaping AI for Marketing: Optimizely Tunes Microsoft AI Model to Deliver Frontier Quality at 15x Lower Cost</a></li><li style="margin-bottom:5px;"><a href="latest-update-android-autos-significant-redesign-is-starting-to-r-13799.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13799. Latest Update: Android Auto’s significant redesign is starting to roll out</a></li><li style="margin-bottom:5px;"><a href="tech-report-inside-a-celebration-of-indigenous-fashion-design-13798.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13798. Tech Report: Inside a Celebration of Indigenous Fashion Design</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
