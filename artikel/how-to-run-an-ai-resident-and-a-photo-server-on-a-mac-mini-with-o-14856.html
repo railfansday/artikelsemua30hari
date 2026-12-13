@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM</title>
+    <meta name="description" content="In a recent development, right now, a small AI is resident inside this Mac mini, and it only wakes up from an external SSD when a slightly larger AI is nee">
+    <meta name="keywords" content="resident, photo, server, mini, only">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/how-to-run-an-ai-resident-and-a-photo-server-on-a-mac-mini-with-o-14856.html">
+    <meta property="og:title" content="How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM">
+    <meta property="og:description" content="In a recent development, right now, a small AI is resident inside this Mac mini, and it only wakes up from an external SSD when a slightly larger AI is nee">
+    <meta property="og:image" content="https://assets.st-note.com/production/uploads/images/346207171/rectangle_large_type_2_502c58070a7b725173fb0bef5a4e686e.jpeg?fit=bounds&quality=85&width=1280">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/how-to-run-an-ai-resident-and-a-photo-server-on-a-mac-mini-with-o-14856.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM", "image": ["https://assets.st-note.com/production/uploads/images/346207171/rectangle_large_type_2_502c58070a7b725173fb0bef5a4e686e.jpeg?fit=bounds&quality=85&width=1280"], "datePublished": "2026-12-07T03:44:00", "dateModified": "2026-12-13T02:21:54.172467", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/how-to-run-an-ai-resident-and-a-photo-server-on-a-mac-mini-with-o-14856.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua30hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/how-to-run-an-ai-resident-and-a-photo-server-on-a-mac-mini-with-o-14856.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, right now, a small AI is resident inside this Mac mini, and it only wakes up from an external SSD when a slightly larger AI is needed. I am also running my own photo server, a search engine, and even an environment for transcribing audio."}}, {"@type": "Question", "name": "What are the key details about How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM?", "acceptedAnswer": {"@type": "Answer", "text": "In the first installment, I moved the photos from my Mac mini, which had become a mere ornament, to an external SSD, recovering free space from 13GB to 118GB. This is the continuation: the story of \"letting a small AI live inside your Mac.\"."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-07T03:44:00">
+    <meta property="article:modified_time" content="2026-12-13T02:21:54.172467">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM">
+    <meta name="twitter:description" content="In a recent development, right now, a small AI is resident inside this Mac mini, and it only wakes up from an external SSD when a slightly larger AI is nee">
+    <meta name="twitter:image" content="https://assets.st-note.com/production/uploads/images/346207171/rectangle_large_type_2_502c58070a7b725173fb0bef5a4e686e.jpeg?fit=bounds&quality=85&width=1280">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 11 min read (2221 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM%20https://railfansday.github.io/artikelsemua30hari/artikel/how-to-run-an-ai-resident-and-a-photo-server-on-a-mac-mini-with-o-14856.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM&url=https://railfansday.github.io/artikelsemua30hari/artikel/how-to-run-an-ai-resident-and-a-photo-server-on-a-mac-mini-with-o-14856.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, right now, a small AI is resident inside this Mac mini, and it only wakes up from an external SSD when a slightly larger AI is needed.</li><li style='margin-bottom:6px;'>In the first installment, I moved the photos from my Mac mini, which had become a mere ornament, to an external SSD, recovering free space from 13GB to 118GB.</li><li style='margin-bottom:6px;'>This Mac mini is an M4 with 16GB of memory and a 256GB internal drive.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-14856"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-14856"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-14856"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM" loading="lazy" src="https://assets.st-note.com/production/uploads/images/346207171/rectangle_large_type_2_502c58070a7b725173fb0bef5a4e686e.jpeg?fit=bounds&amp;quality=85&amp;width=1280" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-14856">In a recent development, right now, a small AI is resident inside this Mac mini, and it only wakes up from an external SSD when a slightly larger AI is needed. I am also running my own photo server, a search engine, and even an environment for transcribing audio.</p>
+<p>In the first installment, I moved the photos from my Mac mini, which had become a mere ornament, to an external SSD, recovering free space from 13GB to 118GB. This is the continuation: the story of "letting a small AI live inside your Mac.".</p>
+<p>The conditions remain strict. This Mac mini is an M4 with 16GB of memory and a 256GB internal drive. The stories you see online about "running large AIs" are about Macs with 48GB or 64GB of memory, which won't fit on my Mac. Can it really run on 16GB? This is a record of my progress while verifying with numbers.</p>
+<p>In the first installment, I set up the photo migration and backup, but two things remained. One was a "place to view" the photos. The actual photo files are on the external SSD, but there is no mechanism to view them easily from my iPhone. I want to view my photos easily with a look and feel like Google Photos.</p>
+<p>Recent findings suggest that the other is AI residency. In my side job of transcription, there is always the task of cleaning up the transcribed text. Instead of opening an AI in a browser, I want to have a small AI living inside the Mac so I can ask it for help at any time. However, if I run a photo server and an AI at the same time on a 16GB Mac, won't it get sluggish? That was my biggest question this time.</p>
+<p>I cannot write code, just like in the first installment. This time, too, all I did was convey my goals in words, enter passwords, tap for identity verification, operate setting buttons, and make decisions on deletions. I entrusted all the actual work to an AI agent (Muse). I asked it this at the beginning:.</p>
+<p>“I want to make an AI resident on this Mac so I can use it at any time. However, since there is only 16GB of memory, keep it to a realistic size.”.</p>
+<p>What the AI chose was a configuration that splits lightweight models into two systems.</p>
+<p>Resident AI: mlx-dspark (Qwen3-8B, 4bit)—A small AI resident on the Mac that runs on port 8080 and can be addressed via an API compatible with OpenAI and Anthropic. At a measured pace of about 36 characters per second, it is sufficient for background work like cleaning up transcribed text.</p>
+<p>Sources indicate that AI that starts only when needed: Ollama (Qwen3-14B, 9.28GB)—A slightly larger model is placed on the external SSD and only starts when needed. It is not kept resident. The upper limit for context (the length of text the AI can remember at once) is 16384. The settings are oriented toward "not pushing it" with a focus on memory saving and stability; specifically, FLASH_ATTENTION=1, KV cache is q8_0, simultaneous load is 1 model, and parallelism is 1.</p>
+<p>In addition to this, I also incorporated mechanisms for photos and daily work.</p>
+<p>Photo server: Immich—I installed the free photo server "Immich" as a mechanism to view photos. The storage destination is the external SSD. It can be viewed from the home network as is, and from outside via a mechanism (Tailscale) that allows safe connection to the Mac. My work was just opening it in a browser once at the end to create my account.</p>
+<p>Things I also let live there while I was at it—Whisper (mlx-whisper, large-v3-turbo model) is a workbench for my side job of transcribing audio, and SearXNG is my own search engine; they run on the same Mac's Docker and use only about 100MB of memory. The Time Machine save destination is the external SSD, and the first backup started on 2026-12-03. The Mac is set not to sleep and is working 24 hours a day.</p>
+<p>In a recent development, ingenuity that worked: Repetition went from 4.1 seconds to 0.13 seconds. The most effective adjustment for the resident AI was turning on "prefix caching." When repeating similar requests, a process that took 4.1 seconds the first time was reduced to 0.13 seconds from the second time onward. It was a setting very compatible with background work where I ask with the same preamble every time.</p>
+<p>Failure: Trying 8-bit KV cache on the resident AI side made it slower, so I reverted it. Trying to "8-bit the KV cache" on the resident AI side to make it faster was a failure. In theory, it should have saved memory, but in actual measurement, it was about 13-15% slower. After a restart, there were signs of swap (a state where memory is insufficient and the SSD is used as a substitute) swelling to about 3.1GB, so I returned to the original settings. "Memory saving" does not equal "faster." Try, measure, and if it doesn't work, revert. This repetition is the trick to getting along with a 16GB Mac.</p>
+<p>In a recent development, the reality of 16GB: If you do things at the same time, it still gets heavy. If you run the photo server and AI all at the same time, 16GB is still cramped. It gets heavy if you "make the AI write a long text" and "import a large number of photos" at the same time. Therefore, the current operational rule is to stagger the timing of heavy tasks. The tool for that is "gen-mode.sh", and when doing heavy generation, I close Chrome, stop Colima, dspark, and Ollama, and raise free memory from 40% to 82%. When finished, I return it to the original state.</p>
+<p>As of the diagnosis on 2026-12-07, swap usage improved from 7.1GB to 1.8GB.</p>
+<p>The most effective measure was closing Chrome.</p>
+<p>Can it really run on 16GB? I'll answer with numbers. A realistic guideline is to consider 13GB as the usable memory. On top of that, keeping the total of the model file and KV cache (the area where the AI stores text) at 11GB or less was the condition for stable operation. There is measured data showing that when it enters swap, the speed drops from 28.8 tok/s to 3.4 tok/s. The boundary between "it runs" and "it suddenly slows down" is determined by how you use your memory.</p>
+<p>Recent findings suggest that that is why I do not keep large models resident, but only launch them when necessary. Not being greedy was the correct answer for 16GB. Note that the Mac's GPU memory limit (iogpu.wired_limit_mb) has already been set to 12288. I have not raised it further because there is a risk of freezing if I do.</p>
+<p>A potential issue that hasn't happened yet: risk of crashing when facial recognition goes into full operation. Immich and SearXNG are running on Mac's Docker (Colima). The Colima VM memory has already been reduced from 6GB to 3GB, and it is running without problems for now. However, if Immich's facial recognition and image recognition jobs go into full operation, there is a possibility it will crash due to lack of memory. This is a "potential issue that hasn't happened yet." By the way, as of 2026-12-05, 2,856 items were queued for upload from my iPhone and had started flowing.</p>
+<p>Things only humans can do: I only use agy directly in front of the Mac.</p>
+<p>Industry observers note that I also installed Google's AI agent (Antigravity CLI, agy 1.5.22) on my Mac. Since the brain is on Google's side, it doesn't use the Mac's memory. However, the sign-in credentials are stored in what you might call the "Keychain" on the Mac, and since they cannot be accessed from the AI connection, I only use agy directly in front of the Mac. This is a good example that you cannot leave everything to AI.</p>
+<p>Mac mini: M4, 16GB RAM, 256GB internal storage.</p>
+<p>Photos: approx. 94GB, approx. 21,694 items, moved to "PhotosLib" on an external 2TB SSD.</p>
+<p>Internal free space: 13GB before moving → 118GB after organizing (first round figures).</p>
+<p>Resident AI: mlx-dspark, Qwen3-8B (4bit), port 8080, approx. 36 characters/sec (measured 34.6–34.8 tok/s).</p>
+<p>Repetitive processing: 4.1 seconds → 0.13 seconds with prefix caching ON.</p>
+<p>Failed adjustment: KV cache 8-bit conversion made it about 13–15% slower, so I reverted it.</p>
+<p>AI only when needed: Ollama, Qwen3-14B (9.28GB), external SSD, context limit 16384.</p>
+<p>16GB guideline: 13GB is usable, model + KV cache must be 11GB or less.</p>
+<p>Swap pitfall: Measured drop from 28.8 to 3.4 tok/s when entering swap.</p>
+<p>Photo server: Immich (free), on Docker (Colima), storage on external SSD.</p>
+<p>Uploads from iPhone: 2,856 items queued and started flowing as of 2026-12-05.</p>
+<p id="sec-mid-14856">Colima VM memory: Reduced from 6GB to 3GB.</p>
+<p>Switching for heavy tasks: Free memory increased from 40% to 82% with gen-mode.sh.</p>
+<p>Diagnosis on 2026-12-07: Swap improved from 7.1GB to 1.8GB; closing Chrome was the most effective step.</p>
+<p>Note that regarding iCloud, which was the source of the photo migration, as I wrote in the first installment, this is a downgrade to the free proposal, not a cancellation. Since the main focus this time is local AI and the photo server, I will leave the details to the first installment.</p>
+<p>Step 1: Have the current status shown in numbers.</p>
+<p>"List the capacity and memory usage of this Mac in numbers. Do not delete anything on your own.".</p>
+<p>Knowing what can run on 16GB starts with understanding your current usage.</p>
+<p>Step 2: Ask for a "configuration that is reasonable for 16GB".</p>
+<p>"I want to keep AI resident on this Mac so I can use it at any time. However, since there is only 16GB of memory, keep it to a realistic size.".</p>
+<p>Please have the AI confirm whether the total of the model + KV cache fits within 11GB.</p>
+<p>Step 3: Use large models "only when necessary".</p>
+<p>"Place slightly larger models on an external SSD and set them up to launch only when needed. Do not keep them resident.".</p>
+<p>For 16GB, the compromise for 14B-class models is to treat them as "on-demand" rather than resident. It is safe to set the context limit to 16384.</p>
+<p>Step 4: Request a system for viewing photos.</p>
+<p>"Make it so I can view the photos collected on my Mac from my smartphone with a look and feel like Google Photos.".</p>
+<p>In a recent development, the free Immich was sufficient for the photo server. The key is to tell it that the storage destination is an external SSD.</p>
+<p>Step 5: Create a system to stagger heavy tasks.</p>
+<p>"Only when performing heavy generation, close Chrome and stop other mechanisms to increase free memory. Return to normal when finished.".</p>
+<p>The realistic operation for 16GB is not to "run everything at once," but to "separate heavy days from light days.".</p>
+<p>Step 6: Decide on settings to speed things up "after measuring".</p>
+<p>"If you change settings to make it faster, measure the speed before and after. If it gets slower, change it back.".</p>
+<p>Sources indicate that I wouldn't have noticed my failure to convert the KV cache to 8-bit on my resident AI if I hadn't used this measurement method. It is key to judge by numbers, not by feel.</p>
+<p>Step 7: Only do the human work yourself.</p>
+<p>Recent findings suggest that typing passwords, tapping for identity verification, creating newly introduced accounts, and using tools that require direct operation in front of the Mac due to authentication (in my case, agy) are human tasks. Only this part cannot be replaced by AI.</p>
+<p>A small AI is resident, and the total of the model + KV cache is kept under 11GB.</p>
+<p>Large models are not resident and are set to launch only when needed.</p>
+<p>The photo server can be accessed from a smartphone, and the save destination is an external SSD.</p>
+<p>Uploads from iPhone are flowing.</p>
+<p>The Mac is set not to sleep, and the backup destination is "outside the internal drive".</p>
+<p>There is a workflow to increase free memory, such as closing Chrome during heavy tasks.</p>
+<p>Industry observers note that the most surprising thing about trying this was that a "small AI" was enough. I often see talk online about running large models. But for my work—polishing transcribed text, getting answers to questions, and helping with drafts—a resident small AI was sufficient. I can just call up a large model only when I don't have enough.</p>
+<p>In a recent development, the 16GB constraint was the perfect yardstick for deciding "what to keep resident and what to use only when needed." Because there are constraints, the configuration becomes simple. Because it is simple, it is less likely to break.</p>
+<p>Recent findings suggest that the Mac mini that used to be just an ornament is now receiving photos, housing a small AI, and working quietly. With the "placement" set up in the first installment and the "resident" added this time, I feel like this Mac has finally been completed as a "behind-the-scenes" worker.</p>
+<p>Part 1: How connecting AI to a Mac mini that had become an ornament automated photo management and backups, and saved me money on iCloud in the processhttps://note.com/rinne00/n/n7e2818a705e8.</p>
+<p id="sec-end-14856">Recent findings suggest that A 2.74 trillion parameter AI has been released. But it won't run on my Mac minihttps://note.com/rinne00/n/n3e8750ec1277.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="pingplayers-review-can-ai-really-run-your-gaming-server-12544.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">PingPlayers Review: Can AI Really Run Your Gaming Server?</a></li><li><a href="mcpfs-made-by-openai-and-written-in-rust-the-shocking-design-and--11650.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">[mcpfs] Made by OpenAI and written in Rust — The shocking design and internal structure of turning an MCP server into a &quot;read-only file system&quot;</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1e013f1f7e4887b781ce9b68f9551f&amp;url=https%3a%2f%2fnote.com%2frinne00%2fn%2fne030146ff2cf%3fhl%3den&amp;c=5478624441956777807&amp;mkt=en-ca" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="vocalbeatsai-introduces-owll-agent-on-mac-turning-meeting-knowled-14857.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #14857. Vocalbeats.AI Introduces Owll Agent on Mac, Turning Mee</a></div>
+        <div><a href="designverse-expands-enterprise-ai-coding-platform-with-mac-app-br-14855.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #14855. DesignVerse Expands Enterprise AI Coding Platform With  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-how-to-run-a-local-ai-model-on-your-mac-and-which-mac-14853.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14853. Tech Report: How to run a local AI model on your Mac, and which Macs can
+        </a>
+        
+        <a href="pingplayers-review-can-ai-really-run-your-gaming-server-12544.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #12544. PingPlayers Review: Can AI Really Run Your Gaming Server?
+        </a>
+        
+        <a href="mcpfs-made-by-openai-and-written-in-rust-the-shocking-design-and--11650.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11650. [mcpfs] Made by OpenAI and written in Rust — The shocking design and internal structure of turning an MCP server into a "read-only file system"
+        </a>
+        
+        <a href="powering-ai-data-centers-lt-epss-ram-gopal-gupta-on-batteries-saf-14934.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14934. Powering AI Data Centers: L&T EPS's Ram Gopal Gupta on Batteries, Safety and Leadership
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="teslas-megapacks-are-nearly-sold-out-for-2027-and-ai-data-center--14935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14935. Tesla&#x27;s Megapacks Are Nearly Sold Out for 2027 — and AI Data Center Battery Demand Is Set to More Than Double</a></li><li style="margin-bottom:5px;"><a href="powering-ai-data-centers-lt-epss-ram-gopal-gupta-on-batteries-saf-14934.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14934. Powering AI Data Centers: L&amp;T EPS&#x27;s Ram Gopal Gupta on Batteries, Safety and Leadership</a></li><li style="margin-bottom:5px;"><a href="why-obsbots-tail-air-2-is-a-multi-camera-live-streaming-solution-14933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14933. Why Obsbot’s Tail Air 2 Is A Multi-Camera Live Streaming Solution</a></li><li style="margin-bottom:5px;"><a href="seearmskeystone-virtual-ai-features-for-unifi-protect-cameras-14932.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14932. seeARMS/keystone: Virtual AI features for UniFi Protect cameras</a></li><li style="margin-bottom:5px;"><a href="equipping-a-new-home-with-security-cameras-for-0-monthly-why-i-ch-14931.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14931. Equipping a New Home with Security Cameras for $0 Monthly: Why I Chose 3 Wi-Fi Cameras (1 Solar + 2 100V) and Points to Note</a></li><li style="margin-bottom:5px;"><a href="arlo-essential-solar-security-camera-review-worry-free-simplicity-14930.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14930. Arlo Essential Solar Security Camera Review – Worry free simplicity</a></li><li style="margin-bottom:5px;"><a href="three-cameras-one-solar-panel-no-hardwire-job-baseus-primetrip-v2-14929.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14929. Three Cameras, One Solar Panel, No Hardwire Job: Baseus PrimeTrip V2 Pro</a></li><li style="margin-bottom:5px;"><a href="galaxy-s27-ultra-leaks-one-controversial-camera-cut-one-massive-b-14928.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14928. Galaxy S27 Ultra Leaks: One Controversial Camera Cut, One Massive Battery Win</a></li><li style="margin-bottom:5px;"><a href="xiaomi-18-packs-a-7250mah-battery-and-two-200mp-cameras-into-a-64-14927.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14927. Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone</a></li><li style="margin-bottom:5px;"><a href="is-the-iphone-18-pro-recommended-for-daily-use-a-detailed-look-at-14926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14926. Is the iPhone 18 Pro Recommended for Daily Use? A Detailed Look at the A20 Pro, Variable Aperture Camera, and Longest Battery Life</a></li><li style="margin-bottom:5px;"><a href="top-11-3d-camera-companies-transforming-digital-imaging-14925.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14925. Top 11 3D Camera Companies Transforming Digital Imaging</a></li><li style="margin-bottom:5px;"><a href="galaxy-z-fold-9-series-and-flip-9-wont-get-fresh-cameras-unfortun-14924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14924. Galaxy Z Fold 9 Series and Flip 9 Won&#x27;t Get Fresh Cameras… Unfortunately</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

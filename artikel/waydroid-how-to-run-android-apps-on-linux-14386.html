@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waydroid: How to Run Android Apps on Linux</title>
+    <meta name="description" content="Industry observers note that waydroid boots a full Android system in a container on a regular GNU/Linux system like Ubuntu, and its image is based on Linea">
+    <meta name="keywords" content="waydroid, android, apps, linux">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/waydroid-how-to-run-android-apps-on-linux-14386.html">
+    <meta property="og:title" content="Waydroid: How to Run Android Apps on Linux">
+    <meta property="og:description" content="Industry observers note that waydroid boots a full Android system in a container on a regular GNU/Linux system like Ubuntu, and its image is based on Linea">
+    <meta property="og:image" content="https://www.techlila.com/wp-content/uploads/2026/12/waydroid-how-run-android-apps-linux.webp">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/waydroid-how-to-run-android-apps-on-linux-14386.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Waydroid: How to Run Android Apps on Linux", "image": ["https://www.techlila.com/wp-content/uploads/2026/12/waydroid-how-run-android-apps-linux.webp"], "datePublished": "2026-12-08T14:29:14+00:00", "dateModified": "2026-12-12T23:59:07.807885", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/waydroid-how-to-run-android-apps-on-linux-14386.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "Gadgets", "item": "https://railfansday.github.io/artikelsemua30hari/category-gadgets.html"}, {"@type": "ListItem", "position": 3, "name": "Waydroid: How to Run Android Apps on Linux", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/waydroid-how-to-run-android-apps-on-linux-14386.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Waydroid: How to Run Android Apps on Linux?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that waydroid boots a full Android system in a container on a regular GNU/Linux system like Ubuntu, and its image is based on LineageOS and at the moment based on Android 13. It adds Android apps to your Linux applications folder, runs them in multi-window mode, or reveals th"}}, {"@type": "Question", "name": "What are the key details about Waydroid: How to Run Android Apps on Linux?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that your graphics processing unit (GPU), or whether you run inside a virtual machine (VM), decides the setup path. Waydroid uses Android’s mesa integration for Intel and AMD GPUs, while for Nvidia GPUs (except Tegra) and VMs the project recommends software rendering. Every step"}}]}</script>
+    <meta property="article:section" content="Gadgets">
+    <meta property="article:published_time" content="2026-12-08T14:29:14+00:00">
+    <meta property="article:modified_time" content="2026-12-12T23:59:07.807885">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Waydroid: How to Run Android Apps on Linux">
+    <meta name="twitter:description" content="Industry observers note that waydroid boots a full Android system in a container on a regular GNU/Linux system like Ubuntu, and its image is based on Linea">
+    <meta name="twitter:image" content="https://www.techlila.com/wp-content/uploads/2026/12/waydroid-how-run-android-apps-linux.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-gadgets.html" class="cat-badge">Gadgets</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Waydroid: How to Run Android Apps on Linux</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 9 min read (1721 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Waydroid: How to Run Android Apps on Linux%20https://railfansday.github.io/artikelsemua30hari/artikel/waydroid-how-to-run-android-apps-on-linux-14386.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Waydroid: How to Run Android Apps on Linux&url=https://railfansday.github.io/artikelsemua30hari/artikel/waydroid-how-to-run-android-apps-on-linux-14386.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that waydroid boots a full Android system in a container on a regular GNU/Linux system like Ubuntu, and its image is based on LineageOS and at the moment based on Android 13.</li><li style='margin-bottom:6px;'>It has been revealed that your graphics processing unit (GPU), or whether you run inside a virtual machine (VM), decides the setup path.</li><li style='margin-bottom:6px;'>An AI agent with terminal access on your own Linux computer can run a few read-only checks and report which fix from this guide applies.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-14386"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-14386"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-14386"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Waydroid: How to Run Android Apps on Linux" loading="lazy" src="https://www.techlila.com/wp-content/uploads/2026/12/waydroid-how-run-android-apps-linux.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-14386">Industry observers note that waydroid boots a full Android system in a container on a regular GNU/Linux system like Ubuntu, and its image is based on LineageOS and at the moment based on Android 13. It adds Android apps to your Linux applications folder, runs them in multi-window mode, or reveals the full Android interface for gaming.</p>
+<p>It has been revealed that your graphics processing unit (GPU), or whether you run inside a virtual machine (VM), decides the setup path. Waydroid uses Android’s mesa integration for Intel and AMD GPUs, while for Nvidia GPUs (except Tegra) and VMs the project recommends software rendering. Every step below follows the official Waydroid docs, plus the community waydroid_script tool for the translation layer, as checked on December 2, 2026: install, the Google apps (GApps) image, Play certification, ARM-only apps and the common errors.</p>
+<p>An AI agent with terminal access on your own Linux computer can run a few read-only checks and report which fix from this guide applies. The prompt works in four phases and changes nothing until you say yes. Fill in the My details lines with your distro, release, GPU and what fails before you paste the prompt.</p>
+<p>No AI agent? Skip to the install steps.</p>
+<p>One row might read: Session type, x11, 🔴, because the docs ask you to make sure you have a Wayland session enabled. Run the prompt only on your own computer, approve each fix one at a time, and keep your passwords to yourself.</p>
+<p>You need an installed Linux system, a Wayland session and a known GPU path. The Waydroid docs ask you to make sure you have a Wayland session enabled (Ubuntu 22.04+), and the project recommends software rendering for Nvidia GPUs (except Tegra) and VMs, while Intel and AMD GPUs get passthrough through Android’s mesa integration.</p>
+<p>Before you start: You need sudo rights, a Wayland session and an internet connection for the over-the-air (OTA) image downloads, because the first-launch wizard may ask for the System OTA and Vendor OTA links at ota.waydro.id.</p>
+<p>Source: Waydroid homepage and docs, December 2026.</p>
+<p>Yes, through software rendering. For unsupported GPUs like Nvidia, the docs force Waydroid to run without GPU acceleration by adding ro.hardware.gralloc=default and ro.hardware.egl=swiftshader to the [properties] section of /var/lib/waydroid/waydroid.cfg. You then apply the configuration with sudo waydroid upgrade -o.</p>
+<p>Open the file with the command from the docs:.</p>
+<p>Add these two lines under [properties]:.</p>
+<p>The same fix is the docs’ route for getting Waydroid to work through a VM. With a Wayland session and a known GPU path, the install itself is one package.</p>
+<p>On Debian 14+ and Ubuntu 26.10+, Waydroid is available in the official repository, so you skip the repository setup and install the package directly. For older versions of Debian and Ubuntu, you must enable the third-party Waydroid repository first. Every route below follows the Waydroid install docs as checked on December 2, 2026.</p>
+<p>Source: Waydroid install docs, December 2026.</p>
+<p>According to recent reports, fedora installs Waydroid from the official package repository with sudo dnf install waydroid, and the immutable variants such as Silverblue and Kinoite use rpm-ostree install waydroid instead. For openSUSE Tumbleweed or Slowroll and KISS Linux, the docs point to guides written by community users.</p>
+<p>The first launch asks for an image, and that choice decides whether you get the Play Store.</p>
+<p>Sources indicate that on first launch, Waydroid’s wizard may ask for the System OTA and Vendor OTA links, https://ota.waydro.id/system and https://ota.waydro.id/vendor. From the terminal, waydroid init -s sets the system type, VANILLA, FOSS or GAPPS, with VANILLA as the default. Pick GAPPS if you want the Play Store.</p>
+<p>In a recent development, since release 1.6.0, published November 21, 2025, right-clicking the Waydroid entry in your desktop application launcher and choosing Initialize Waydroid lets you switch between VANILLA and GAPPS. That saves a terminal trip when you change your mind about Google apps.</p>
+<p>Without systemctl, start the container with sudo waydroid container start, then start the session in a latest terminal tab without sudo using waydroid session start. Once you see “Android with user 0 is ready”, it is safe to launch an app from the applications menu. The waydroid show-full-ui command launches Waydroid in full-screen mode, even while it is already running, and since 1.6.0 the waydroid command with no arguments is an alias for waydroid show-full-ui.</p>
+<p>The first time you launch Waydroid with GAPPS, it notifies you that the device is not certified for Google Play Protect. The docs’ shortcut prints the device’s android_id, which you then register on your Google Account at google.com/android/uncertified. The fix takes two commands and one form. Open a terminal and run the following command:.</p>
+<p>For a Google apps install done with the community script, its README notes to wait 10 to 20 minutes for the device to get registered, then clear Google Play Service’s cache and try logging in. The docs only say “some minutes”, so give it the longer window before you assume the registration failed.</p>
+<p id="sec-mid-14386">You install an Android application with waydroid app install xyz.apk, then launch it through your desktop Application Menu. You can also install F-Droid to get applications graphically, or use the Play Store if you installed a GAPPS image. An Android application package (APK) is the file format these commands take.</p>
+<p>In a recent development, most prop settings require restarting the Waydroid session to apply. For games, persist.waydroid.fake_touch takes a comma-separated list of package names, with a limit of 91 characters, whose mouse inputs should be read as touch. Wildcards work, so "com.rovio.*" matches all games by Rovio.</p>
+<p>The persist.waydroid.width and persist.waydroid.height props override the resolution, each taking a value from 0 to 9999. To share files, bind-mount a host folder into ~/.local/share/waydroid/data/media/0/, for example sudo mount --bind ~/Downloads ~/.local/share/waydroid/data/media/0/Download.</p>
+<p>The APK files you will sometimes find on the internet tend to only have ARM support, and will therefore not work on x86_64, the docs warn. For ARM emulation, the docs list Waydroid Script by user @casualsnek, which installs libndk-translation libraries. The waydroid_script tool runs from main.py and installs add-ons such as gapps, magisk, libndk and libhoudini. The README offers two layers, and the second is Intel’s libhoudini, pulled from Microsoft’s WSA 11 image (WSA is Windows Subsystem for Android):.</p>
+<p>Source: casualsnek/waydroid_script README, December 2026.</p>
+<p>According to recent reports, the README says libndk seems to have better performance than libhoudini on AMD. That is the script maintainer’s hedged view rather than a published benchmark, so try the other layer if an app still crashes. The README’s command-line route clones the repository, creates a Python virtual environment and installs the requirements:.</p>
+<p>Swap libndk for libhoudini to install the other layer, and the script’s uninstall action removes either one.</p>
+<p>Industry observers note that skip what you do not need: The same script’s install list also covers gapps, magisk, smartdock and microg. Install only the translation layer unless you have a reason to root Android with Magisk.</p>
+<p>Waydroid is in rapid development, so the docs’ first steps are to make sure your Waydroid package is up to date, get the latest image with sudo waydroid upgrade, and then reset Waydroid. For the container failing on a dnsmasq pid file, the docs name apparmor as one cause.</p>
+<p>Source: Waydroid docs, Known Problems and General Troubleshooting, December 2026.</p>
+<p>In a recent development, from Android 13 onwards, the filesystem on your home directory needs to support ACLs. For the binder error, you should enable PSI by adding psi=1 to the kernel command line.</p>
+<p>Recent findings suggest that the docs’ networking fix is setting up your firewall, starting with firewalld, where you add the waydroid0 interface to the trusted zone. With the Uncomplicated Firewall (UFW), allow ports 53 and 67 and set the default FORWARD policy to allow.</p>
+<p>Sources indicate that with iptables, check whether the FORWARD policy is DROP and, if so, set it to ACCEPT, the same kind of Linux firewall rules you would set for any bridge. These are the docs’ commands for the common firewalls, so run only the lines for the one you use:.</p>
+<p>According to recent reports, A reset deletes your Android data: The reset’s cleanup step runs sudo rm -rf on /var/lib/waydroid, ~/.local/share/waydroid and the other Waydroid folders. Every app and file inside the container is lost, and so is everything in a host folder still bind-mounted into it, so copy what you need out and unmount each shared folder with sudo umount before the cleanup.</p>
+<p>For a full reinstall, stop the session and the container, then remove Waydroid, for example with sudo apt remove waydroid on Debian or Ubuntu. Reboot, run the same cleanup, then follow the install instructions again.</p>
+<p>Yes: The project released 1.6.0 on November 21, 2025, and release 1.6.3 followed on May 28, 2026 with initial support for Android 16 images. The docs still say the image is currently based on Android 13, so treat Android 16 images as early support.</p>
+<p>Release 1.6.1 on December 29, 2025 fixed graphical initialization with Python 3.14 and newer, and 1.6.2 on February 22, 2026 added Vulkan support for the xe kernel driver. For Android Debug Bridge (ADB) users, release 1.6.0 also made ADB secure mode the default and added the waydroid adb connect command.</p>
+<p>Yes, and Waydroid takes a different route: It runs Android in a Linux container instead of emulating a phone. The Android system inside Waydroid runs in a container and has direct access to needed hardware through LXC and the binder interface.</p>
+<p>In a recent development, companies that need a supported client can look at Waydroid_NT, a commercial Waydroid client from Navotpala Tech (Bliss Co-Labs Inc.). If you are on Windows instead, see our list of Android emulators for PC. Full Android OS builds for PC replace your desktop system, while Waydroid’s container runs Android apps beside your Linux desktop.</p>
+<p>Recent findings suggest that waydroid runs a full Android system in a container, with an image currently based on Android 13. Intel and AMD GPUs get mesa passthrough, while Nvidia GPUs (except Tegra) and VMs need software rendering, so check your GPU before you install, then pick GAPPS only if you want the Play Store.</p>
+<p id="sec-end-14386">It suits Linux desktop users who want a handful of Android apps beside native ones. If an patch breaks the container, the reset sequence restores a clean image without reinstalling the package.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="run-android-15-apps-on-windows-11-with-new-wsa-next-tool-13987.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Run Android 15 Apps on Windows 11 with New WSA-Next Tool</a></li><li><a href="latest-update-i-replaced-android-autos-most-popular-apps-with-bet-14805.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: I replaced Android Auto&#x27;s most popular apps with better alternatives; now I can&#x27;t go back</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b1ddfcb8c2d47b5aa0619dd3be89711&amp;url=https%3a%2f%2fwww.techlila.com%2fwaydroid%2f&amp;c=12929395303472544350&amp;mkt=en-ca" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="i-installed-cachyos-and-fedora-on-the-same-laptop-and-one-was-cle-14387.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #14387. I installed CachyOS and Fedora on the same laptop, and </a></div>
+        <div><a href="framework-laptop-12-linux-which-distro-to-install-and-how-to-set--14385.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #14385. Framework Laptop 12 Linux: Which Distro To Install And  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="run-android-15-apps-on-windows-11-with-new-wsa-next-tool-13987.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #13987. Run Android 15 Apps on Windows 11 with New WSA-Next Tool
+        </a>
+        
+        <a href="latest-update-i-replaced-android-autos-most-popular-apps-with-bet-14805.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14805. Latest Update: I replaced Android Auto's most popular apps with better alternatives; now I can't go back
+        </a>
+        
+        <a href="android-users-alert-govt-challenges-high-risk-security-warning-ch-14897.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14897. Android Users Alert! Govt Challenges High-Risk Security Warning; Check Affected Devices, What to Do Now to Prevent Hacking
+        </a>
+        
+        <a href="how-to-run-an-ai-resident-and-a-photo-server-on-a-mac-mini-with-o-14856.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #14856. How to run an AI resident and a photo server on a Mac mini with only 16GB of RAM
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="teslas-megapacks-are-nearly-sold-out-for-2027-and-ai-data-center--14935.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14935. Tesla&#x27;s Megapacks Are Nearly Sold Out for 2027 — and AI Data Center Battery Demand Is Set to More Than Double</a></li><li style="margin-bottom:5px;"><a href="powering-ai-data-centers-lt-epss-ram-gopal-gupta-on-batteries-saf-14934.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14934. Powering AI Data Centers: L&amp;T EPS&#x27;s Ram Gopal Gupta on Batteries, Safety and Leadership</a></li><li style="margin-bottom:5px;"><a href="why-obsbots-tail-air-2-is-a-multi-camera-live-streaming-solution-14933.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14933. Why Obsbot’s Tail Air 2 Is A Multi-Camera Live Streaming Solution</a></li><li style="margin-bottom:5px;"><a href="seearmskeystone-virtual-ai-features-for-unifi-protect-cameras-14932.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14932. seeARMS/keystone: Virtual AI features for UniFi Protect cameras</a></li><li style="margin-bottom:5px;"><a href="equipping-a-new-home-with-security-cameras-for-0-monthly-why-i-ch-14931.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14931. Equipping a New Home with Security Cameras for $0 Monthly: Why I Chose 3 Wi-Fi Cameras (1 Solar + 2 100V) and Points to Note</a></li><li style="margin-bottom:5px;"><a href="arlo-essential-solar-security-camera-review-worry-free-simplicity-14930.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14930. Arlo Essential Solar Security Camera Review – Worry free simplicity</a></li><li style="margin-bottom:5px;"><a href="three-cameras-one-solar-panel-no-hardwire-job-baseus-primetrip-v2-14929.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14929. Three Cameras, One Solar Panel, No Hardwire Job: Baseus PrimeTrip V2 Pro</a></li><li style="margin-bottom:5px;"><a href="galaxy-s27-ultra-leaks-one-controversial-camera-cut-one-massive-b-14928.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14928. Galaxy S27 Ultra Leaks: One Controversial Camera Cut, One Massive Battery Win</a></li><li style="margin-bottom:5px;"><a href="xiaomi-18-packs-a-7250mah-battery-and-two-200mp-cameras-into-a-64-14927.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14927. Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone</a></li><li style="margin-bottom:5px;"><a href="is-the-iphone-18-pro-recommended-for-daily-use-a-detailed-look-at-14926.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14926. Is the iPhone 18 Pro Recommended for Daily Use? A Detailed Look at the A20 Pro, Variable Aperture Camera, and Longest Battery Life</a></li><li style="margin-bottom:5px;"><a href="top-11-3d-camera-companies-transforming-digital-imaging-14925.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14925. Top 11 3D Camera Companies Transforming Digital Imaging</a></li><li style="margin-bottom:5px;"><a href="galaxy-z-fold-9-series-and-flip-9-wont-get-fresh-cameras-unfortun-14924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #14924. Galaxy Z Fold 9 Series and Flip 9 Won&#x27;t Get Fresh Cameras… Unfortunately</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
