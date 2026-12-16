@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T10:47:41.166473",
-  "total_articles": 4476,
+  "generated_at": "2026-12-16T22:07:40.158905",
+  "total_articles": 4898,
   "by_category": {
-    "AI & Tech": 1499,
-    "Gadgets": 179,
-    "General": 1778,
-    "Business & Policy": 502,
-    "EV & Auto": 362,
-    "Hardware & Chips": 156
+    "Business & Policy": 541,
+    "General": 1936,
+    "EV & Auto": 370,
+    "AI & Tech": 1697,
+    "Hardware & Chips": 170,
+    "Gadgets": 184
   },
   "top_sources": {
-    "Bing": 4474,
+    "Bing": 4896,
     "Techradar": 1,
     "Yahoo": 1
   }
