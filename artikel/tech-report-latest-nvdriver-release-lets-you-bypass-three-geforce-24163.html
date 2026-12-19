@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Locks</title>
+    <meta name="description" content="Recent findings suggest that twelve simultaneous video streams ran with nvdriver where NVIDIA’s driver stopped at eight on the same RTX 4060. The open sour">
+    <meta name="keywords" content="tech, nvdriver, release, lets, bypass, three">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-latest-nvdriver-release-lets-you-bypass-three-geforce-24163.html">
+    <meta property="og:title" content="Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Locks">
+    <meta property="og:description" content="Recent findings suggest that twelve simultaneous video streams ran with nvdriver where NVIDIA’s driver stopped at eight on the same RTX 4060. The open sour">
+    <meta property="og:image" content="https://www.geeky-gadgets.com/wp-content/uploads/2026/12/open-source-nvidia-driver-locks.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-latest-nvdriver-release-lets-you-bypass-three-geforce-24163.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Locks", "image": ["https://www.geeky-gadgets.com/wp-content/uploads/2026/12/open-source-nvidia-driver-locks.jpg"], "datePublished": "2026-12-14T13:43:00+00:00", "dateModified": "2026-12-19T14:18:23.130330", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua30hari/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-latest-nvdriver-release-lets-you-bypass-three-geforce-24163.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua30hari/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://railfansday.github.io/artikelsemua30hari/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Locks", "item": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-latest-nvdriver-release-lets-you-bypass-three-geforce-24163.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Lock?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that twelve simultaneous video streams ran with nvdriver where NVIDIA’s driver stopped at eight on the same RTX 4060. The open source NVIDIA GPU driver also lets your consumer cards send data directly to each other instead of through system memory. These changes, reported in "}}, {"@type": "Question", "name": "What are the key details about Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Lock?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that the nvdriver project is an open source NVIDIA GPU driver that appeared on GitHub in early December, about a week before the channel discussed it. It is alpha software, and results vary by card and workload."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2026-12-14T13:43:00+00:00">
+    <meta property="article:modified_time" content="2026-12-19T14:18:23.130330">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Locks">
+    <meta name="twitter:description" content="Recent findings suggest that twelve simultaneous video streams ran with nvdriver where NVIDIA’s driver stopped at eight on the same RTX 4060. The open sour">
+    <meta name="twitter:image" content="https://www.geeky-gadgets.com/wp-content/uploads/2026/12/open-source-nvidia-driver-locks.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Locks</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 14 Dec 2026 &bull; ⏱️ 7 min read (1431 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Locks%20https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-latest-nvdriver-release-lets-you-bypass-three-geforce-24163.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Locks&url=https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-latest-nvdriver-release-lets-you-bypass-three-geforce-24163.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that twelve simultaneous video streams ran with nvdriver where NVIDIA’s driver stopped at eight on the same RTX 4060.</li><li style='margin-bottom:6px;'>Recent findings suggest that the nvdriver project is an open source NVIDIA GPU driver that appeared on GitHub in early December, about a week before the channel discussed it.</li><li style='margin-bottom:6px;'>In one week, the project moved to its own GitHub organization, gained nearly 800 code changes and grew from about 5,700 to nearly 7,900 stars, with much of the work coming from people testing their own cards.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-24163"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-24163"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-24163"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Latest Nvdriver Release Lets You Bypass Three GeForce Software Locks" loading="lazy" src="https://www.geeky-gadgets.com/wp-content/uploads/2026/12/open-source-nvidia-driver-locks.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-24163">Recent findings suggest that twelve simultaneous video streams ran with nvdriver where NVIDIA’s driver stopped at eight on the same RTX 4060. The open source NVIDIA GPU driver also lets your consumer cards send data directly to each other instead of through system memory. These changes, reported in a closer look from RepoChad, sit alongside a switch that keeps GPU memory running at its faster setting during AI work. Understand how those switches affect local AI and video workloads, and why setup details matter before you replace NVIDIA’s driver.</p>
+<p>Recent findings suggest that the nvdriver project is an open source NVIDIA GPU driver that appeared on GitHub in early December, about a week before the channel discussed it. It is alpha software, and results vary by card and workload.</p>
+<p>In one week, the project moved to its own GitHub organization, gained nearly 800 code changes and grew from about 5,700 to nearly 7,900 stars, with much of the work coming from people testing their own cards.</p>
+<p>It has been revealed that A December 7 report said Windows installation was unavailable, but version 0.2 shipped on December 9. Its claim that Linux could not display an image was already outdated: since December 4, an RTX 3080 Ti had run Counter-Strike 2 on Vulkan on a dual-4K Wayland desktop.</p>
+<p>For local AI, a language model reads its active weights from GPU memory as it writes each token. Once a model fits in VRAM, its writing speed mostly follows memory bandwidth.</p>
+<p>Sources indicate that on an idle card, the first CUDA call was two to nearly 10 times faster with nvdriver, while work releases were 5% to 14% faster and context creation was about 21% faster. Those launch and context gains are measured in microseconds and are not noticeable during model writing. Once NVIDIA’s driver was warm, the drivers reached 99.9% to 100% of each other, with matching memory bandwidth, PCIe transfers and tensor math.</p>
+<p>GeForce 16-bit tensor math with 32-bit accumulation runs at half the rate of professional cards with the same chip, and most AI work uses 32-bit accumulation. On the 4060, a hardware-protected fuse controls that rate, so the driver cannot change it alone; the separate gpu-unlock project changes it at boot.</p>
+<p>According to recent reports, together, gpu-unlock and nvdriver raised the 4060’s tensor rate from 34 to 61 teraflops, with large matrix multiplies running 66% to 81% faster. Gpu-unlock also works with NVIDIA’s driver and supports RTX 20, 30 and 40 cards, but not 50 series; it can speed up prompt processing, image generation and fine-tuning, but not writing speed.</p>
+<p>By default, NVIDIA’s driver drops the memory clock from the P0 power state to P2 when a CUDA program starts. On an RTX 4060, that changes the clock from 8,500 MHz to 8,250 MHz; nvdriver has a switch to keep it at P0.</p>
+<p>In a recent development, on that card, memory bandwidth rose from 253.75 GB/s to 261.43 GB/s, a 3% gain without overclocking. The driver also offers memory overclocking within the range set by the card’s firmware: a moderate setting reached 284.98 GB/s, while the highest tested setting reached 292.75 GB/s, gains of about 12% and 15.4%, respectively.</p>
+<p>Those are bandwidth measurements, not model-writing results. A model that fits on the card may write up to roughly as much faster as the bandwidth gain, though usually less.</p>
+<p>Recent findings suggest that repoChad recommends starting with P0, then raising the memory setting in small steps. In a V100 test, the highest setting produced incorrect output before the card hung.</p>
+<p>When you split a model across GeForce cards using NVIDIA’s driver, data passes between them through system RAM, while data-center cards can transfer directly between GPUs over PCIe. The open driver switches on direct PCIe transfers between consumer cards; the project says NVIDIA’s driver has a table of 50 rules that keeps those transfers off for them.</p>
+<p>An owner tested two RTX 5060 Ti cards, each with 16 GB, with the 33-billion-parameter Nanbeige4.3 model in Q5_K_M quantization, using llama.cpp to split every layer across both cards. Across five runs of each setup, the middle result showed 10.7% to 12% faster prompt processing: a 16,000-token prompt took 18.07 seconds through system RAM and 16.32 seconds with direct transfers. Generation rose by 1.4%, and the output was identical byte for byte.</p>
+<p>Another owner used Qwen 4 35B A3B with basalt’s NVFP4 build on the same card pair: prompt processing on a quarter-million-token prompt was a tie, while two long reasoning tasks wrote 6.5% and 9% faster, with one run each.</p>
+<p id="sec-mid-24163">That result applies to llama.cpp’s tensor split mode, where both cards share each layer. Its default layer split gives each card mostly separate layers, leaving less data to transfer.</p>
+<p>The tested setup also needs Resizable BAR switched on: with the small default memory window, the same driver build failed all 31 model tests.</p>
+<p>GeForce cards limit the number of video encoding sessions that can run at once. On an RTX 4060, NVIDIA’s driver ran eight of 12 streams before the ninth failed; nvdriver ran all 12, twice in a row.</p>
+<p>On Windows, the open driver ran 10 of 10 streams, which can matter if you use an AI machine to record, stream or run video pipelines as well.</p>
+<p>The Windows release, version 0.2.0 alpha, has a normal installer and can be removed through Settings. It requires test signing to be switched on and Secure Boot to be switched off; all Windows testing so far has run in a virtual machine on an RTX 5090, with no monitor driven from real hardware.</p>
+<p>Recent findings suggest that many anti-cheat games refuse to start without Secure Boot, and Windows 3D games do not yet run because depth handling remains unfinished. On the 5090, Qwen 4 35B A3B ran at about 57.5 tokens/s with 200,000-token context and UD-Q4_K_XL, though there is no Windows comparison against NVIDIA’s driver yet. ONNX Runtime, DirectML and Windows ML matched reference outputs.</p>
+<p>One RTX 3090 owner uses the driver daily on bare metal with two 4K monitors, Wayland, llama.cpp and World of Warcraft through Proton. The owner documented 15 problems and a fix for each; the desktop crashed until Resizable BAR was switched on, idle clocks did not drop, and Proton disabled NVIDIA Reflex because the driver had a different name.</p>
+<p>Before installation, turn on Above 4G Decoding and Resizable BAR in the BIOS, then check that the card’s BAR1 memory window matches its full VRAM. The project gives this command for the check:.</p>
+<p>Install NVIDIA’s userspace package at the exact version the project requires and hold it there: the listed versions are 580.196.07 for RTX 20-50 and 580.178.04 for older cards. A version mismatch caused a black screen in an RTX 3090 owner’s report.</p>
+<p>Recent findings suggest that most GTX 10 and 900 series cards and Tesla P40s still fail when CUDA starts, although fixes for older-card failures are landing almost daily and two GTX 1070s now run CUDA simultaneously. A Thunderbolt-enclosed GTX 750 Ti ran MiniCPM 5 Q4_K_M at about 10 tokens/s, but only after NVIDIA’s driver initialized it.</p>
+<p>The project provides an install script and an uninstall script for returning to NVIDIA’s driver. The encoder unlock and two-card switches are on by default; the P0 setting goes in /etc/modprobe.d/nvdriver.conf:.</p>
+<p>options nvidia_rs disable_cuda_p2=1.</p>
+<p>In our view, what stands out is that all three limits are software choices rather than hardware ones. That changes how we think about what a consumer card can really do, and about who gets to decide it. We would treat the headline gains as best cases, because each switch helps only certain workloads and many reports come from single owners. Warm-driver performance at 99.9% to 100% of NVIDIA’s is one reason for that caution. Check that your setup fits first, and keep an easy way back to NVIDIA’s driver.</p>
+<p>RepoChad recommends trying nvdriver on a Linux AI box with an RTX 30 or 40 card. A pair of 5060 Ti cards offers the clearest benefit for long prompts when using tensor split. Windows gamers should wait, and it is not yet a way to bring a P40 or GTX 1080 Ti back into service. On a machine you also use for work, trying it means keeping a way back to NVIDIA’s driver.</p>
+<p>Here are more detailed guides and articles that you may find helpful on NVIDIA GPUs and AI.</p>
+<p id="sec-end-24163">In a recent development, disclosure: Some of our articles include affiliate links. If you buy something through one of these links, Geeky Gadgets may earn an affiliate commission. Learn about our  Disclosure Policy.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-upcoming-details-on-openai-hardware-product-include-r-23689.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Upcoming details on OpenAI hardware product include release timing, software, more</a></li><li><a href="tech-report-openai-model-development-training-safety-testing-and--24259.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: OpenAI Model Development: Training, Safety Testing, and Release Decisions</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b26922e4a554e7a8586a064049016a6&amp;url=https%3a%2f%2fwww.geeky-gadgets.com%2fopen-source-nvidia-driver-software-locks%2f&amp;c=6653767024017210541&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="nvidias-long-awaited-shield-tv-successor-appears-in-youtube-code--24164.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #24164. NVIDIA&#x27;s long-awaited Shield TV successor appears in Yo</a></div>
+        <div><a href="nvidia-board-reveals-it-consulted-top-trump-administration-offici-24162.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #24162. Nvidia board reveals it consulted top Trump administrat &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-upcoming-details-on-openai-hardware-product-include-r-23689.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23689. Tech Report: Upcoming details on OpenAI hardware product include release timing, software, more
+        </a>
+        
+        <a href="tech-report-assurant-introduces-three-minute-battery-health-check-24992.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #24992. Tech Report: Assurant Introduces Three-Minute Battery Health Checks for Used Electric Vehicles
+        </a>
+        
+        <a href="tech-report-devops-for-small-teams-improve-software-delivery-24799.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #24799. Tech Report: DevOps for Small Teams: Improve Software Delivery
+        </a>
+        
+        <a href="haveli-investments-to-acquire-supply-chain-software-tech-giant-te-24791.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #24791. Haveli Investments To Acquire Supply Chain Software Tech giant Tecsys For C$897 Million
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="industry-news-the-10-major-travel-trends-that-will-shape-2027-25009.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25009. Industry News: The 10 Major Travel Trends That Will Shape 2027</a></li><li style="margin-bottom:5px;"><a href="industry-news-nasa-probe-finds-smoky-ribbons-protecting-our-solar-25008.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25008. Industry News: NASA probe finds smoky ribbons protecting our solar system</a></li><li style="margin-bottom:5px;"><a href="risen-advances-p-hjt-solar-cells-for-space-applications-25007.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25007. Risen Advances p-HJT Solar Cells For Space Applications</a></li><li style="margin-bottom:5px;"><a href="could-solar-panels-between-railway-tracks-transform-renewable-ene-25006.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25006. Could solar panels between railway tracks transform renewable energy?</a></li><li style="margin-bottom:5px;"><a href="what-it-takes-to-run-a-2027-low-carbon-home-behind-the-savings-fr-25005.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25005. What it takes to run a 2027 low-carbon home: Behind the savings from heat pumps, rooftop solar and smarter EV charging</a></li><li style="margin-bottom:5px;"><a href="breaking-7-questions-to-ask-if-youre-planning-solar-panels-or-ev--25004.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25004. Breaking: 7 questions to ask if you&#x27;re planning solar panels or EV for 2027</a></li><li style="margin-bottom:5px;"><a href="in-major-reversal-farm-bill-restores-funding-for-farmers-to-go-so-25003.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25003. In major reversal, Farm Bill restores funding for farmers to go solar</a></li><li style="margin-bottom:5px;"><a href="tech-report-upcoming-tariffs-wont-hit-first-solar-but-its-raising-25002.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25002. Tech Report: Upcoming tariffs won’t hit First Solar, but it’s raising panel prices anyway</a></li><li style="margin-bottom:5px;"><a href="latest-update-astronomers-have-discovered-a-upcoming-energy-sourc-25001.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25001. Latest Update: Astronomers Have Discovered a Upcoming Energy Source Driving the Solar Wind</a></li><li style="margin-bottom:5px;"><a href="the-africa-solar-mini-grids-market-2026-2036-158-cagr-driven-by-m-25000.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #25000. The Africa Solar Mini-Grids Market 2026-2036 | 15.8% CAGR Driven by Mission 300, Solar-Plus-Storage, and Productive Use Investment</a></li><li style="margin-bottom:5px;"><a href="were-residential-solar-experts-correct-in-their-predictions-about-24999.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #24999. Were residential solar experts correct in their predictions about the trends of 2026?</a></li><li style="margin-bottom:5px;"><a href="industry-news-first-solar-is-down-46-in-2026-ubs-says-it-could-do-24998.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #24998. Industry News: First Solar Is Down 46% in 2026: UBS Says It Could Double in the Next 12 Months</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
