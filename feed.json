@@ -5,331 +5,331 @@
   "feed_url": "https://railfansday.github.io/artikelsemua30hari/feed.json",
   "items": [
     {
-      "id": "20579",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/microsoft-ai-product-lead-says-react-is-dead-in-the-ai-era-though-20579.html",
-      "title": "Microsoft AI product lead says React is dead in the AI era, though Microsoft’s Teams app is built on React",
-      "content_text": "Recent findings suggest that nicolas Bustamante, who leads Microsoft’s latest AI feed in Outlook and the Copilot app, says coding agents will drop React, choose Solid, and push the rest of the software industry towards Rust, starting next year. The way he sees it, React was on top for a while because millions of developers already knew it, and an AI agent has no such loyalty. Of course, it’s a prediction by a Microsoft employee who works in AI, so take it however you want it. The software giant ",
-      "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-Copilot-lead-Nicolas-Bustamante-predicts-AI-agents-will-replace-React-with-Solid-and-Rust-in-2027.jpg",
-      "date_published": "2026-12-13T09:50:18+00:00",
+      "id": "21994",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/ai-wont-fix-broken-devops-why-observability-comes-first-21994.html",
+      "title": "AI won’t fix broken DevOps – why observability comes first",
+      "content_text": "While AI agents can improve IT resilience, they won’t fix a weak software delivery pipeline, says an experienced SRE and field CTO. AI agents' ability to write code and identify proactive ways to shore up system resilience has improved significantly over the last year, but teams that don’t already have healthy delivery pipelines won't be able to use them effectively, according to one expert. Industry observers note that liz Fong-Jones, a technical fellow at observability software vendor Honeycom",
+      "image": "https://imgproxy.divecdn.com/y0Gr8frTskrO0WI8HMMDCR_mKzPspxQCxuJ7pS2lUIY/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TZWN1cmVfQ29kZS5qcGc=.webp",
+      "date_published": "2026-12-18",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "20578",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/meta-launches-muse-realtime-voice-speech-model-20578.html",
-      "title": "Meta launches Muse Realtime Voice speech model",
-      "content_text": "UPDATED 16:23 EST / DECEMBER 17 2026. Meta Platforms Inc. today introduced a latest artificial intelligence model that takes verbal instructions as input and generates synthetic speech in response. According to recent reports, muse Realtime Voice, as it’s called, starts replying to user requests in a few hundred milliseconds. That makes it suitable for applications that require the ability to swiftly respond to verbal inquiries. An online retailer, for example, could use Muse Realtime Voice to p",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Meta.png",
-      "date_published": "2026-12-17T21:23:50+00:00",
+      "id": "21993",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/cloud-architect-addresses-data-bottleneck-in-financial-services-p-21993.html",
+      "title": "Cloud Architect Addresses Data Bottleneck in Financial Services Platform",
+      "content_text": "A cloud data platform may perform well during testing but face significant performance issues when exposed to the demands of live production workloads. For financial institutions, resolving such problems requires careful attention to system availability, data security and operational continuity. Industry observers note that jananee Hariharan, a cloud and DevOps architect working in financial services, encountered this challenge while managing a cloud data platform that developed performance comp",
+      "image": "https://img.republicworld.com/all_images/artificial-intelligence-1735901022266-16_9.webp",
+      "date_published": "2026-12-14T17:41:45+05:30",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "20577",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/breaking-should-instagram-and-whatsapp-going-down-during-a-micros-20577.html",
-      "title": "Breaking: Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
-      "content_text": "Microsoft's multi-region Azure outage lasted roughly 11 hours, yet investors shrugged, with Microsoft and Meta shares trading fractionally lower before the open. Neither Microsoft nor Meta has confirmed a link between the Azure failure and the Instagram and WhatsApp disruptions, or disclosed any financial impact. One outage is small next to Azure's $33 billion quarterly revenue, so repeat incidents, service credits, or a departing customer would be needed to matter. Read: Building a portfolio an",
-      "image": "https://s.yimg.com/lo/mysterio/api/eff764c9cde61fe8b2465daaa67778e18ec907cb0ce74801be98c6e0a13b9753/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F0760ae82762c3c9f122bbca3aff5cbdb.jpg",
-      "date_published": "2026-12-14T04:19:00",
+      "id": "21992",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/devops-for-small-teams-improve-software-delivery-21992.html",
+      "title": "DevOps for Small Teams: Improve Software Delivery",
+      "content_text": "Disclaimer: We may earn a commission if you make any purchase by clicking our links. Please see our detailed guide here. DevOps helps small development teams improve software delivery without complex infrastructure. Git workflows, continuous integration, and automated testing reduce errors and repetitive work. Repeatable deployments and Infrastructure as Code improve consistency across environments. Shared responsibility, monitoring, and gradual automation support long-term reliability. DevOps f",
+      "image": "https://techgenyz.com/wp-content/uploads/2026/11/image-32-1.webp",
+      "date_published": "2026-12-14T08:30:00+05:30",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "20576",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/four-states-sue-ai-labs-over-frontier-model-safety-practices-20576.html",
-      "title": "Four states sue AI labs over frontier model safety practices",
-      "content_text": "UPDATED 16:30 EST / DECEMBER 16 2026. A group of four state attorneys general has sued the world’s largest artificial intelligence labs over their safety practices. It has been revealed that the attorneys general of Latest Hampshire, New Mexico, Kentucky and Rhode Island filed the complaint today with the latter state’s federal district court. The lawsuit names nine companies as defendants. The group includes Anthropic PBC, OpenAI Group PBC, Google LLC, Meta Platforms Inc., SpaceX Corp. and seve",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/AI-1.png",
-      "date_published": "2026-12-16T21:30:58+00:00",
+      "id": "21991",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/australia-devops-market-forecast-to-grow-from-aud-110-billion-202-21991.html",
+      "title": "Australia DevOps Market Forecast to Grow from AUD 1.10 Billion (2025) to AUD 3.41 Billion by 2035, Profiling Atlassian, GitHub, GitLab & 6 Other Key Players",
+      "content_text": "AI-assisted coding, platform consolidation and data residency rules are lifting DevOps spending, with DevSecOps the fastest-growing tool category at 15.5% and Queensland the fastest-growing state. Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Australia DevOps Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. Australia DevOps Market Forecast to Reach AUD 3.41 Billion by 2035 as AI and Security Investment Accelerate. I",
+      "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "date_published": "2026-12-16T04:00:00",
       "tags": [
-        "AI & Tech"
+        "Business & Policy"
       ]
     },
     {
-      "id": "20575",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-meta-adds-muse-ai-agent-to-apple-watch-with-text-di-20575.html",
-      "title": "Latest Update: Meta Adds Muse AI Agent to Apple Watch With Text, Dictation, and Calling",
-      "content_text": "Meta’s Muse AI agent lands on Apple Watch via a watchOS 9 companion app supporting text, dictation, and direct calls. In a recent development, meta updated the iOS Muse app to include an Apple Watch companion app, giving users access to the AI agent directly from their wrist. The update requires watchOS 9.0 or later, according to the App Store listing. According to recent reports, from the watch, you can interact with Muse by typing, dictating, or placing a call to the agent within the app. A Me",
-      "image": "https://www.gadgetreview.com/wp-content/uploads/Meta-Adds-Muse-AI-Agent-to-Apple-Watch-With-Text-Dictation-and-Calling-scaled.jpg",
-      "date_published": "2026-12-14T16:00:00",
+      "id": "21990",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/devops-governance-balancing-control-and-innovation-21990.html",
+      "title": "DevOps governance: Balancing control and innovation",
+      "content_text": "DevOps governance embeds security and compliance in tech processes, balancing innovation with accountability to manage risks effectively. Sources indicate that in today's complex, technology-driven business world, the process can be as crucial as the product. Understanding and managing how a business operates, develops, manages risk, establishes accountability and achieves its goals is a core element of governance. According to recent reports, as modern business accelerates and risks increase, t",
+      "image": "https://imgproxy.divecdn.com/0OeVoyCSFMpKpud6mlVw57xTEa6tH8-Lr7ZSdXLBRKw/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI4NzY0NTY5LmpwZw==.webp",
+      "date_published": "2026-12-17",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "20574",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/metas-muse-keeps-4-in-10-fresh-customers-after-a-week-about-3x-ri-20574.html",
-      "title": "Meta’s Muse Keeps 4 in 10 Fresh Customers After a Week, About 3x Rival Apps, per Citi. Meta’s AI Push Is Sticking",
-      "content_text": "Citi finds that 4 in 10 Americans who try Meta's Muse are still using it a week later, about 3x the rate of rival apps. Because people keep using Muse, Meta's AI spending looks more likely to pay off than skeptics expect. The main risks are capex that now tops Meta's cash from operations and a UK investigation into how Muse spreads through WhatsApp. Apple's latest Siri AI competes for the same iPhone users, and Arista sells Meta networking gear for its buildout. It has been revealed that meta Pl",
-      "image": "https://s.yimg.com/lo/mysterio/api/e4915c20da5d8fa99c21b03bbc3bf4aef30de5194b8746d8962814e44b21f0e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F1f28a2f8a8994435fba19c0b3bb1a9b9.png",
-      "date_published": "2026-12-14T08:03:00",
+      "id": "21989",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/data-centers-growing-electricity-demand-could-strain-western-wate-21989.html",
+      "title": "Data centers’ growing electricity demand could strain Western water resources, newly introduced study finds",
+      "content_text": "That’s a key finding from an updated analysis by scientists at the Reno-based Desert Research Institute, who examined how much water and electricity Nevada’s growing data center industry could require over the next decade. In a recent development, by 2036, scientists estimate, latest data centers in Nevada could collectively consume nearly as much electricity in a year as the entire state generated in 2024. The projection is based on the latest long-term resource blueprint from NV Energy, the st",
+      "image": "https://npr.brightspotcdn.com/dims4/default/3a05286/2147483647/strip/true/crop/3000x1575+0+377/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F98%2F2c%2Fb589cdc04f89a18d8309c012cab0%2Ftric-google-campus-entrance.jpg",
+      "date_published": "2026-12-17T16:44:18.708",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "20573",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/meta-data-center-fuels-75k-plus-louisiana-teacher-bonuses-20573.html",
-      "title": "Meta data center fuels $75K-plus Louisiana teacher bonuses",
-      "content_text": "Construction is ongoing at Meta's $50 billion data center in Richland Parish, La. Source: USA TODAY Network. Industry observers note that KEY TAKEAWAYS:\n\nSome Richland Parish teachers will receive more than $75,000 in bonuses in 2026. Certified teachers are set to receive a second bonus of $26,422. Northeast Louisiana sales tax collections have nearly quadrupled since 2024 to $370 million. Louisiana regulators approved $15 billion in Entergy power infrastructure to support Meta’s data center. Re",
-      "image": "https://neworleanscitybusiness.com/files/2026/12/4.-2026-12-17T162928Z_322244968_MT1USDAYNETLAP93277931007_FRTPIP_4_USA-TODAY-NETWORK-650x400.jpg",
-      "date_published": "2026-12-18T16:35:21+00:00",
+      "id": "21988",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/data-center-report-calls-for-more-solutions-to-study-air-pollutio-21988.html",
+      "title": "Data center report calls for more solutions to study air pollution, community impact",
+      "content_text": "VIRGINIA (DC News Now) — Virginia's growing data center industry is raising fresh questions about air quality and pollution and whether the state is doing enough to combat the environmental effects. According to Pew Research Center, Virginia leads the country in planned data centers as of April 2026, with more expected for construction. First reported by WRIC ABC 8News in Richmond, the numbers are growing; Virginia's ballooning data center industry is raising new questions about air quality and ",
+      "image": "https://s.yimg.com/lo/mysterio/api/b86f41abfc7d2bca953763d5f76edc208f17d88a6e075fe04d9df576b8fb6f2e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwdvm_articles_310%2Fec83947151ad267147407e382516add6.jpg_up.jpg",
+      "date_published": "2026-12-15T19:54:00",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "20572",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/meta-suspends-muse-sharing-after-ceo-reviews-loan-files-and-execu-20572.html",
-      "title": "Meta Suspends Muse Sharing After CEO Reviews, Loan Files, and Executive Search Notes Surface",
-      "content_text": "Claroc found 6,800 exposed Muse share hostnames in a commercial DNS dataset, leaking CEO reviews and loan files to anyone with a browser. A marketing organization’s confidential files exposed , a revenue review meant for its CEO. A small-business loan application. An employee vacation calendar. A real-estate report containing property addresses, mortgage figures, and income data. These were among the documents accessible through Meta’s Muse AI sharing feature before the company suspended it on O",
-      "image": "https://www.gadgetreview.com/wp-content/uploads/Metas-Muse.jpg",
-      "date_published": "2026-12-14T16:00:00",
+      "id": "21987",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/why-healthcare-data-access-is-only-the-beginning-21987.html",
+      "title": "Why Healthcare Data Access Is Only The Beginning",
+      "content_text": "Irina Shymko | CEO at Langate EMEA | Introducing innovations and transforming business in Europe/America | Lecturer, mentor, advisor. ​Healthcare leaders often hear that once their organization can access its electronic health record (EHR) data, better reporting, custom applications and AI tools will follow. Access matters, but it leaves a difficult question unanswered: Can the organization trust that data enough to build a business process around it?​​. I experienced this with ​a service that p",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6957c5351c738457a972eeaf/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-15T21:00:00",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "20571",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/meta-drops-chatbot-fee-in-europe-not-brazil-20571.html",
-      "title": "Meta Drops Chatbot Fee in Europe, Not Brazil",
-      "content_text": "Regulators in Brazil, Europe and Britain are pressing Meta on the same question: who gets to put an AI assistant inside WhatsApp, and at what price. BRAZIL · BIG TECH & COMPETITION. In a recent development, rival AI chatbots now use WhatsApp free in Europe and Turkey but still pay Meta for every reply in Brazil, Meta’s own price list for AI providers shows. Brazil’s competition regulator, known as Cade, says the gap strengthens its case that Meta is defying an order to open the app to rivals. Ac",
-      "image": "https://www.riotimesonline.com/wp-content/uploads/2026/12/brasilia-esplanada-ministries-view-senado-federal.jpg",
-      "date_published": "2026-12-14T15:21:16+00:00",
+      "id": "21986",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/database-security-is-now-a-continuous-engineering-problem-not-jus-21986.html",
+      "title": "Database security is now a continuous engineering problem, not just a patching exercise, indicates Broadcom",
+      "content_text": "Open source data engines are becoming more prevalent within enterprises, making them enticing targets for threat actors. To compound the problem, frontier AI models are finding vulnerabilities in mature code faster, and in greater numbers, than ever before, so security advisories just keep piling up. This confluence of factors requires a continuous security loop, according to Broadcom. The tech giant’s updated TrueSource Data Services offering carries each security fix from discovery to producti",
+      "image": "https://www.infoworld.com/wp-content/uploads/2026/08/4216658-0-39939100-1788222837-broadcom-sign-100944999-orig.jpg?quality=50&strip=all&w=1024",
+      "date_published": "December 17, 2026",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "20570",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-about-60-billion-of-metas-business-is-commercialize-20570.html",
-      "title": "Industry News: About $60 Billion of Meta’s Business Is “Commercialized Regret,” per Derek Thompson. That’s a Massive Risk for Meta",
-      "content_text": "Writer Derek Thompson estimates that about $60 billion of Meta's revenue comes from time people wish they'd spent elsewhere, which he calls \"commercialized regret.\". That regret hasn't slowed Meta's ad growth, but youth-safety lawsuits pushed its legal accruals to $19.9 billion at Sept. 30, from $7.3 billion at the end of 2025. Alphabet's YouTube and Snap face the same lawsuits, though YouTube ads bring in less than 9% of Alphabet's revenue. At 20.9x forward earnings, just under its five-year av",
-      "image": "https://s.yimg.com/lo/mysterio/api/ccd85c8673cfdfb38fac43df85d179df0e365f0b64490eac2ec69f385c671f0c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F0272b515d6a864149e9a000cee5d9a03",
+      "id": "21985",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/minneapolis-council-unanimously-passes-revised-data-center-regula-21985.html",
+      "title": "Minneapolis council unanimously passes revised data center regulations",
+      "content_text": "Thanks for liking this story! We have added it to a list of your favorite stories. The Minneapolis City Council unanimously approved new rules Thursday that would limit new data centers to existing buildings downtown and cap their size. The next stop is the mayor’s desk. “This newly introduced industry will be welcomed in downtown. It will not be welcomed in the neighborhoods,” council member Michael Rainville, Ward 3, noted Thursday. “That is the compromise that this is.”. Sources indicate that",
+      "image": "https://img.apmcdn.org/9133b9eb48be6121fe0a721a5a807794aa5cc72a/widescreen/48ea7f-20261111-community-members-gather-for-the-no-data-center-rally03-2000.jpg",
+      "date_published": "2026-12-17T05:39:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21984",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/some-not-satisfied-with-louisvilles-new-data-center-regulations-21984.html",
+      "title": "Some not satisfied with Louisville’s new data center regulations",
+      "content_text": "In a recent development, LOUISVILLE, Ky. — Large scale data centers are now effectively banned in Jefferson County after Louisville's Metro Council passed upcoming regulations Thursday night, which cap their size at 500,000 square feet. Additional regulations were added for projects smaller than that. Sources indicate that the city's lone hyperscale data center, currently under construction on Camp Ground Rd. in far western Louisville, won't be affected by the newly introduced rules. Sydney Manf",
+      "image": "https://s7d2.scene7.com/is/image/TWCNews/louisville_data_center_moratorium_ky_0814_1786682118411",
+      "date_published": "2026-12-18T16:17:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21983",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/data-center-impact-on-farmland-is-a-topic-of-national-interest-21983.html",
+      "title": "Data center impact on farmland is a topic of national interest",
+      "content_text": "Tor Tolhurst, assistant professor in the Department of Agricultural, Food and Resource Economics at Michigan State University, has made the rounds this fall sharing the latest on farmland values with producers and landowners in Michigan. Without prompting, the question that keeps coming up is related to how data centers are impacting farmland values. Those same large, flat parcels near roads and power lines that farmers use are also what data center developers are looking for. In a recent develo",
+      "image": "https://cdn.forumcomm.com/dims4/default/f8fa64e/2147483647/strip/true/crop/1050x617+0+0/resize/1814x1066!/quality/90/?url=https%3A%2F%2Fforum-communications-production-web.s3.us-west-2.amazonaws.com%2Fbrightspot%2Fdc%2Fcf%2Fc69003d84f80855967ff872eb3c0%2Felectricload.png",
+      "date_published": "2026-12-14T11:30:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21982",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/mind-the-gap-why-data-strategy-fails-between-the-people-who-keep--21982.html",
+      "title": "Mind the Gap: Why Data Strategy Fails Between the People Who Keep Data and the People Who Use It",
+      "content_text": "Industry observers note that ask almost any enterprise a simple question, “Who has permission to access which data?” and watch what happens. IT can tell you where the data lives: which arrays, which clouds, and which shares. The business can tell you what it needs: the customer records for the quarterly review, the design files for the next product launch. But ask who should be able to open a given file, and why, and the room goes quiet. Nobody owns the space in between. That silence is not a te",
+      "image": "https://www.dbta.com/images/social-logo-2019.png",
+      "date_published": "2026-12-14",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21981",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-ed-traces-rs-14000-crore-in-crypto-transactions-findi-21981.html",
+      "title": "Tech Report: ED traces Rs 14,000 crore in crypto transactions; findings could shape India's crypto regulations",
+      "content_text": "The Enforcement Directorate (ED) has traced crypto asset transactions worth at least Rs 14,000 crore across a dozen exchanges and Web3 firms so far in 2026 that allegedly violated the Foreign Exchange Management Act (FEMA), 1999, according to data from blockchain education trust Digital South. Industry observers note that the recent raids involved major Web3 companies, including Mudrex, Saber Money, CoinDCX, Transak and Delta Exchange, among others. The investigative agency cited alleged unautho",
+      "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261127050857_Cryptocurrency-Coins-in-Golden-Focus.png",
+      "date_published": "2026-12-17T20:09:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21980",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-defi-doesnt-eliminate-intermediariesit-changes-their--21980.html",
+      "title": "Tech Report: DeFi doesn’t eliminate intermediaries—it changes their roles",
+      "content_text": "By Gavin Lucas, Author. CoinGeek writer covering blockchain, digital assets, payments, fintech, iGaming and emerging technology. TL;DR: Much of the discussion about DeFi has focused on eliminating financial intermediaries. However, while smart contracts can automate many of the functions traditionally performed by financial institutions, the economic need for those functions hasn’t disappeared. Programmable financial agreements could allow businesses and individuals to specialize in providing di",
+      "image": "https://coingeek.com/wp-content/uploads/2026/12/DEFI-Illustration.webp",
+      "date_published": "2026-12-15T12:00:00+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21979",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-usdt-reports-significant-defi-growth-surpassing-com-21979.html",
+      "title": "Industry News: USDT Reports Significant DeFi Growth, Surpassing Competitors",
+      "content_text": "By Ayanfe FakunleLinkedInTwitterDecember 17, 2026 · 2 Min. Industry observers note that USDT leads stablecoins with $113.1M growth in DeFi TVL. This surge highlights increasing adoption in decentralized finance. TelegramTwitterFacebookLinkedInWhatsApp. Summary is AI generated, newsroom reviewed. USDT has emerged as the leader in decentralized finance (DeFi) total value locked (TVL) growth over the past 30 days, adding $113.1 million. This shift was highlighted by influential commentator @tokente",
+      "image": "https://coinfomania.com/wp-content/uploads/trend-banner-2aa7d2dd-1eed-4b85-9d88-0634e1fe451f-1797516464192.webp",
+      "date_published": "2026-12-17T14:08:25+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21978",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-crypto-market-today-dec-17-bitcoin-surges-45-as-eth-21978.html",
+      "title": "Industry News: Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
+      "content_text": "By RJ Fulton – Dec 17, 2026 at 5:44PM EST. According to recent reports, as of early evening on Thursday, Dec. 17, Bitcoin (BTC +4.54%) climbed 4.50% to $45,960.41, Ethereum (ETH +9.62%) surged 9.60% to $1,489.11, and Solana (SOL +7.24%) gained 6.84% to $57.86 as cryptocurrencies staged a broad recovery alongside a powerful rally in technology stocks. In a recent development, ethereum led the rebound following a December 16 statement from Securities and Exchange Commission (SEC) staff clarifying ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F134c26a468c3f3b6587f13c11dc9855393c31419-2386x1256.jpg&w=1200&op=resize",
+      "date_published": "2026-12-17T22:44:06Z",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "21977",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/b2binpay-grows-client-turnover-by-50-in-2026-and-launches-its-fir-21977.html",
+      "title": "B2BINPAY Grows Client Turnover by 50% in 2026 and Launches Its First Non-Custodial Product",
+      "content_text": "Sources indicate that stablecoin payments reached at least $401 billion in the first eight months of 2026, up 42% year-on-year, according to a recent report by Alvarez & Marsal. Businesses received an estimated 58–64% of this volume, illustrating the growing role of digital assets in commercial payment operations. The 2026 results of B2BINPAY, a crypto payment processing solution for businesses, reflect the same trend. Between January and November, the tech giant recorded a 50% year-on-year incr",
+      "image": "https://images.financemagnates.com/images/B2BINPAY%20Grows%20Client%20Turnover%20by%2050%25%20in%202026%20and%20Launches%20Its%20First%20Non-Custodial%20Product_id_f98e5390-e6fa-4a42-96fe-e08f4424f696_size900.jpeg",
+      "date_published": "2026-12-17T04:14:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21976",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/defi-development-corp-highlights-its-longest-sol-accumulation-str-21976.html",
+      "title": "DeFi Development Corp. Highlights Its Longest SOL Accumulation Streak and CHAD’s First Close at Par in October & November 2026 Recap",
+      "content_text": "BOCA RATON, FL, Dec. 14, 2026 (GLOBE NEWSWIRE) -- DeFi Development Corp. (Nasdaq: DFDV) (the \"Tech giant\" or \"DeFi Dev Corp.\"), the first U.S. public company with a treasury strategy built to accumulate and compound Solana (\"SOL\"), today released its October & November 2026 Recap, \"Par Is the Product.” The recap details how DFDV added SOL to its treasury every week through the market decline and why CHAD’s ability to trade near its $10 stated amount matters to common shareholders. In a recent de",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/14/1349033.jpg",
+      "date_published": "2026-12-15T05:16:01+08:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21975",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/the-sec-draws-the-line-at-who-controls-your-defi-lending-pool-21975.html",
+      "title": "The SEC Draws the Line at Who Controls Your DeFi Lending Pool",
+      "content_text": "In 2022, a whole lot of people went from wondering how much interest they were going to earn on their Bitcoin to wondering how much of their Bitcoin they were going to get back. They had trusted the guys running Celsius, Voyager and BlockFi with their money, and all three companies froze withdrawals. Now imagine I told you that I had found an amazing decentralized lending platform and felt comfortable using it because I personally knew the guys making all the decisions with my money. I would hop",
+      "image": "https://s.yimg.com/lo/mysterio/api/b9ec09f53ccdf9c58c239e8c2fde33a4bf21ef0f23d53265d7abb4ace6fa4d09/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_wolf_den_382%2F6954c0dbe087332542e32d4fb1d4b74c.jpg",
+      "date_published": "2026-12-18T04:02:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "21974",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/sp-ranks-ethereum-lowest-risk-for-defi-lending-ahead-of-solana-an-21974.html",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "content_text": "S&P Global Ratings has ranked Ethereum as the least risky of four major blockchains used for decentralized finance (DeFi) lending, as the value of assets held in protocols has fallen by about two-thirds from its peak. In a Dec. 16 report, the credit ratings agency gave Ethereum a score of 1 on a scale of 1 to 6, where 1 represents the lowest risk. Solana and Arbitrum both received a score of 2, while Coinbase’s Base received a 3. The scores are part of S&P’s broader framework for assessing the r",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "date_published": "2026-12-17T04:05:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21973",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/nantx-receives-finra-approval-to-operate-blockchain-trading-syste-21973.html",
+      "title": "NantX Receives FINRA Approval to Operate Blockchain Trading System for NYSE and Nasdaq Shares",
+      "content_text": "It has been revealed that this is read by an automated voice. Please report any challenges or inconsistencies here. In a recent development, investors will soon be able to trade eligible NYSE- and Nasdaq-listed stocks on a blockchain, settling instantly in U.S. dollars and holding the actual shares, not a synthetic token. Recent findings suggest that nant Global Finance, Inc. remarked today that FINRA has approved its wholly owned subsidiary NantX Global Capital, LLC (formerly Arkonis Capital) t",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/69f5fc2/2147483647/strip/true/crop/1350x709+0+186/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F63%2F51%2Ff8b1cb3f4411a47222769c52a771%2Fnant-global-finance.jpg",
+      "date_published": "2026-12-16T17:00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21972",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/bnb-chain-publishes-privacy-whitepaper-outlining-selective-visibi-21972.html",
+      "title": "BNB Chain publishes privacy whitepaper outlining selective visibility for payments",
+      "content_text": "The design describes a native shielded pool where the network verifies transactions without exposing who paid whom, or how much. Mon 14 Dec 2026 · 07:26 EST\n·\n                            3 min read. In                                 Altcoins. Public blockchains are good at proving a payment happened. They are worse at keeping everything else about that payment private. BNB Chain wants to change that. The network has released a privacy whitepaper that sets out a selective-visibility model for bl",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/14072626/library-bnb-chain-publishes-privacy-whitepaper-outlining-selecti.jpg",
+      "date_published": "2026-12-14T12:26:31+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21971",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/rollercoin-wins-game-of-the-year-and-best-mobile-game-at-playtoea-21971.html",
+      "title": "RollerCoin wins Game of the Year and Best Mobile Game at PlayToEarn Awards 2026",
+      "content_text": "Commissioned·Disclaimer: Press release commissioned by our commercial partners. Wed 16 Dec 2026 · 07:27 EST\n·\n                            2 min read. In                                 Press Release. San Jose, Costa Rica, December 16th, 2026, Chainwire. RollerCoin, a play-to-earn game built around virtual crypto mining, has won Game of the Year and Best Mobile Game at the PlayToEarn Blockchain Game Awards 2026. Blockchain Game Awards 2026. According to recent reports, the sixth annual awards rec",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/16072741/unnamed_1797423855ySOURYBO8x.jpg",
+      "date_published": "2026-12-16T12:27:46+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21970",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/how-uk-businesses-are-putting-blockchain-to-work-in-2026-21970.html",
+      "title": "How UK Businesses Are Putting Blockchain to Work in 2026",
+      "content_text": "British businesses are exploring blockchain technology for everything from digital settlement to shared transaction records and programmable financial services. The arrival of a latest crypto coin may grab attention in the digital asset world, but for UK enterprises, the bigger story is how blockchain infrastructure is moving into everyday commercial work. From London fintech firms to high street banks, the conversation has turned practical. It has been revealed that lloyds Banking Group has bee",
+      "image": "https://d.ibtimes.co.uk/en/full/1850255/cubes.jpg",
+      "date_published": "2026-12-14T09:41:30+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21969",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/robinhood-chain-leads-2026-blockchain-launches-with-946m-in-tvl-21969.html",
+      "title": "Robinhood Chain leads 2026 blockchain launches with $946M in TVL",
+      "content_text": "The brokerage's Ethereum layer 2 holds the most locked capital of any network launched this year, with lending doing most of the work. Thu 17 Dec 2026 · 09:23 EST\n·\n                            2 min read. In                                 Altcoins. Robinhood Chain now holds $946 million in total value locked, more than any other blockchain debuted in 2026. The figure comes from Cointelegraph, and it puts a retail brokerage at the top of this year’s fresh chains. It has been revealed that robinh",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/17092301/library-robinhood-chain-leads-2026-blockchain-launches-with-946m.jpg",
+      "date_published": "2026-12-17T14:23:11+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21968",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/binance-unveils-quantum-security-roadmap-to-protect-crypto-assets-21968.html",
+      "title": "Binance Unveils Quantum Security Roadmap to Protect Crypto Assets, Commits US$10M to Industry Upgrades",
+      "content_text": "Industry observers note that binance announced a security roadmap on December 17, 2026, to safeguard cryptocurrency holdings against emerging quantum computing threats. The initiative includes infrastructure upgrades, cold wallet migration and financial assistance for blockchain projects developing quantum-resistant technologies. The cryptocurrency exchange has completed approximately 80% of its initial infrastructure improvements, while 57 listed cryptocurrency projects have expressed interest ",
+      "image": "https://media.assettype.com/analyticsinsight%2F2026-12-18%2Ftmiw3uu5%2FHow-Binance-Plans-to-Protect-Billions-in-Crypto-From-Quantum-Threats-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "date_published": "2026-12-18T01:10:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "21967",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/hyperlink-infosystem-explores-the-potential-of-blockchain-technol-21967.html",
+      "title": "Hyperlink InfoSystem Explores the Potential of Blockchain Technology for Secure and Transparent Business Applications",
+      "content_text": "LATEST YORK and LOS ANGELES, Dec. 17, 2026 /PRNewswire/ -- Blockchain technology is gaining attention across industries as businesses look for more secure, transparent, and reliable ways to manage digital transactions and information. Beyond its association with cryptocurrencies, blockchain offers practical applications in supply chain management, financial services, digital identity verification, asset tracking, and automated business processes. Its distributed ledger architecture enables parti",
+      "image": "https://s.yimg.com/lo/mysterio/api/5910ae87a4bb4d82bc2219db2259de8dc0b4afe608330fdcd9473656d35860b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F062d357e0b5e3225cf4a8085a649bdcb.jpg",
       "date_published": "2026-12-17T05:30:00",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "20569",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-meta-vs-ofcom-uk-court-rules-on-online-safety-fees--20569.html",
-      "title": "Industry News: Meta vs Ofcom: UK court rules on Online Safety fees and fines",
-      "content_text": "Meta has once again suffered a legal setback in its battle with UK regulator Ofcom over Online Safety fees and fines. The owner of Facebook and Instagram challenged UK's media regulator, Ofcom, regarding how the agency calculates regulatory fees and potential fines under the Online Safety Act. According to recent reports, but according to a judgement published on Friday, a London court dismissed Meta’s challenge against Ofcom. As per the court ruling, the regulator’s methodology is lawful and pr",
-      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-18/1428158_035257_updates.jpg",
-      "date_published": "2026-12-18T15:52:00+05:00",
+      "id": "21966",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-bnb-chains-fresh-l1-achieves-100k-tps-in-devnet-3-ben-21966.html",
+      "title": "Tech Report: BNB Chain's Fresh L1 Achieves 100K TPS in Devnet-3 Benchmark",
+      "content_text": "Recent findings suggest that BNB Chain’s next-generation Layer 1 blockchain, referred to as Fresh L1, demonstrated significant performance capabilities during its Devnet-3 benchmark, processing over 100,000 native transfers per second (TPS). The test, conducted with four validators under sustained load, also achieved a median block time of 200 milliseconds, highlighting the system's scalability and efficiency. Industry observers note that the Devnet-3 test environment included 50 million user ac",
+      "image": "https://image.blockchain.news:443/features/B73CD1F731C6E889776A7BE12205A31390A16E0F143676FA621ADD98BF0AB014.jpg",
+      "date_published": "2026-12-16T15:41:09.0451075",
       "tags": [
-        "AI & Tech"
+        "General"
       ]
     },
     {
-      "id": "20568",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/metas-advertising-business-could-deliver-a-bigger-surprise-than-i-20568.html",
-      "title": "Meta’s Advertising Business Could Deliver a Bigger Surprise Than Its AI Spending",
-      "content_text": "Price Targets desk. Editor: Vandita Jadeja. This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. It has been revealed that meta Platforms (NASDAQ:META | META Price Prediction) closed at $657.72 on December 15. The 24/7 Wall St. price target sits at $810.77, which implies 23.3% upside over the next 12 months. The model rates the stock a buy with high confidence. Most of the debate about Meta has centered on ",
-      "image": "https://247wallst.com/wp-content/uploads/2022/01/imageForEntry9-MhS.jpg",
-      "date_published": "2026-12-16T13:17:11+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20567",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-metas-muse-ai-agent-takes-on-ads-marketing-for-smal-20567.html",
-      "title": "Latest Update: Meta’s Muse AI Agent Takes On Ads & Marketing For Small Businesses",
-      "content_text": "Running a small business is hard enough without a marketing team, and Meta is hoping to lighten the load by bringing its Muse AI agent to local operators to help create and schedule ads on Meta apps, analyse customer feedback and do the marketing for them. The move builds on the launch of Meta’s personal AI agent Muse in Australia in November, with the company now expanding its capabilities to better support small business owners. While the consumer version of Muse connects with everyday apps an",
-      "image": "https://www.bandt.com.au/information/uploads/2026/12/meta-muse-for-smbs.jpg",
-      "date_published": "2026-12-10T23:11:59+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20566",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/musk-asking-grok-bot-first-will-save-you-thousands-of-dollars-met-20566.html",
-      "title": "Musk: Asking Grok Bot First “Will Save You Thousands of Dollars.” Meta’s Muse Got There First",
-      "content_text": "Industry observers note that elon Musk wants SpaceX's Grok to research shoppers' purchases, but Meta's Muse agent is already the No. 1 free iPhone app across the EU. It has been revealed that one forecast puts agent shopping at $45 billion of yearly take by 2030, split among five or more players. That's small next to SpaceX's and Meta's expected revenue. Shopify looks like the steadier way to own agent shopping, whichever agent wins. Pinterest's flat European revenue is the number to watch as ag",
-      "image": "https://s.yimg.com/lo/mysterio/api/f528188519025a2d92622946ac368519be5b1dc16372346e02b5847711ea07ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F037253835019dbdf8672fc8b6625b197",
-      "date_published": "2026-12-14T06:47:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20565",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/meta-states-it-wasnt-a-cyberattack-what-we-know-and-dont-about-th-20565.html",
-      "title": "Meta States It Wasn’t a Cyberattack: What We Know, and Don’t, About the Instagram and WhatsApp Outage",
-      "content_text": "Sources indicate that andy Stone, Meta's vice president of communications, addressed the outage in a post on X, saying \"a technical problem in an internal system\" had disrupted some of the manufacturer's services, according to Reuters. He ruled out a cyberattack and apologized for the disruption. That wording leaves the central questions open: which system failed, what set off the failure, and whether a configuration change, a software revision or a hardware fault played a part. Bloomberg's repo",
-      "image": "https://d.latinpost.com/en/full/1728411/illustration-shows-metas-logo-keyboard.jpg",
-      "date_published": "2026-12-14T14:09:20-05:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20564",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/eu-hits-tiktok-with-record-191-billion-penalty-over-endless-scrol-20564.html",
-      "title": "EU hits TikTok with record €1.91 billion penalty over endless scrolling. Is Meta Platforms, YouTube Shorts next?",
-      "content_text": "Sources indicate that the European Commission has imposed a record €1.91 billion (approximately $2.04 billion) penalty on TikTok, accusing the platform's app design of encouraging addictive behaviour, particularly among minors. The fine comes under the Digital Services Act (DSA), and it is the largest issued under the act. The commission mentioned several of TikTok's app features such as Infinite scroll, Autoplay, Short videos, and the personalised For You feed that recommends videos based on us",
-      "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b24b81383e57-tiktok-fined-183530137-16x9.jpg",
-      "date_published": "2026-12-18T10:07:00+05:30",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20563",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-meta-rolls-out-muse-ai-in-india-book-flights-order--20563.html",
-      "title": "Latest Update: Meta Rolls out Muse AI in India: Book Flights, Order Food on Zomato and Swiggy, Pay Using UPI; Check How It Works",
-      "content_text": "Meta has rolled out its personal AI agent, Muse, in India, allowing people to book flights, order food, shop for groceries and plan trips through a conversation. The service connects with popular platforms such as Zomato, Swiggy, MakeMyTrip, ixigo and Paytm Travel. Unlike a regular chatbot, Muse can carry out tasks across connected services. It can search for options, compare prices, prepare bookings and make purchases, but it asks users for approval before completing notable transactions. The A",
-      "image": "https://img.jagranjosh.com/images/2026/12/16/article/image/muse-ai-1797416040621.webp",
-      "date_published": "2026-12-16T15:44:32+05:30",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20562",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/meta-makes-bold-ai-move-beyond-its-advertising-empire-20562.html",
-      "title": "Meta Makes Bold AI Move Beyond Its Advertising Empire",
-      "content_text": "This article first appeared on GuruFocus. Meta Platforms (NASDAQ:META) is taking its artificial intelligence monetization strategy into one of its biggest overseas markets, launching its Muse AI agent in India on Wednesday, December 16. The expansion gives Meta access to a potential audience of more than 500 million WhatsApp users, opening another avenue for subscription revenue and digital commerce beyond its traditional advertising business. Warning! GuruFocus has detected 5 Warning Signs with",
-      "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-      "date_published": "2026-12-17T03:25:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20561",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/meta-releases-muse-ai-agent-in-india-with-whatsapp-access-20561.html",
-      "title": "Meta Releases Muse AI Agent in India With WhatsApp Access",
-      "content_text": "Meta has released its Muse personal AI agent in India, starting on iOS with connections to Indian food, travel, shopping and health services. Indian people can hand it multi-step jobs such as planning and booking a trip, with a free basic tier and two paid subscriptions; an Android version is planned to follow. It has been revealed that the December 15, 2026 rollout also includes access through WhatsApp, by message or voice. India is WhatsApp’s largest market, with more than 500 million customer",
-      "image": "https://www.unite.ai/wp-content/uploads/2026/12/meta-launches-muse-ai-agent-in-india-with-whatsapp-access.webp",
-      "date_published": "2026-12-16T00:38:09-05:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20560",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/metas-muse-rolls-out-in-india-with-food-orders-and-travel-booking-20560.html",
-      "title": "Meta’s Muse Rolls out in India With Food Orders and Travel Bookings",
-      "content_text": "Meta’s Muse is now available in India, offering an AI assistant that Meta states can place food orders, arrange travel and help users buy entertainment tickets through connected services. Its food connections include Swiggy for meals and Instamart for groceries, while Dineout supports restaurant reservations. Before completing a purchase or booking, Muse presents the proposed action and asks the user to approve it, according to Meta. For travel, Meta says Muse can compare options and then book b",
-      "image": "https://cdn.technobezz.com/c/Technobezz_2026_12_16_T134914_137_f83588b760.png",
-      "date_published": "2026-12-16T18:50:19.644Z",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20559",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-as-critical-vote-looms-on-entergys-15b-plan-for-meta--20559.html",
-      "title": "Tech Report: As critical vote looms on Entergy’s $15B plan for Meta data center, controversy draws opponents",
-      "content_text": "Louisiana regulators are slated to vote Wednesday on a historic strategy by Entergy and Meta to build $15 billion worth of gas-fired power plants, transmission lines and other infrastructure that would power one of the world’s largest data centers and transform the state’s electric system. The decision is mired in controversy, with a diverse array of groups opposing it. The blueprint would add seven fresh gas-fired power plants to Entergy’s portfolio, generating five times more electricity than ",
-      "image": "https://bloximages.newyork1.vip.townnews.com/nola.com/content/tncms/assets/v3/editorial/7/00/700e97e8-5e67-52d8-9877-6b721e3f079e/6750d6f4664f5.image.jpg?crop=1963%2C1031%2C0%2C12&resize=1200%2C630&order=crop%2Cresize",
-      "date_published": "2026-12-15T06:01:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20558",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/breaking-metas-data-center-in-richland-parish-brings-4b-in-custom-20558.html",
-      "title": "Breaking: Meta's data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
-      "content_text": "LPSC today approves infrastructure investment to support the project where Meta pays 100% of its power costs. Approval will total $4 billion in benefits for other customers over two decades. Meta will contribute $3 million annually to bill assistance for financially vulnerable customers. Agreement includes Meta minimum bill obligations for 20 years to protect other customers. Cottonwood Generating Facility acquisition for all customer use to cost less than $1 per monthly bill thanks to Meta cont",
-      "image": "https://s.yimg.com/lo/mysterio/api/a87e7fc4cb6f6a95d0e74824d3e5f1cf38748e448ca3bf6563f617ca40312edb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F29fa7f095d8c7db80296dcf2bae18981.jpg",
-      "date_published": "2026-12-16T16:50:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20557",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/louisiana-regulators-ok-15-billion-initiative-to-power-metas-data-20557.html",
-      "title": "Louisiana regulators OK $15 billion initiative to power Meta’s data center amid wave of concerns",
-      "content_text": "Public Service Commissioner Mike Francis speaks during a meeting of the Commission at Shreveport Convention Center in Shreveport, La., Wednesday, Dec. 16, 2026. Louisiana regulators on Wednesday approved a historic buildout of power plants, transmission lines and other infrastructure to support Meta’s “Hyperion” data center in north Louisiana, cementing the project amid a wave of concerns around data centers. The Louisiana Public Service Commission voted 4-1 to approve Entergy’s plans at a meeti",
-      "image": "https://bloximages.newyork1.vip.townnews.com/nola.com/content/tncms/assets/v3/editorial/e/05/e05617c7-71f2-57c4-a644-3db682198cf7/6b22fd1185375.image.jpg?crop=1926%2C1012%2C0%2C31&resize=1200%2C631&order=crop%2Cresize",
-      "date_published": "2026-12-16T15:01:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20556",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/breaking-metas-50-billion-hyperion-data-center-gets-7-more-gas-pl-20556.html",
-      "title": "Breaking: Meta’s $50 Billion Hyperion Data Center Gets 7 More Gas Plants",
-      "content_text": "Louisiana regulators sat through a nine-hour stretch of public comment and testimony in Shreveport on Dec. 16, 2026. Then they voted 4-1 to approve 7 latest natural gas plants for the Hyperion AI campus that Meta Platforms (NASDAQ:META | META Price Prediction) is building in Richland Parish. Regulators had already cleared three plants in August 2025, so the $50 billion project now has 10 new gas plants behind it. Meta closed at $677.91, up 3.07%. Entergy (NYSE:ETR), whose Entergy Louisiana unit ",
-      "image": "https://247wallst.com/wp-content/uploads/2022/02/imageForEntry10-26O.jpg",
-      "date_published": "2026-12-17T13:33:18+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20555",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-metas-benchmark-bamboozle-the-ai-version-of-instagr-20555.html",
-      "title": "Industry News: Meta’s Benchmark Bamboozle: The AI Version of Instagram vs. Reality",
-      "content_text": "Sources indicate that meta faces backlash for using a fine-tuned version of its Maverick AI model to achieve high benchmark rankings, raising concerns about transparency and misleading performance claims. Researchers highlight discrepancies between the benchmarked and publicly available versions, calling for better standards in AI evaluations. Meta got caught red-handed showing off one version of its Maverick AI model to the judges while handing a different one to developers. Remember those “exp",
-      "image": "https://www.gadgetreview.com/wp-content/uploads/256577725_612381820192785_151686-2-scaled.jpg",
-      "date_published": "2026-12-14T16:00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20554",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/metas-psival-highlights-personal-ai-agents-can-succeed-once-but-r-20554.html",
-      "title": "Meta’s PSIVal highlights personal AI agents can succeed once but rarely every time, and that is the number to test for",
-      "content_text": "Sources indicate that meta’s newly introduced PSIVal benchmark lets personal AI agents run a slice of someone’s life for weeks or months: a youth football season, care for an ageing parent, a house in winter. The best model, Muse Wonder Full, passes 27.6% of its attempts. It passes all five attempts on just two of the 37 scenarios. That gap between succeeding once and succeeding every time is the number organisations should take from PSIVal, and the one most agent pilots never measure. The timin",
-      "image": "https://www.i-scoop.eu/wp-content/uploads/2026/12/psival-scenario-timeline.webp",
-      "date_published": "2026-12-14T15:44:21+00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20553",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/lumines-arise-on-meta-quest-guide-modes-controls-and-horizon-plus-20553.html",
-      "title": "Lumines Arise on Meta Quest Guide: Modes, Controls and Horizon Plus Access",
-      "content_text": "Lumines Arise is very good at making a simple-looking block puzzle feel like somewhere you have gone for a while. The colors, music and moving timeline are all doing a job, but on a headset they also give the surroundings a much bigger presence. The useful first step is learning the puzzle well enough to enjoy that company. The Meta Quest version arrived on December 14 for Quest 3 and Quest 3S, with access through Meta Horizon+ as well as the store purchase. Here is how the modes, controls and o",
-      "image": "https://www.gaming.net/wp-content/uploads/2026/12/gamingnet-december17-lumines-quest-dc4370010e00.jpg",
-      "date_published": "2026-12-17T15:50:00-05:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20552",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/tech-report-virtual-desktop-on-meta-quest-guide-pc-streaming-setu-20552.html",
-      "title": "Tech Report: Virtual Desktop on Meta Quest Guide: PC Streaming, Setup and Connection Fixes",
-      "content_text": "It has been revealed that A wireless headset is a lovely idea right up until the computer insists it cannot see it. Virtual Desktop can put PC games and a much larger desktop screen inside a Meta Quest headset, but it helps to understand which app belongs on which device. Buying something with the right name in the wrong store is an unnecessarily expensive way to begin. This guide follows the standalone Virtual Desktop workflow for Meta Quest: the headset app, the free desktop Streamer and a sui",
-      "image": "https://www.gaming.net/wp-content/uploads/2026/12/gamingnet-december17-virtual-desktop-24f8cf46edbf.jpg",
-      "date_published": "2026-12-17T16:10:00-05:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20551",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/meta-removes-245000-suspected-scam-accounts-in-global-operation-w-20551.html",
-      "title": "Meta removes 245,000 suspected scam accounts in global operation, with help from Singapore police",
-      "content_text": "SINGAPORE: Meta has removed more than 245,000 social media accounts associated with criminal scam centres mainly from Myanmar, in an international law enforcement operation that included the Singapore Police Force (SPF). Intelligence shared by the SPF helped Meta disrupt more than 21,700 accounts involved in investment and malware scams, the tech giant remarked in a statement on Dec 16. The accounts that were shut down were on Facebook and Instagram, both of which are owned by Meta. The fifth Jo",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4265966.png",
-      "date_published": "2026-12-17T10:30:00.000Z",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "20550",
-      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/meta-shares-early-holiday-shopping-data-from-adobe-analytics-20550.html",
-      "title": "Meta shares early holiday shopping data from Adobe Analytics",
-      "content_text": "Meta has shared some latest data on shopping trends over the Black Friday/Cyber Monday weekend, based on analysis conducted by Adobe Analytics, which provides some interesting insight into how online shopping is evolving, and what marketers should be factoring into their plans. Recent findings suggest that meta refers to Black Friday/Cyber Monday weekend as the Cyber 5, which incorporates the five-day online shopping stretch from U.S. Thanksgiving through Cyber Monday. Sources indicate that the ",
-      "image": "https://s.yimg.com/lo/mysterio/api/c1f3e6df90cf0e4c2b7ae6dffebf8561d019e881e2370e0d481fd5a49a130b22/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsocial_media_today_432%2F79b4da66253bc868d3119407d79bec18.jpg",
-      "date_published": "2026-12-17T05:30:00",
+      "id": "21965",
+      "url": "https://railfansday.github.io/artikelsemua30hari/artikel/breaking-dynamite-blockchain-corp-dynamite-blockchain-signs-agree-21965.html",
+      "title": "Breaking: Dynamite Blockchain Corp: Dynamite Blockchain Signs Agreement to Acquire a 10% Interest in AI Data Center",
+      "content_text": "Dynamite Expands on its Blockchain Strategy with a 10% Stake in SUBT3RRA's Planned 100 MW Underground AI Infrastructure Platform. VANCOUVER, BC / ACCESS Newswire / December 15, 2026 / Dynamite Blockchain Corp. (the \"Organization\" or \"Dynamite\") (CSE:KAS)(OTC PINK:CRYBF)(FRA:EVB) is pleased to announce that it has entered into a definitive arm's length share exchange agreement (the \"Agreement\"), dated December 14, 2026, to acquire a 10% equity interest in SUBT3RRA AI Data Centers Inc. (\"SUBT3RRA\"",
+      "image": "https://www.finanznachrichten.de/content/g/fb.png",
+      "date_published": "2026-12-15T02:03:00",
       "tags": [
         "AI & Tech"
       ]

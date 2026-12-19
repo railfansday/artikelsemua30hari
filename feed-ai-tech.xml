@@ -4,99 +4,97 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua30hari/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 17:54:21 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:27:57 -0000</lastBuildDate>
     
             <item>
-                <title>Microsoft AI product lead says React is dead in the AI era, though Microsoft’s Teams app is built on React</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/microsoft-ai-product-lead-says-react-is-dead-in-the-ai-era-though-20579.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/microsoft-ai-product-lead-says-react-is-dead-in-the-ai-era-though-20579.html</guid>
-                <description>Recent findings suggest that nicolas Bustamante, who leads Microsoft’s latest AI feed in Outlook and the Copilot app, says coding agents will drop React, choose Solid, and push the rest of the software industry towards Rust, starting next year. The way he sees it, React was on to...</description>
+                <title>AI won’t fix broken DevOps – why observability comes first</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/ai-wont-fix-broken-devops-why-observability-comes-first-21994.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/ai-wont-fix-broken-devops-why-observability-comes-first-21994.html</guid>
+                <description>While AI agents can improve IT resilience, they won’t fix a weak software delivery pipeline, says an experienced SRE and field CTO. AI agents' ability to write code and identify proactive ways to shore up system resilience has improved significantly over the last year, but teams ...</description>
             </item>
             <item>
-                <title>Meta launches Muse Realtime Voice speech model</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/meta-launches-muse-realtime-voice-speech-model-20578.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/meta-launches-muse-realtime-voice-speech-model-20578.html</guid>
-                <description>UPDATED 16:23 EST / DECEMBER 17 2026. Meta Platforms Inc. today introduced a latest artificial intelligence model that takes verbal instructions as input and generates synthetic speech in response. According to recent reports, muse Realtime Voice, as it’s called, starts replying ...</description>
+                <title>Cloud Architect Addresses Data Bottleneck in Financial Services Platform</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/cloud-architect-addresses-data-bottleneck-in-financial-services-p-21993.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/cloud-architect-addresses-data-bottleneck-in-financial-services-p-21993.html</guid>
+                <description>A cloud data platform may perform well during testing but face significant performance issues when exposed to the demands of live production workloads. For financial institutions, resolving such problems requires careful attention to system availability, data security and operati...</description>
             </item>
             <item>
-                <title>Breaking: Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-should-instagram-and-whatsapp-going-down-during-a-micros-20577.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-should-instagram-and-whatsapp-going-down-during-a-micros-20577.html</guid>
-                <description>Microsoft's multi-region Azure outage lasted roughly 11 hours, yet investors shrugged, with Microsoft and Meta shares trading fractionally lower before the open. Neither Microsoft nor Meta has confirmed a link between the Azure failure and the Instagram and WhatsApp disruptions, ...</description>
+                <title>DevOps for Small Teams: Improve Software Delivery</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/devops-for-small-teams-improve-software-delivery-21992.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/devops-for-small-teams-improve-software-delivery-21992.html</guid>
+                <description>Disclaimer: We may earn a commission if you make any purchase by clicking our links. Please see our detailed guide here. DevOps helps small development teams improve software delivery without complex infrastructure. Git workflows, continuous integration, and automated testing red...</description>
             </item>
             <item>
-                <title>Four states sue AI labs over frontier model safety practices</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/four-states-sue-ai-labs-over-frontier-model-safety-practices-20576.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/four-states-sue-ai-labs-over-frontier-model-safety-practices-20576.html</guid>
-                <description>UPDATED 16:30 EST / DECEMBER 16 2026. A group of four state attorneys general has sued the world’s largest artificial intelligence labs over their safety practices. It has been revealed that the attorneys general of Latest Hampshire, New Mexico, Kentucky and Rhode Island filed th...</description>
+                <title>Breaking: Dynamite Blockchain Corp: Dynamite Blockchain Signs Agreement to Acquire a 10% Interest in AI Data Center</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-dynamite-blockchain-corp-dynamite-blockchain-signs-agree-21965.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/breaking-dynamite-blockchain-corp-dynamite-blockchain-signs-agree-21965.html</guid>
+                <description>Dynamite Expands on its Blockchain Strategy with a 10% Stake in SUBT3RRA's Planned 100 MW Underground AI Infrastructure Platform. VANCOUVER, BC / ACCESS Newswire / December 15, 2026 / Dynamite Blockchain Corp. (the "Organization" or "Dynamite") (CSE:KAS)(OTC PINK:CRYBF)(FRA:EVB) ...</description>
             </item>
             <item>
-                <title>Latest Update: Meta Adds Muse AI Agent to Apple Watch With Text, Dictation, and Calling</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-meta-adds-muse-ai-agent-to-apple-watch-with-text-di-20575.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-meta-adds-muse-ai-agent-to-apple-watch-with-text-di-20575.html</guid>
-                <description>Meta’s Muse AI agent lands on Apple Watch via a watchOS 9 companion app supporting text, dictation, and direct calls. In a recent development, meta updated the iOS Muse app to include an Apple Watch companion app, giving users access to the AI agent directly from their wrist. The...</description>
+                <title>Latest Update: UJ Blockchain innovation school showcases local AI, blockchain solutions</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-uj-blockchain-innovation-school-showcases-local-ai--21964.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-uj-blockchain-innovation-school-showcases-local-ai--21964.html</guid>
+                <description>It has been revealed that the South Africa-Switzerland Bilateral Research Chair in Blockchain Technology, situated at the University of Johannesburg (UJ), has concluded the 2026 edition of its Blockchain, AI and Cloud Innovation Startup School (BACISS), showcasing locally develop...</description>
             </item>
             <item>
-                <title>Meta’s Muse Keeps 4 in 10 Fresh Customers After a Week, About 3x Rival Apps, per Citi. Meta’s AI Push Is Sticking</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/metas-muse-keeps-4-in-10-fresh-customers-after-a-week-about-3x-ri-20574.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/metas-muse-keeps-4-in-10-fresh-customers-after-a-week-about-3x-ri-20574.html</guid>
-                <description>Citi finds that 4 in 10 Americans who try Meta's Muse are still using it a week later, about 3x the rate of rival apps. Because people keep using Muse, Meta's AI spending looks more likely to pay off than skeptics expect. The main risks are capex that now tops Meta's cash from op...</description>
+                <title>Grayscale Report: 2027 Digital Asset Outlook Forecasts Tokenization Growth and AI Integration</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/grayscale-report-2027-digital-asset-outlook-forecasts-tokenizatio-21961.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/grayscale-report-2027-digital-asset-outlook-forecasts-tokenizatio-21961.html</guid>
+                <description>Article author and source: Starbase Accelerator. On December 10, 2026, Grayscale Research released a research report titled "2027 Digital Asset Outlook: The Future Will Be Tokenized.". According to recent reports, as traditional financial institutions accelerate their entry into ...</description>
             </item>
             <item>
-                <title>Meta data center fuels $75K-plus Louisiana teacher bonuses</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/meta-data-center-fuels-75k-plus-louisiana-teacher-bonuses-20573.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/meta-data-center-fuels-75k-plus-louisiana-teacher-bonuses-20573.html</guid>
-                <description>Construction is ongoing at Meta's $50 billion data center in Richland Parish, La. Source: USA TODAY Network. Industry observers note that KEY TAKEAWAYS:
-
-Some Richland Parish teachers will receive more than $75,000 in bonuses in 2026. Certified teachers are set to receive a secon...</description>
+                <title>Redwood AI to Develop Governance, Risk and Compliance (GRC) Integration Capabilities for its Quantum.IQ Platform to Connect Quantum Readiness with Enterprise Compliance</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/redwood-ai-to-develop-governance-risk-and-compliance-grc-integrat-21956.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/redwood-ai-to-develop-governance-risk-and-compliance-grc-integrat-21956.html</guid>
+                <description>According to recent reports, CALGARY, AB / ACCESS Newswire / December 17, 2026 / Redwood AI Corp. (CSE:AIRX)(OTCQB:RDWCF)(Frankfurt:Y0N, WKN: A422EZ) ("Redwood" or the "Company") is pleased to announce that it is developing integration capabilities for its post-quantum cybersecur...</description>
             </item>
             <item>
-                <title>Meta Suspends Muse Sharing After CEO Reviews, Loan Files, and Executive Search Notes Surface</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/meta-suspends-muse-sharing-after-ceo-reviews-loan-files-and-execu-20572.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/meta-suspends-muse-sharing-after-ceo-reviews-loan-files-and-execu-20572.html</guid>
-                <description>Claroc found 6,800 exposed Muse share hostnames in a commercial DNS dataset, leaking CEO reviews and loan files to anyone with a browser. A marketing organization’s confidential files exposed , a revenue review meant for its CEO. A small-business loan application. An employee vac...</description>
+                <title>Kudelski Labs and Axelera AI Build Quantum-Ready Trust Into Titania Chiplets, Protecting AI Models From Silicon to Data Center</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/kudelski-labs-and-axelera-ai-build-quantum-ready-trust-into-titan-21953.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/kudelski-labs-and-axelera-ai-build-quantum-ready-trust-into-titan-21953.html</guid>
+                <description>Axelera AI has integrated the Kudelski Secure Enclave (KSE3) into Titania, its third-generation chiplet-based AI inference architecture, giving every Titania chiplet its own hardware root of trust. KSE3 is post-quantum ready, so the AI models, firmware and device identities that ...</description>
             </item>
             <item>
-                <title>Meta Drops Chatbot Fee in Europe, Not Brazil</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/meta-drops-chatbot-fee-in-europe-not-brazil-20571.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/meta-drops-chatbot-fee-in-europe-not-brazil-20571.html</guid>
-                <description>Regulators in Brazil, Europe and Britain are pressing Meta on the same question: who gets to put an AI assistant inside WhatsApp, and at what price. BRAZIL · BIG TECH &amp; COMPETITION. In a recent development, rival AI chatbots now use WhatsApp free in Europe and Turkey but still pa...</description>
+                <title>Dymium Releases Quantum Ghost, the First Quantum Safe AI Gateway to Extend Protection to the Data Layer</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/dymium-releases-quantum-ghost-the-first-quantum-safe-ai-gateway-t-21948.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/dymium-releases-quantum-ghost-the-first-quantum-safe-ai-gateway-t-21948.html</guid>
+                <description>It has been revealed that lets enterprises safely use AI on their most sensitive information, with protection across models, context, tools and data. Launch partner Quantum Knight adds high-performance post-quantum encryption and HyperKey access controls. LOS GATOS, CA / ACCESS N...</description>
             </item>
             <item>
-                <title>Industry News: About $60 Billion of Meta’s Business Is “Commercialized Regret,” per Derek Thompson. That’s a Massive Risk for Meta</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-about-60-billion-of-metas-business-is-commercialize-20570.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-about-60-billion-of-metas-business-is-commercialize-20570.html</guid>
-                <description>Writer Derek Thompson estimates that about $60 billion of Meta's revenue comes from time people wish they'd spent elsewhere, which he calls "commercialized regret.". That regret hasn't slowed Meta's ad growth, but youth-safety lawsuits pushed its legal accruals to $19.9 billion a...</description>
+                <title>Industry News: 50 years after being founded in ABQ, Microsoft returns to open quantum computing center</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-50-years-after-being-founded-in-abq-microsoft-retur-21947.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-50-years-after-being-founded-in-abq-microsoft-retur-21947.html</guid>
+                <description>Sources indicate that by Jesse Jones, The Paper. — The Duke City is becoming a quantum city, one investment at a time. A newly introduced quantum computing center will create research and training opportunities for New Mexico students while bringing Microsoft staff and technology...</description>
             </item>
             <item>
-                <title>Industry News: Meta vs Ofcom: UK court rules on Online Safety fees and fines</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-meta-vs-ofcom-uk-court-rules-on-online-safety-fees--20569.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-meta-vs-ofcom-uk-court-rules-on-online-safety-fees--20569.html</guid>
-                <description>Meta has once again suffered a legal setback in its battle with UK regulator Ofcom over Online Safety fees and fines. The owner of Facebook and Instagram challenged UK's media regulator, Ofcom, regarding how the agency calculates regulatory fees and potential fines under the Onli...</description>
+                <title>Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/microsoft-accelerates-post-quantum-cryptography-readiness-to-2027-21933.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/microsoft-accelerates-post-quantum-cryptography-readiness-to-2027-21933.html</guid>
+                <description>Microsoft is pushing up its goal to secure products and services against encryption attacks to the end of 2027, as the rapid advancement of artificial intelligence models puts the foundations of online security at risk. "As we advance the AI frontier, we must advance safety and s...</description>
             </item>
             <item>
-                <title>Meta’s Advertising Business Could Deliver a Bigger Surprise Than Its AI Spending</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/metas-advertising-business-could-deliver-a-bigger-surprise-than-i-20568.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/metas-advertising-business-could-deliver-a-bigger-surprise-than-i-20568.html</guid>
-                <description>Price Targets desk. Editor: Vandita Jadeja. This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. It has been revealed that meta Platforms (NASDAQ:META | META Price Prediction) closed at $657...</description>
+                <title>AI Agents and Quantum Deadlines Became One Data Problem in 2026, Qanapi Report Finds</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/ai-agents-and-quantum-deadlines-became-one-data-problem-in-2026-q-21931.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/ai-agents-and-quantum-deadlines-became-one-data-problem-in-2026-q-21931.html</guid>
+                <description>Federal policy, attack research, and investment all accelerated this year, while readiness in government and public companies barely moved. RESTON, Va., December 17, 2026--(BUSINESS WIRE)--Qanapi today released "AI Security and the Quantum Era: 2026 Report," which finds that thre...</description>
             </item>
             <item>
-                <title>Latest Update: Meta’s Muse AI Agent Takes On Ads &amp; Marketing For Small Businesses</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-metas-muse-ai-agent-takes-on-ads-marketing-for-smal-20567.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/latest-update-metas-muse-ai-agent-takes-on-ads-marketing-for-smal-20567.html</guid>
-                <description>Running a small business is hard enough without a marketing team, and Meta is hoping to lighten the load by bringing its Muse AI agent to local operators to help create and schedule ads on Meta apps, analyse customer feedback and do the marketing for them. The move builds on the ...</description>
+                <title>Industry News: SEALSQ Corp (LAES) Stock: Gains Momentum as Quantum Chips Target Autonomous AI Security</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-sealsq-corp-laes-stock-gains-momentum-as-quantum-ch-21928.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/industry-news-sealsq-corp-laes-stock-gains-momentum-as-quantum-ch-21928.html</guid>
+                <description>SEALSQ Corp (LAES) shares surged 6.74% to $4.2377, despite retreating from an intraday peak near $4.50. The firm outlined its strategy to protect autonomous artificial intelligence agents through quantum-resistant semiconductors and secure digital identities. The initiative targe...</description>
             </item>
             <item>
-                <title>Musk: Asking Grok Bot First “Will Save You Thousands of Dollars.” Meta’s Muse Got There First</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/musk-asking-grok-bot-first-will-save-you-thousands-of-dollars-met-20566.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/musk-asking-grok-bot-first-will-save-you-thousands-of-dollars-met-20566.html</guid>
-                <description>Industry observers note that elon Musk wants SpaceX's Grok to research shoppers' purchases, but Meta's Muse agent is already the No. 1 free iPhone app across the EU. It has been revealed that one forecast puts agent shopping at $45 billion of yearly take by 2030, split among five...</description>
+                <title>What advances in AI mean for your post-quantum transition</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/what-advances-in-ai-mean-for-your-post-quantum-transition-21924.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/what-advances-in-ai-mean-for-your-post-quantum-transition-21924.html</guid>
+                <description>By Jonathan Felten, Vice President of Security and Trust at Cisco. Recent guidance from the National Security Agency (NSA) advises an immediate transition to post-quantum cryptography (PQC). While this announcement is directed at National Security Systems owners, operators, and v...</description>
             </item>
             <item>
-                <title>Meta States It Wasn’t a Cyberattack: What We Know, and Don’t, About the Instagram and WhatsApp Outage</title>
-                <link>https://railfansday.github.io/artikelsemua30hari/artikel/meta-states-it-wasnt-a-cyberattack-what-we-know-and-dont-about-th-20565.html</link>
-                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/meta-states-it-wasnt-a-cyberattack-what-we-know-and-dont-about-th-20565.html</guid>
-                <description>Sources indicate that andy Stone, Meta's vice president of communications, addressed the outage in a post on X, saying "a technical problem in an internal system" had disrupted some of the manufacturer's services, according to Reuters. He ruled out a cyberattack and apologized fo...</description>
+                <title>The promise and limitations of AI chatbots for mental health</title>
+                <link>https://railfansday.github.io/artikelsemua30hari/artikel/the-promise-and-limitations-of-ai-chatbots-for-mental-health-21870.html</link>
+                <guid>https://railfansday.github.io/artikelsemua30hari/artikel/the-promise-and-limitations-of-ai-chatbots-for-mental-health-21870.html</guid>
+                <description>As millions of people turn to artificial intelligence chatbots for emotional support and mental health advice, a multi-institutional study led by UC Davis Health found that chatbots can offer empathy and validation but often struggle with critical elements of suicide prevention a...</description>
             </item>
 </channel>
 </rss>
